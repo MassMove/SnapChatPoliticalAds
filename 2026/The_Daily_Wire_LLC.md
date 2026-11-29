@@ -1,23 +1,23 @@
 ## 2026 - The Daily Wire LLC 
-**Spent**: 235,773.00
+**Spent**: 240,158.00
 
-**Impressions**: 20,117,120
+**Impressions**: 20,278,536
 
 **Billing Addresses**: 1821 12th Avenue South, Suite 460,Nashville,37203,US
 
 |Organization|Spent|Urls|Impressions|Genders|Age Brackets|Country Codes|
 |:---|---:|:---|---:|:---|:---|:---|
-|The Daily Wire LLC|30,619.00 USD|[0](https://www.snap.com/political-ads/asset/d18574ad335727e2be75675ee57428596ec9642b7eb2510fb9bbd006df7c3c55?mediaType=mp4)|3,064,998||25+|united states|
+|The Daily Wire LLC|31,118.00 USD|[0](https://www.snap.com/political-ads/asset/d18574ad335727e2be75675ee57428596ec9642b7eb2510fb9bbd006df7c3c55?mediaType=mp4)|3,082,244||25+|united states|
 |The Daily Wire LLC|22,198.00 USD|[1](https://www.snap.com/political-ads/asset/c3053495bdeb2abe0428fab87d0b5ab86354bd29cdb1cfa9993684a074a00d96?mediaType=mp4)|2,155,570||18+|united states|
 |The Daily Wire LLC|12,241.00 USD|[2](https://www.snap.com/political-ads/asset/1dd8edd6cfa6c93b52da626a5bb451d188bd62e5ef0bd7d99c1635051fbe0a73?mediaType=png)|1,046,483||18+|united states|
 |The Daily Wire LLC|11,953.00 USD|[3](https://www.snap.com/political-ads/asset/d4d8fd9b0fdd2100064166026363983d57724151f90d5bfe540e78c839ac0fa5?mediaType=png)|976,363||18+|united states|
-|The Daily Wire LLC|16,190.00 USD|[4](https://www.snap.com/political-ads/asset/5c73ca5dcad63b70d57a8d6f79e125f31c57a836cf5f1d6d51947d51f0f18226?mediaType=mp4)|797,074||35+|united states|
-|The Daily Wire LLC|8,055.00 USD|[5](https://www.snap.com/political-ads/asset/f21d637b3cce5a0767720914bed5abaa91b4ae8444dde1be4c0277c25cb1ebef?mediaType=mp4)|622,040||25+|united states|
+|The Daily Wire LLC|17,592.00 USD|[4](https://www.snap.com/political-ads/asset/5c73ca5dcad63b70d57a8d6f79e125f31c57a836cf5f1d6d51947d51f0f18226?mediaType=mp4)|838,733||35+|united states|
+|The Daily Wire LLC|8,663.00 USD|[5](https://www.snap.com/political-ads/asset/f21d637b3cce5a0767720914bed5abaa91b4ae8444dde1be4c0277c25cb1ebef?mediaType=mp4)|645,105||25+|united states|
 |The Daily Wire LLC|5,392.00 USD|[6](https://www.snap.com/political-ads/asset/d1808a23a87b22152155f53363b41122c93adfb972e02a7ae345a06932bf535a?mediaType=png)|534,450||18+|united states|
 |The Daily Wire LLC|6,394.00 USD|[7](https://www.snap.com/political-ads/asset/ea9e9ccdb21129eece5256929fd222ee8e1b678a87ae0dd85afbeb0a25bc385e?mediaType=mp4)|457,646||35+|united states|
 |The Daily Wire LLC|2,767.00 USD|[8](https://www.snap.com/political-ads/asset/341458bfc4bea1f56fa8215ed0e2cecc324e8f46c3659c2ead34e6d9f340c38c?mediaType=mp4)|410,155||25+|united states|
 |The Daily Wire LLC|4,341.00 USD|[9](https://www.snap.com/political-ads/asset/5e2fe5a8e416deec544aafb68abf4d04dc33d84247c3a2b75a40b9bcb7f2b990?mediaType=mp4)|387,339||18+|united states|
-|The Daily Wire LLC|7,477.00 USD|[10](https://www.snap.com/political-ads/asset/ed7ac33d486410c352923e79712f6d5aad38497f5c4b45c0cbd21c1fe528b2c2?mediaType=mp4)|359,695||35+|united states|
+|The Daily Wire LLC|7,802.00 USD|[10](https://www.snap.com/political-ads/asset/ed7ac33d486410c352923e79712f6d5aad38497f5c4b45c0cbd21c1fe528b2c2?mediaType=mp4)|366,987||35+|united states|
 |The Daily Wire LLC|3,488.00 USD|[11](https://www.snap.com/political-ads/asset/c7d83b096d076a6171fb86004d0a0875d1143243f64c4de13869e11d02af9e94?mediaType=png)|344,949|MALE|25+|united states|
 |The Daily Wire LLC|2,900.00 USD|[12](https://www.snap.com/political-ads/asset/09df723f01650d3df0843a55b7ddf45c3c7169463cbf304e49e5a77e3900a4d0?mediaType=png)|333,977||18+|united states|
 |The Daily Wire LLC|2,576.00 USD|[13](https://www.snap.com/political-ads/asset/b84eb3c22ed1e2754688643c144192345b9879304fe028b540f762a7b22f67cc?mediaType=mp4)|333,633||18+|united states|
@@ -33,19 +33,19 @@
 |The Daily Wire LLC|1,875.00 USD|[23](https://www.snap.com/political-ads/asset/c9fea6c497ee91ebb4cbc50a9b493d860779ea13583c765ce8a1ea9e327cc062?mediaType=png)|177,912|MALE|25+|united states|
 |The Daily Wire LLC|1,420.00 USD|[24](https://www.snap.com/political-ads/asset/46d0efb09cf062e6bd10ed185332a2ab83a16f9ee3bcc49d0587c3bdd67e01ec?mediaType=mp4)|174,764||35+|united states|
 |The Daily Wire LLC|2,483.00 USD|[25](https://www.snap.com/political-ads/asset/1dd8edd6cfa6c93b52da626a5bb451d188bd62e5ef0bd7d99c1635051fbe0a73?mediaType=png)|171,099||18+|united states|
-|The Daily Wire LLC|2,297.00 USD|[26](https://www.snap.com/political-ads/asset/46d0efb09cf062e6bd10ed185332a2ab83a16f9ee3bcc49d0587c3bdd67e01ec?mediaType=mp4)|166,653||35+|united states|
-|The Daily Wire LLC|2,455.00 USD|[27](https://www.snap.com/political-ads/asset/ed7ac33d486410c352923e79712f6d5aad38497f5c4b45c0cbd21c1fe528b2c2?mediaType=mp4)|166,513||35+|united states|
-|The Daily Wire LLC|1,839.00 USD|[28](https://www.snap.com/political-ads/asset/8fd4815c3c93ec7c6309c0ff381aa475a91b9cbefcdc672d4e2bc4458f755b2c?mediaType=png)|165,623||21+|united states|
-|The Daily Wire LLC|1,804.00 USD|[29](https://www.snap.com/political-ads/asset/1412e5616e47d8f43f523668fd5fdb0eaf4e5ac83b548824b007f11751f6d57b?mediaType=mp4)|163,892||18+|united states|
-|The Daily Wire LLC|483.00 USD|[30](https://www.snap.com/political-ads/asset/bf924c83ab56b70bdbbe832be95771c8061d3cb5c1d1f27e42a4a5f92f341ebe?mediaType=mp4)|162,081||21+|united states|
-|The Daily Wire LLC|1,511.00 USD|[31](https://www.snap.com/political-ads/asset/9b0218e3019fc8c5465877d8358696c570c2dd0c36828504a627318ce4108e11?mediaType=mp4)|154,428|MALE|25+|united states|
-|The Daily Wire LLC|1,551.00 USD|[32](https://www.snap.com/political-ads/asset/495a304c93b89bc2e2de66398f7d4adfd1cd6e5a2703c38ceb4c64eef6b1ce69?mediaType=png)|152,061||18+|united states|
-|The Daily Wire LLC|1,924.00 USD|[33](https://www.snap.com/political-ads/asset/5a5aa420abea90d34443adc15273e1e6086d8168679f65a10e1b83f59c81d3b4?mediaType=mp4)|150,429||18+|united states|
-|The Daily Wire LLC|1,529.00 USD|[34](https://www.snap.com/political-ads/asset/eeaa318b202341f034c1a3c682e0aa1ec04f2dcc33e8d36941e44cd8d4344074?mediaType=png)|132,270|MALE|25+|united states|
-|The Daily Wire LLC|1,351.00 USD|[35](https://www.snap.com/political-ads/asset/9567a0fa8e9ed85beb81f987301799f6df52809c8a7fccfdf4b1c67449cad2b6?mediaType=mp4)|128,108||18+|united states|
-|The Daily Wire LLC|1,765.00 USD|[36](https://www.snap.com/political-ads/asset/d0dc5ef6967eac2a4519404feddd4f15b6a19666611aa5e1a9902305024671db?mediaType=mp4)|126,866||18+|united states|
-|The Daily Wire LLC|1,255.00 USD|[37](https://www.snap.com/political-ads/asset/7c7cd59bdf3eaee8384c4f6f3ec47170c7ff18122e287ef1ab428878555005dc?mediaType=png)|124,018||25+|united states|
-|The Daily Wire LLC|2,150.00 USD|[38](https://www.snap.com/political-ads/asset/86fd42135e72eaf76276d30096b6ba4d8513b3c478cafa0d82a46c7487c5b340?mediaType=png)|115,060||35+|united states|
+|The Daily Wire LLC|3,284.00 USD|[26](https://www.snap.com/political-ads/asset/86fd42135e72eaf76276d30096b6ba4d8513b3c478cafa0d82a46c7487c5b340?mediaType=png)|168,904||35+|united states|
+|The Daily Wire LLC|2,297.00 USD|[27](https://www.snap.com/political-ads/asset/46d0efb09cf062e6bd10ed185332a2ab83a16f9ee3bcc49d0587c3bdd67e01ec?mediaType=mp4)|166,653||35+|united states|
+|The Daily Wire LLC|2,455.00 USD|[28](https://www.snap.com/political-ads/asset/ed7ac33d486410c352923e79712f6d5aad38497f5c4b45c0cbd21c1fe528b2c2?mediaType=mp4)|166,513||35+|united states|
+|The Daily Wire LLC|1,839.00 USD|[29](https://www.snap.com/political-ads/asset/8fd4815c3c93ec7c6309c0ff381aa475a91b9cbefcdc672d4e2bc4458f755b2c?mediaType=png)|165,623||21+|united states|
+|The Daily Wire LLC|1,804.00 USD|[30](https://www.snap.com/political-ads/asset/1412e5616e47d8f43f523668fd5fdb0eaf4e5ac83b548824b007f11751f6d57b?mediaType=mp4)|163,892||18+|united states|
+|The Daily Wire LLC|483.00 USD|[31](https://www.snap.com/political-ads/asset/bf924c83ab56b70bdbbe832be95771c8061d3cb5c1d1f27e42a4a5f92f341ebe?mediaType=mp4)|162,081||21+|united states|
+|The Daily Wire LLC|1,511.00 USD|[32](https://www.snap.com/political-ads/asset/9b0218e3019fc8c5465877d8358696c570c2dd0c36828504a627318ce4108e11?mediaType=mp4)|154,428|MALE|25+|united states|
+|The Daily Wire LLC|1,551.00 USD|[33](https://www.snap.com/political-ads/asset/495a304c93b89bc2e2de66398f7d4adfd1cd6e5a2703c38ceb4c64eef6b1ce69?mediaType=png)|152,061||18+|united states|
+|The Daily Wire LLC|1,924.00 USD|[34](https://www.snap.com/political-ads/asset/5a5aa420abea90d34443adc15273e1e6086d8168679f65a10e1b83f59c81d3b4?mediaType=mp4)|150,429||18+|united states|
+|The Daily Wire LLC|1,529.00 USD|[35](https://www.snap.com/political-ads/asset/eeaa318b202341f034c1a3c682e0aa1ec04f2dcc33e8d36941e44cd8d4344074?mediaType=png)|132,270|MALE|25+|united states|
+|The Daily Wire LLC|1,351.00 USD|[36](https://www.snap.com/political-ads/asset/9567a0fa8e9ed85beb81f987301799f6df52809c8a7fccfdf4b1c67449cad2b6?mediaType=mp4)|128,108||18+|united states|
+|The Daily Wire LLC|1,765.00 USD|[37](https://www.snap.com/political-ads/asset/d0dc5ef6967eac2a4519404feddd4f15b6a19666611aa5e1a9902305024671db?mediaType=mp4)|126,866||18+|united states|
+|The Daily Wire LLC|1,255.00 USD|[38](https://www.snap.com/political-ads/asset/7c7cd59bdf3eaee8384c4f6f3ec47170c7ff18122e287ef1ab428878555005dc?mediaType=png)|124,018||25+|united states|
 |The Daily Wire LLC|1,302.00 USD|[39](https://www.snap.com/political-ads/asset/f96a4525061fa9af32e27c041b41ff15cfb5ef189c43293f06d20e2f83f57df0?mediaType=mp4)|113,382||18+|united states|
 |The Daily Wire LLC|941.00 USD|[40](https://www.snap.com/political-ads/asset/a36dcc9692dcb0cbafe6690ec33ca18f8de3fffc62cccf18d542b08adfb9091f?mediaType=png)|111,094|MALE|25+|united states|
 |The Daily Wire LLC|1,433.00 USD|[41](https://www.snap.com/political-ads/asset/9567a0fa8e9ed85beb81f987301799f6df52809c8a7fccfdf4b1c67449cad2b6?mediaType=mp4)|110,896||18+|united states|
@@ -53,10 +53,10 @@
 |The Daily Wire LLC|1,434.00 USD|[43](https://www.snap.com/political-ads/asset/4e4dd84e98792e8bed18abb2f91e31f2630ec2670c57fb59be63c35c81646618?mediaType=mp4)|106,941|MALE|25+|united states|
 |The Daily Wire LLC|1,288.00 USD|[44](https://www.snap.com/political-ads/asset/d522064b6e56fdfb18d4fc5f17e1725dc76aeeb8ce978d4cfeeef6a285ea5c45?mediaType=mp4)|105,708|MALE|25+|united states|
 |The Daily Wire LLC|1,360.00 USD|[45](https://www.snap.com/political-ads/asset/44c08cad4c9b279b92826b91629b372c7988e1466c432ea938e3a89de1a38fa6?mediaType=png)|104,937||18+|united states|
-|The Daily Wire LLC|305.00 USD|[46](https://www.snap.com/political-ads/asset/bf924c83ab56b70bdbbe832be95771c8061d3cb5c1d1f27e42a4a5f92f341ebe?mediaType=mp4)|102,421||21+|united states|
-|The Daily Wire LLC|2,106.00 USD|[47](https://www.snap.com/political-ads/asset/5c73ca5dcad63b70d57a8d6f79e125f31c57a836cf5f1d6d51947d51f0f18226?mediaType=mp4)|101,827||35+|united states|
+|The Daily Wire LLC|2,144.00 USD|[46](https://www.snap.com/political-ads/asset/5c73ca5dcad63b70d57a8d6f79e125f31c57a836cf5f1d6d51947d51f0f18226?mediaType=mp4)|102,827||35+|united states|
+|The Daily Wire LLC|305.00 USD|[47](https://www.snap.com/political-ads/asset/bf924c83ab56b70bdbbe832be95771c8061d3cb5c1d1f27e42a4a5f92f341ebe?mediaType=mp4)|102,421||21+|united states|
 |The Daily Wire LLC|936.00 USD|[48](https://www.snap.com/political-ads/asset/513bf372d5f61838728d890546292dd15a2c12be2d632d7b575df065c718c899?mediaType=mp4)|94,353||18+|united states|
-|The Daily Wire LLC|1,198.00 USD|[49](https://www.snap.com/political-ads/asset/c092c9b549fd5de264602de060ac898043e1c646f703450b115a6921e1213dc4?mediaType=mp4)|88,335||25+|united states|
+|The Daily Wire LLC|1,291.00 USD|[49](https://www.snap.com/political-ads/asset/c092c9b549fd5de264602de060ac898043e1c646f703450b115a6921e1213dc4?mediaType=mp4)|91,282||25+|united states|
 |The Daily Wire LLC|857.00 USD|[50](https://www.snap.com/political-ads/asset/09df723f01650d3df0843a55b7ddf45c3c7169463cbf304e49e5a77e3900a4d0?mediaType=png)|88,011||18+|united states|
 |The Daily Wire LLC|1,240.00 USD|[51](https://www.snap.com/political-ads/asset/6289bb8987a140f326966b5c827494e9f77c7d5d6b39d446102702c853d0b148?mediaType=mp4)|86,258||18+|united states|
 |The Daily Wire LLC|930.00 USD|[52](https://www.snap.com/political-ads/asset/a6ff472980095d593359aa723e38709a3984d396587a4b899aaa43beedba4cfd?mediaType=mp4)|85,642||18+|united states|
@@ -72,10 +72,10 @@
 |The Daily Wire LLC|695.00 USD|[62](https://www.snap.com/political-ads/asset/5a88d0c287d2d74e30cf7e55a740efbd07d0e3fd7d7e072901b772a3fbc91cbb?mediaType=mp4)|67,857||21+|united states|
 |The Daily Wire LLC|715.00 USD|[63](https://www.snap.com/political-ads/asset/d30b7f34cbad2edafba9876acb6160dac2bf0cc23abcd66bb433d50256125f24?mediaType=png)|64,368||21+|united states|
 |The Daily Wire LLC|1,083.00 USD|[64](https://www.snap.com/political-ads/asset/4b48e1219a108dcb40abeff681e608d950c1392b21ae175e29285e3c44290d0a?mediaType=png)|63,256||18+|united states|
-|The Daily Wire LLC|1,649.00 USD|[65](https://www.snap.com/political-ads/asset/149521e3158c46be4c08a37348958a2d8657bb707b9d6352178f0aa52edc6eb2?mediaType=mp4)|56,988||35+|united states|
-|The Daily Wire LLC|575.00 USD|[66](https://www.snap.com/political-ads/asset/b5dd58c8ec4fc421cdd080145a047a8b5ed3d77093c47dd76aeccb696a63b0cb?mediaType=mp4)|56,206||18+|united states|
-|The Daily Wire LLC|759.00 USD|[67](https://www.snap.com/political-ads/asset/e60118fccabe45d34597f8ffe8b3517d7db234f9a7dbece10e987f06ea910fb1?mediaType=mp4)|55,151||18+|united states|
-|The Daily Wire LLC|815.00 USD|[68](https://www.snap.com/political-ads/asset/86fd42135e72eaf76276d30096b6ba4d8513b3c478cafa0d82a46c7487c5b340?mediaType=png)|48,912||25+|united states|
+|The Daily Wire LLC|1,056.00 USD|[65](https://www.snap.com/political-ads/asset/86fd42135e72eaf76276d30096b6ba4d8513b3c478cafa0d82a46c7487c5b340?mediaType=png)|62,619||25+|united states|
+|The Daily Wire LLC|1,649.00 USD|[66](https://www.snap.com/political-ads/asset/149521e3158c46be4c08a37348958a2d8657bb707b9d6352178f0aa52edc6eb2?mediaType=mp4)|56,988||35+|united states|
+|The Daily Wire LLC|575.00 USD|[67](https://www.snap.com/political-ads/asset/b5dd58c8ec4fc421cdd080145a047a8b5ed3d77093c47dd76aeccb696a63b0cb?mediaType=mp4)|56,206||18+|united states|
+|The Daily Wire LLC|759.00 USD|[68](https://www.snap.com/political-ads/asset/e60118fccabe45d34597f8ffe8b3517d7db234f9a7dbece10e987f06ea910fb1?mediaType=mp4)|55,151||18+|united states|
 |The Daily Wire LLC|644.00 USD|[69](https://www.snap.com/political-ads/asset/a2cea4c50f544f7f0e93d76fb603d2bc93901cfc1dc7213e561d229be80c8877?mediaType=mp4)|47,589||18+|united states|
 |The Daily Wire LLC|611.00 USD|[70](https://www.snap.com/political-ads/asset/509f57cba215cfb7b8a8ebcaa573d066fed7e069d042ea04411feae529250870?mediaType=mp4)|46,646||21+|united states|
 |The Daily Wire LLC|534.00 USD|[71](https://www.snap.com/political-ads/asset/1e27f578c3a7337d576c199043e108b2284710718b2665aff34146833ce84e4a?mediaType=png)|46,391||18+|united states|
@@ -85,8 +85,8 @@
 |The Daily Wire LLC|489.00 USD|[75](https://www.snap.com/political-ads/asset/1412e5616e47d8f43f523668fd5fdb0eaf4e5ac83b548824b007f11751f6d57b?mediaType=mp4)|43,405||18+|united states|
 |The Daily Wire LLC|614.00 USD|[76](https://www.snap.com/political-ads/asset/d1808a23a87b22152155f53363b41122c93adfb972e02a7ae345a06932bf535a?mediaType=png)|43,050||18+|united states|
 |The Daily Wire LLC|491.00 USD|[77](https://www.snap.com/political-ads/asset/3c10151bf622a31b81867ac14e87df1860ae930023b7c039792d6e21245ac361?mediaType=png)|42,430||18+|united states|
-|The Daily Wire LLC|275.00 USD|[78](https://www.snap.com/political-ads/asset/abcba7e07fd70071b20135cb85f984069b16baae92ca03abf2d13c805c026e79?mediaType=mp4)|42,301||18+|united states|
-|The Daily Wire LLC|1,232.00 USD|[79](https://www.snap.com/political-ads/asset/ea9e9ccdb21129eece5256929fd222ee8e1b678a87ae0dd85afbeb0a25bc385e?mediaType=mp4)|41,659||35+|united states|
+|The Daily Wire LLC|1,277.00 USD|[78](https://www.snap.com/political-ads/asset/ea9e9ccdb21129eece5256929fd222ee8e1b678a87ae0dd85afbeb0a25bc385e?mediaType=mp4)|42,315||35+|united states|
+|The Daily Wire LLC|275.00 USD|[79](https://www.snap.com/political-ads/asset/abcba7e07fd70071b20135cb85f984069b16baae92ca03abf2d13c805c026e79?mediaType=mp4)|42,301||18+|united states|
 |The Daily Wire LLC|512.00 USD|[80](https://www.snap.com/political-ads/asset/29b2ad69a719328a8334d3c662dc2660af14a9ff098a2fa3fd062bc3b70dd86a?mediaType=mp4)|37,743|MALE|25+|united states|
 |The Daily Wire LLC|374.00 USD|[81](https://www.snap.com/political-ads/asset/341458bfc4bea1f56fa8215ed0e2cecc324e8f46c3659c2ead34e6d9f340c38c?mediaType=mp4)|36,690||25+|united states|
 |The Daily Wire LLC|514.00 USD|[82](https://www.snap.com/political-ads/asset/d1808a23a87b22152155f53363b41122c93adfb972e02a7ae345a06932bf535a?mediaType=png)|35,278||18+|united states|
