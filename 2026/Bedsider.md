@@ -1,7 +1,7 @@
 ## 2026 - Bedsider 
-**Spent**: 6,640.00
+**Spent**: 6,648.00
 
-**Impressions**: 293,603
+**Impressions**: 294,273
 
 **Billing Addresses**: 1015 15th St NW, Suite 1225,Washington,20005,US
 
@@ -18,12 +18,12 @@
 |Bedsider|190.00 USD|[8](https://www.snap.com/political-ads/asset/6cde57d8af0bfb8d83c3d88d52c674ad652275e37c46fcc161197b8599e928b5?mediaType=png)|8,940|FEMALE|18-29|united states|
 |Bedsider|159.00 USD|[9](https://www.snap.com/political-ads/asset/055cc56b5af3539bde2f20ef69f28be0c90978693a915bbe1b3dc5e2ccaac695?mediaType=png)|8,515|FEMALE|18-29|united states|
 |Bedsider|100.00 USD|[10](https://www.snap.com/political-ads/asset/72e2e00472c0029b178b77376f401b89346e6c33117b164b8cb0aa462a469d5f?mediaType=mp4)|7,602|FEMALE|18-29|united states|
-|Bedsider|146.00 USD|[11](https://www.snap.com/political-ads/asset/27caa94a2dd36846777e9dfbc1d03f5afca180426875edc34ea46829a091a0fc?mediaType=mp4)|6,547|FEMALE|18-29|united states|
-|Bedsider|77.00 USD|[12](https://www.snap.com/political-ads/asset/99b9ae7af9e527c29313d6138cb4d7ebd50cc576434bbca989be11417e9165a1?mediaType=png)|6,468|FEMALE|18-29|united states|
+|Bedsider|82.00 USD|[11](https://www.snap.com/political-ads/asset/99b9ae7af9e527c29313d6138cb4d7ebd50cc576434bbca989be11417e9165a1?mediaType=png)|6,892|FEMALE|18-29|united states|
+|Bedsider|146.00 USD|[12](https://www.snap.com/political-ads/asset/27caa94a2dd36846777e9dfbc1d03f5afca180426875edc34ea46829a091a0fc?mediaType=mp4)|6,547|FEMALE|18-29|united states|
 |Bedsider|114.00 USD|[13](https://www.snap.com/political-ads/asset/64f89bdcb852286366cb5117a9f9d3bbecfb00fbe13befc7eb484a39e93f5eb5?mediaType=mp4)|6,100|FEMALE|18-29|united states|
 |Bedsider|82.00 USD|[14](https://www.snap.com/political-ads/asset/6d5780e2526a09b81809ee1827dd3d5168f24c39234dbfb3890daadb32d922af?mediaType=mp4)|5,746|FEMALE|18-29|united states|
-|Bedsider|73.00 USD|[15](https://www.snap.com/political-ads/asset/707691f91442b8fb49aa3190d10d2eea34c40cbe8b1691976f3d725f788e2b59?mediaType=mp4)|4,688|FEMALE|18-29|united states|
-|Bedsider|44.00 USD|[16](https://www.snap.com/political-ads/asset/0f635b2bbdce8a34d7900b3cc590b0f2777838bfeeaa0303ccefd398da3cebfd?mediaType=png)|4,550|FEMALE|18-29|united states|
+|Bedsider|47.00 USD|[15](https://www.snap.com/political-ads/asset/0f635b2bbdce8a34d7900b3cc590b0f2777838bfeeaa0303ccefd398da3cebfd?mediaType=png)|4,796|FEMALE|18-29|united states|
+|Bedsider|73.00 USD|[16](https://www.snap.com/political-ads/asset/707691f91442b8fb49aa3190d10d2eea34c40cbe8b1691976f3d725f788e2b59?mediaType=mp4)|4,688|FEMALE|18-29|united states|
 |Bedsider|70.00 USD|[17](https://www.snap.com/political-ads/asset/5305ed326690855fb9f03a6d105b695f042d4e89f1d9512a319898103b2b110d?mediaType=mp4)|4,409|FEMALE|18-29|united states|
 |Bedsider|83.00 USD|[18](https://www.snap.com/political-ads/asset/a145961281d162ded7468dae895449124ee71b277c28fdf18835746caefaea2b?mediaType=mp4)|4,110|FEMALE|18-29|united states|
 |Bedsider|59.00 USD|[19](https://www.snap.com/political-ads/asset/722423309ec64248f3bcb1b363634e27e56ff07fda40d970e572046369a81f15?mediaType=mp4)|3,518|FEMALE|18-29|united states|

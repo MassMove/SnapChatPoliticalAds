@@ -1,7 +1,7 @@
 ## 2026 - Metroplex Women's Clinic 
-**Spent**: 1,026.00
+**Spent**: 1,031.00
 
-**Impressions**: 72,780
+**Impressions**: 73,115
 
 **Billing Addresses**: 8033 Deer Haven Rd,Wardsville,65101,US
 
@@ -34,4 +34,6 @@
 |Cornerstone Marketing Strategies  LLC|7.00 USD|[24](https://www.snap.com/political-ads/asset/29680befcb0857ddf8c366904025016f1695dab9c30f81526eb326f96fef12f4?mediaType=mp4)|416|FEMALE|16-34|united states|
 |Cornerstone Marketing Strategies  LLC|6.00 USD|[25](https://www.snap.com/political-ads/asset/513bc204c5c4fe226688e32edacf5134441c5579fe7e74f260fd56e9cf3b1ecf?mediaType=mp4)|364|FEMALE|16-34|united states|
 |Cornerstone Marketing Strategies  LLC|3.00 USD|[26](https://www.snap.com/political-ads/asset/09f00ff5b5c40cf167eba4e07acd184f04b42a4175db9b1d0e4c76bc997c90b5?mediaType=mp4)|236|FEMALE|16-34|united states|
-|Cornerstone Marketing Strategies  LLC|1.00 USD|[27](https://www.snap.com/political-ads/asset/29680befcb0857ddf8c366904025016f1695dab9c30f81526eb326f96fef12f4?mediaType=mp4)|159|FEMALE|16-34|united states|
+|Cornerstone Marketing Strategies  LLC|3.00 USD|[27](https://www.snap.com/political-ads/asset/7d0bf6bddb686e80f4a1e6aa802c1797a67bf83b19b035f5f5d7bcb2100d5d53?mediaType=mp4)|175|FEMALE|16-34|united states|
+|Cornerstone Marketing Strategies  LLC|2.00 USD|[28](https://www.snap.com/political-ads/asset/cdc0630265ae24c29b0b5d99686ca45fec05d3906632cd162041df40688e1e8d?mediaType=mp4)|160|FEMALE|16-34|united states|
+|Cornerstone Marketing Strategies  LLC|1.00 USD|[29](https://www.snap.com/political-ads/asset/29680befcb0857ddf8c366904025016f1695dab9c30f81526eb326f96fef12f4?mediaType=mp4)|159|FEMALE|16-34|united states|

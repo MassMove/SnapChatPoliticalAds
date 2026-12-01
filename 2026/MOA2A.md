@@ -1,27 +1,27 @@
 ## 2026 - MOA2A 
-**Spent**: 3,874.00
+**Spent**: 3,932.00
 
-**Impressions**: 436,059
+**Impressions**: 439,163
 
 **Billing Addresses**: US
 
 |Organization|Spent|Urls|Impressions|Genders|Age Brackets|Country Codes|
 |:---|---:|:---|---:|:---|:---|:---|
-|Choose Life Marketing|1,814.00 USD|[0](https://www.snap.com/political-ads/asset/ce1da92a778601499a7a9a28086bf5ceb700f1bd48d19aa37f5e0e1bfa7003d1?mediaType=mp4)|150,359|FEMALE|35-|united states|
-|Choose Life Marketing|554.00 USD|[1](https://www.snap.com/political-ads/asset/b39e479c2b4477e3ef9a4064c3820f59e190252c89321c2cd4533f2b494221a4?mediaType=mp4)|70,018|FEMALE|35-|united states|
-|Choose Life Marketing|262.00 USD|[2](https://www.snap.com/political-ads/asset/49862a7d77bb4075920b27912561bfa21c27a0335c387db835ed04c0b177a4f1?mediaType=mp4)|59,567|FEMALE|35-|united states|
-|Choose Life Marketing|413.00 USD|[3](https://www.snap.com/political-ads/asset/8e2010e7c10b8a85cb0fcfd45619f3d770d54918444c5c563b73456eefececf1?mediaType=mp4)|53,918|FEMALE|35-|united states|
-|Choose Life Marketing|157.00 USD|[4](https://www.snap.com/political-ads/asset/47fe0259c586cc32d576cceddc7ab0b9759d394fbb049a84f1179492cc97bf59?mediaType=mp4)|24,863|FEMALE|35-|united states|
-|Choose Life Marketing|125.00 USD|[5](https://www.snap.com/political-ads/asset/a01cb4d7dc402badb60fbddc3ec23755ac9e2a7ed278ab0c5371cbaa2ef0cf71?mediaType=mp4)|18,293|FEMALE|35-|united states|
-|Choose Life Marketing|114.00 USD|[6](https://www.snap.com/political-ads/asset/b641708e6252a5fe50d4e2b89dcc4c857cabc8abeb18e145661f5c1dac854a7e?mediaType=mp4)|18,146|FEMALE|35-|united states|
-|Choose Life Marketing|93.00 USD|[7](https://www.snap.com/political-ads/asset/9aaf71443ee4cda368da71ac2a525673fa7add239923945dc87ed176586de3f2?mediaType=mp4)|10,191|FEMALE|35-|united states|
-|Choose Life Marketing|83.00 USD|[8](https://www.snap.com/political-ads/asset/1a5691c4196091aa55eee6ba5c2061ce4b5f3cae6484c4308add51db449452e5?mediaType=mp4)|8,794|FEMALE|35-|united states|
-|Choose Life Marketing|36.00 USD|[9](https://www.snap.com/political-ads/asset/09e87e28e0c7253768bcbb6eba42abb839c6d62e7320b5ad5569afeaf7c5df46?mediaType=mp4)|3,833|FEMALE|35-|united states|
-|Choose Life Marketing|40.00 USD|[10](https://www.snap.com/political-ads/asset/dce77db16aa1a3d141ff6df4d8dddfe71e4322eb3a3acacc58bfd7d0ab76d49a?mediaType=mp4)|3,276|FEMALE|35-|united states|
-|Choose Life Marketing|38.00 USD|[11](https://www.snap.com/political-ads/asset/aca5d3187f1b60ff15ed8ca39679175657ef917ab80c25c7c2352ff9ae0a3705?mediaType=mp4)|3,074|FEMALE|35-|united states|
-|Choose Life Marketing|34.00 USD|[12](https://www.snap.com/political-ads/asset/d4839a52e58e2fbfd88474a731e3502abf4be21aa893aad66dd0388344656a75?mediaType=mp4)|2,696|FEMALE|35-|united states|
-|Choose Life Marketing|28.00 USD|[13](https://www.snap.com/political-ads/asset/1bbcbb50ceaaef03349f10c275a9341e4641d887a7b0737db813d24fd01f7a59?mediaType=mp4)|2,555|FEMALE|35-|united states|
-|Choose Life Marketing|22.00 USD|[14](https://www.snap.com/political-ads/asset/8cd94abe8e658df8b5c5bfebc82bd44ccdb8de6d879d0856e124177e960d12c3?mediaType=mp4)|2,098|FEMALE|35-|united states|
-|Choose Life Marketing|22.00 USD|[15](https://www.snap.com/political-ads/asset/b10c7f49c03173199ceb20a39f0bbdea26c66a855718da42217a2e56517647f6?mediaType=mp4)|1,974|FEMALE|35-|united states|
-|Choose Life Marketing|23.00 USD|[16](https://www.snap.com/political-ads/asset/08f563c5f8c00dab2b912df0372d49330c2d91739466f70faa8d51d0d59e45f4?mediaType=mp4)|1,321|FEMALE|35-|united states|
-|Choose Life Marketing|16.00 USD|[17](https://www.snap.com/political-ads/asset/2b69ca31a1f915739b0fd447012cb6ac5588fe20f66250851c2fac63206ff43c?mediaType=mp4)|1,083|FEMALE|35-|united states|
+|Choose Life Marketing|1,826.00 USD|[0](https://www.snap.com/political-ads/asset/ce1da92a778601499a7a9a28086bf5ceb700f1bd48d19aa37f5e0e1bfa7003d1?mediaType=mp4)|150,951|FEMALE|35-|united states|
+|Choose Life Marketing|555.00 USD|[1](https://www.snap.com/political-ads/asset/b39e479c2b4477e3ef9a4064c3820f59e190252c89321c2cd4533f2b494221a4?mediaType=mp4)|70,100|FEMALE|35-|united states|
+|Choose Life Marketing|265.00 USD|[2](https://www.snap.com/political-ads/asset/49862a7d77bb4075920b27912561bfa21c27a0335c387db835ed04c0b177a4f1?mediaType=mp4)|59,842|FEMALE|35-|united states|
+|Choose Life Marketing|440.00 USD|[3](https://www.snap.com/political-ads/asset/8e2010e7c10b8a85cb0fcfd45619f3d770d54918444c5c563b73456eefececf1?mediaType=mp4)|55,394|FEMALE|35-|united states|
+|Choose Life Marketing|158.00 USD|[4](https://www.snap.com/political-ads/asset/47fe0259c586cc32d576cceddc7ab0b9759d394fbb049a84f1179492cc97bf59?mediaType=mp4)|24,971|FEMALE|35-|united states|
+|Choose Life Marketing|130.00 USD|[5](https://www.snap.com/political-ads/asset/a01cb4d7dc402badb60fbddc3ec23755ac9e2a7ed278ab0c5371cbaa2ef0cf71?mediaType=mp4)|18,347|FEMALE|35-|united states|
+|Choose Life Marketing|115.00 USD|[6](https://www.snap.com/political-ads/asset/b641708e6252a5fe50d4e2b89dcc4c857cabc8abeb18e145661f5c1dac854a7e?mediaType=mp4)|18,217|FEMALE|35-|united states|
+|Choose Life Marketing|94.00 USD|[7](https://www.snap.com/political-ads/asset/9aaf71443ee4cda368da71ac2a525673fa7add239923945dc87ed176586de3f2?mediaType=mp4)|10,253|FEMALE|35-|united states|
+|Choose Life Marketing|85.00 USD|[8](https://www.snap.com/political-ads/asset/1a5691c4196091aa55eee6ba5c2061ce4b5f3cae6484c4308add51db449452e5?mediaType=mp4)|8,918|FEMALE|35-|united states|
+|Choose Life Marketing|37.00 USD|[9](https://www.snap.com/political-ads/asset/09e87e28e0c7253768bcbb6eba42abb839c6d62e7320b5ad5569afeaf7c5df46?mediaType=mp4)|3,848|FEMALE|35-|united states|
+|Choose Life Marketing|42.00 USD|[10](https://www.snap.com/political-ads/asset/dce77db16aa1a3d141ff6df4d8dddfe71e4322eb3a3acacc58bfd7d0ab76d49a?mediaType=mp4)|3,401|FEMALE|35-|united states|
+|Choose Life Marketing|39.00 USD|[11](https://www.snap.com/political-ads/asset/aca5d3187f1b60ff15ed8ca39679175657ef917ab80c25c7c2352ff9ae0a3705?mediaType=mp4)|3,106|FEMALE|35-|united states|
+|Choose Life Marketing|34.00 USD|[12](https://www.snap.com/political-ads/asset/d4839a52e58e2fbfd88474a731e3502abf4be21aa893aad66dd0388344656a75?mediaType=mp4)|2,710|FEMALE|35-|united states|
+|Choose Life Marketing|28.00 USD|[13](https://www.snap.com/political-ads/asset/1bbcbb50ceaaef03349f10c275a9341e4641d887a7b0737db813d24fd01f7a59?mediaType=mp4)|2,568|FEMALE|35-|united states|
+|Choose Life Marketing|22.00 USD|[14](https://www.snap.com/political-ads/asset/8cd94abe8e658df8b5c5bfebc82bd44ccdb8de6d879d0856e124177e960d12c3?mediaType=mp4)|2,100|FEMALE|35-|united states|
+|Choose Life Marketing|22.00 USD|[15](https://www.snap.com/political-ads/asset/b10c7f49c03173199ceb20a39f0bbdea26c66a855718da42217a2e56517647f6?mediaType=mp4)|2,019|FEMALE|35-|united states|
+|Choose Life Marketing|23.00 USD|[16](https://www.snap.com/political-ads/asset/08f563c5f8c00dab2b912df0372d49330c2d91739466f70faa8d51d0d59e45f4?mediaType=mp4)|1,332|FEMALE|35-|united states|
+|Choose Life Marketing|17.00 USD|[17](https://www.snap.com/political-ads/asset/2b69ca31a1f915739b0fd447012cb6ac5588fe20f66250851c2fac63206ff43c?mediaType=mp4)|1,086|FEMALE|35-|united states|

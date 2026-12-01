@@ -1,7 +1,7 @@
 ## 2026 - Little Way Pregnancy Center 
-**Spent**: 1,592.00
+**Spent**: 1,600.00
 
-**Impressions**: 194,008
+**Impressions**: 195,323
 
 **Billing Addresses**: 8033 Deer Haven Rd,Wardsville,65101,US
 
@@ -33,3 +33,6 @@
 |Cornerstone Marketing Strategies  LLC|20.00 USD|[23](https://www.snap.com/political-ads/asset/eaa77ea60e83ff97d669f886f90bee6a308fb48c5bd19af8babefccbabd4467a?mediaType=mp4)|1,714|FEMALE|16-34|united states|
 |Cornerstone Marketing Strategies  LLC|18.00 USD|[24](https://www.snap.com/political-ads/asset/b3ac1bcf05bc0cda577636a8be24bb809df886aeb37191072f7a535daadc19e8?mediaType=mp4)|1,445|FEMALE|16-34|united states|
 |Cornerstone Marketing Strategies  LLC|9.00 USD|[25](https://www.snap.com/political-ads/asset/b3ac1bcf05bc0cda577636a8be24bb809df886aeb37191072f7a535daadc19e8?mediaType=mp4)|884|FEMALE|16-34|united states|
+|Cornerstone Marketing Strategies  LLC|3.00 USD|[26](https://www.snap.com/political-ads/asset/7a565f018cd18653fc12c42ddbc709ef7f3a1d531415a847fedd7ad1c13d3f04?mediaType=mp4)|465|FEMALE|16-34|united states|
+|Cornerstone Marketing Strategies  LLC|2.00 USD|[27](https://www.snap.com/political-ads/asset/eaa77ea60e83ff97d669f886f90bee6a308fb48c5bd19af8babefccbabd4467a?mediaType=mp4)|443|FEMALE|16-34|united states|
+|Cornerstone Marketing Strategies  LLC|3.00 USD|[28](https://www.snap.com/political-ads/asset/5133b72ee8f5fa0825c6d627edfa813413c0684ee164b8825b4373d8b8aef20d?mediaType=mp4)|407|FEMALE|16-34|united states|

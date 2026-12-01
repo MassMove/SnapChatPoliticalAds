@@ -1,7 +1,7 @@
 ## 2026 - Morning Star Clinics 
-**Spent**: 1,514.00
+**Spent**: 1,533.00
 
-**Impressions**: 128,763
+**Impressions**: 130,512
 
 **Billing Addresses**: 8033 Deer Haven Rd,Wardsville,65101,US
 
@@ -48,14 +48,20 @@
 |Cornerstone Marketing Strategies  LLC|9.00 USD|[38](https://www.snap.com/political-ads/asset/443e0b41553f838dcf4a2db7f8f8534859923f0b0fdf5cf0eb78ab6ef5455187?mediaType=mp4)|732|FEMALE|16-24|united states|
 |Cornerstone Marketing Strategies  LLC|11.00 USD|[39](https://www.snap.com/political-ads/asset/443e0b41553f838dcf4a2db7f8f8534859923f0b0fdf5cf0eb78ab6ef5455187?mediaType=mp4)|692|FEMALE|16-24|united states|
 |Cornerstone Marketing Strategies  LLC|11.00 USD|[40](https://www.snap.com/political-ads/asset/ca49d904797bd4be3ce32f85dfecdc790ae50403e57a4e31980f39a0b5d62631?mediaType=mp4)|575|FEMALE|18-29|united states|
-|Cornerstone Marketing Strategies  LLC|7.00 USD|[41](https://www.snap.com/political-ads/asset/40e50e3b6e8ee90aab5d7c9d74f3b9102724613d98a024afd44f7c21115853ac?mediaType=mp4)|454|FEMALE|16-24|united states|
-|Cornerstone Marketing Strategies  LLC|3.00 USD|[42](https://www.snap.com/political-ads/asset/e289c7ce122c20dda32226cab926b830a43341a10a5046f93acc1d37778e0ff1?mediaType=mp4)|274|FEMALE|16-24|united states|
-|Cornerstone Marketing Strategies  LLC|3.00 USD|[43](https://www.snap.com/political-ads/asset/ca49d904797bd4be3ce32f85dfecdc790ae50403e57a4e31980f39a0b5d62631?mediaType=mp4)|242|FEMALE|16-24|united states|
-|Cornerstone Marketing Strategies  LLC|2.00 USD|[44](https://www.snap.com/political-ads/asset/40e50e3b6e8ee90aab5d7c9d74f3b9102724613d98a024afd44f7c21115853ac?mediaType=mp4)|185|FEMALE|16-24|united states|
-|Cornerstone Marketing Strategies  LLC|2.00 USD|[45](https://www.snap.com/political-ads/asset/40e50e3b6e8ee90aab5d7c9d74f3b9102724613d98a024afd44f7c21115853ac?mediaType=mp4)|152|FEMALE|16-24|united states|
-|Cornerstone Marketing Strategies  LLC|1.00 USD|[46](https://www.snap.com/political-ads/asset/40e50e3b6e8ee90aab5d7c9d74f3b9102724613d98a024afd44f7c21115853ac?mediaType=mp4)|92|FEMALE|16-24|united states|
-|Cornerstone Marketing Strategies  LLC|2.00 USD|[47](https://www.snap.com/political-ads/asset/e289c7ce122c20dda32226cab926b830a43341a10a5046f93acc1d37778e0ff1?mediaType=mp4)|85|FEMALE|16-24|united states|
-|Cornerstone Marketing Strategies  LLC|0.00 USD|[48](https://www.snap.com/political-ads/asset/e289c7ce122c20dda32226cab926b830a43341a10a5046f93acc1d37778e0ff1?mediaType=mp4)|66|FEMALE|16-24|united states|
-|Cornerstone Marketing Strategies  LLC|0.00 USD|[49](https://www.snap.com/political-ads/asset/e289c7ce122c20dda32226cab926b830a43341a10a5046f93acc1d37778e0ff1?mediaType=mp4)|65|FEMALE|16-24|united states|
-|Cornerstone Marketing Strategies  LLC|0.00 USD|[50](https://www.snap.com/political-ads/asset/e289c7ce122c20dda32226cab926b830a43341a10a5046f93acc1d37778e0ff1?mediaType=mp4)|14|FEMALE|16-24|united states|
-|Cornerstone Marketing Strategies  LLC|0.00 USD|[51](https://www.snap.com/political-ads/asset/ca49d904797bd4be3ce32f85dfecdc790ae50403e57a4e31980f39a0b5d62631?mediaType=mp4)|11|FEMALE|16-24|united states|
+|Cornerstone Marketing Strategies  LLC|4.00 USD|[41](https://www.snap.com/political-ads/asset/40e50e3b6e8ee90aab5d7c9d74f3b9102724613d98a024afd44f7c21115853ac?mediaType=mp4)|522|FEMALE|16-24|united states|
+|Cornerstone Marketing Strategies  LLC|7.00 USD|[42](https://www.snap.com/political-ads/asset/40e50e3b6e8ee90aab5d7c9d74f3b9102724613d98a024afd44f7c21115853ac?mediaType=mp4)|454|FEMALE|16-24|united states|
+|Cornerstone Marketing Strategies  LLC|4.00 USD|[43](https://www.snap.com/political-ads/asset/443e0b41553f838dcf4a2db7f8f8534859923f0b0fdf5cf0eb78ab6ef5455187?mediaType=mp4)|426|FEMALE|16-24|united states|
+|Cornerstone Marketing Strategies  LLC|2.00 USD|[44](https://www.snap.com/political-ads/asset/5bac69a7f63b2f51ddb505271887de21745e90b9e18d9f61e8ac0ed4ea15c719?mediaType=mp4)|287|FEMALE|16-24|united states|
+|Cornerstone Marketing Strategies  LLC|3.00 USD|[45](https://www.snap.com/political-ads/asset/e289c7ce122c20dda32226cab926b830a43341a10a5046f93acc1d37778e0ff1?mediaType=mp4)|274|FEMALE|16-24|united states|
+|Cornerstone Marketing Strategies  LLC|3.00 USD|[46](https://www.snap.com/political-ads/asset/ca49d904797bd4be3ce32f85dfecdc790ae50403e57a4e31980f39a0b5d62631?mediaType=mp4)|242|FEMALE|16-24|united states|
+|Cornerstone Marketing Strategies  LLC|6.00 USD|[47](https://www.snap.com/political-ads/asset/443e0b41553f838dcf4a2db7f8f8534859923f0b0fdf5cf0eb78ab6ef5455187?mediaType=mp4)|216|FEMALE|18-29|united states|
+|Cornerstone Marketing Strategies  LLC|2.00 USD|[48](https://www.snap.com/political-ads/asset/40e50e3b6e8ee90aab5d7c9d74f3b9102724613d98a024afd44f7c21115853ac?mediaType=mp4)|202|FEMALE|18-29|united states|
+|Cornerstone Marketing Strategies  LLC|2.00 USD|[49](https://www.snap.com/political-ads/asset/40e50e3b6e8ee90aab5d7c9d74f3b9102724613d98a024afd44f7c21115853ac?mediaType=mp4)|185|FEMALE|16-24|united states|
+|Cornerstone Marketing Strategies  LLC|2.00 USD|[50](https://www.snap.com/political-ads/asset/40e50e3b6e8ee90aab5d7c9d74f3b9102724613d98a024afd44f7c21115853ac?mediaType=mp4)|152|FEMALE|16-24|united states|
+|Cornerstone Marketing Strategies  LLC|1.00 USD|[51](https://www.snap.com/political-ads/asset/5bac69a7f63b2f51ddb505271887de21745e90b9e18d9f61e8ac0ed4ea15c719?mediaType=mp4)|96|FEMALE|18-29|united states|
+|Cornerstone Marketing Strategies  LLC|1.00 USD|[52](https://www.snap.com/political-ads/asset/40e50e3b6e8ee90aab5d7c9d74f3b9102724613d98a024afd44f7c21115853ac?mediaType=mp4)|92|FEMALE|16-24|united states|
+|Cornerstone Marketing Strategies  LLC|2.00 USD|[53](https://www.snap.com/political-ads/asset/e289c7ce122c20dda32226cab926b830a43341a10a5046f93acc1d37778e0ff1?mediaType=mp4)|85|FEMALE|16-24|united states|
+|Cornerstone Marketing Strategies  LLC|0.00 USD|[54](https://www.snap.com/political-ads/asset/e289c7ce122c20dda32226cab926b830a43341a10a5046f93acc1d37778e0ff1?mediaType=mp4)|66|FEMALE|16-24|united states|
+|Cornerstone Marketing Strategies  LLC|0.00 USD|[55](https://www.snap.com/political-ads/asset/e289c7ce122c20dda32226cab926b830a43341a10a5046f93acc1d37778e0ff1?mediaType=mp4)|65|FEMALE|16-24|united states|
+|Cornerstone Marketing Strategies  LLC|0.00 USD|[56](https://www.snap.com/political-ads/asset/e289c7ce122c20dda32226cab926b830a43341a10a5046f93acc1d37778e0ff1?mediaType=mp4)|14|FEMALE|16-24|united states|
+|Cornerstone Marketing Strategies  LLC|0.00 USD|[57](https://www.snap.com/political-ads/asset/ca49d904797bd4be3ce32f85dfecdc790ae50403e57a4e31980f39a0b5d62631?mediaType=mp4)|11|FEMALE|16-24|united states|

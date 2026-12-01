@@ -104,8 +104,8 @@
 |[NYC Board of Elections](NYC_Board_of_Elections.md) - Miller Advertising Agency  Inc.: Early Voting|8,500.00 USD|2,637,803||18+|united states|
 |[Police Scotland](Police_Scotland.md) - Republic of Media Ltd.|3,797.00 GBP|2,627,872|MALE|18+, 18-34|united kingdom|
 |[JouwGGD](JouwGGD.md) - Go eMarketing|2,246.00 EUR|2,587,553||18-18, 18-20|netherlands|
-|[liberteeshop](liberteeshop.md) - liberteeshop.com|3,149.00 USD|2,519,057||16+, 18+|united states|
 |[Department of Justice NI](Department_of_Justice_NI.md) - Ardmore Advertising|2,499.00 GBP|2,518,412||18+|united kingdom|
+|[liberteeshop](liberteeshop.md) - liberteeshop.com|3,142.00 USD|2,514,002||16+, 18+|united states|
 |[SGI](SGI.md) - Phoenix Advertising Group  Inc.|4,862.00 CAD|2,476,690||16+|canada|
 |[McCain Institute](McCain_Institute.md) - MBuy|7,759.00 USD|2,442,311||18-34|united states|
 |[Brady Campaign](Brady_Campaign.md) - Blueprint Interactive|8,139.00 USD|2,327,153||18+|united states|
