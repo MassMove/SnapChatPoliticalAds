@@ -1,7 +1,7 @@
 ## 2026 - NOAH - for dyrs rettigheter 
-**Spent**: 25,221.00
+**Spent**: 27,203.00
 
-**Impressions**: 286,545
+**Impressions**: 304,272
 
 **Billing Addresses**: Dronningens gate 13,Oslo,0152,NO
 
@@ -16,8 +16,17 @@
 |NOAH - for dyrs rettigheter|1,278.00 NOK|[6](https://www.snap.com/political-ads/asset/27d46f3173854e6e1acff1fdca74a325bc0b656e5a7d4f64e81722cfa458da5d?mediaType=png)|10,955||18+|norway|
 |NOAH - for dyrs rettigheter|1,229.00 NOK|[7](https://www.snap.com/political-ads/asset/0ada5a65a6b011a4be4ecb1ba839d0422f7dad92c0404e9319b1c1a477a9444e?mediaType=mp4)|10,101||18+|norway|
 |NOAH - for dyrs rettigheter|1,187.00 NOK|[8](https://www.snap.com/political-ads/asset/e77b9d95b127a7cd1ba65ac07742d8892ebacf20847180439d30d02de9001019?mediaType=png)|8,043||18+|norway|
-|NOAH - for dyrs rettigheter|627.00 NOK|[9](https://www.snap.com/political-ads/asset/3c4fb206e5ad6734af7b06b13c64577c99c801f669ad17eca0ec275cc3e99a8b?mediaType=png)|5,250||18+|norway|
-|NOAH - for dyrs rettigheter|462.00 NOK|[10](https://www.snap.com/political-ads/asset/633f0fe9a0e56505bffdd16e0a805eee4097749979681ca8e71b212eef3d8c2f?mediaType=png)|4,677||18+|norway|
-|NOAH - for dyrs rettigheter|226.00 NOK|[11](https://www.snap.com/political-ads/asset/eb683cfe2036b34cd735284168cea1f5f2ef71f756900468beefa15be1c0b468?mediaType=png)|3,166||18+|norway|
-|NOAH - for dyrs rettigheter|164.00 NOK|[12](https://www.snap.com/political-ads/asset/4b75dc6e22142b24fd711abcc989dcad691050755249391aa3b2cf5a40c256e6?mediaType=png)|1,712||18+|norway|
-|NOAH - for dyrs rettigheter|156.00 NOK|[13](https://www.snap.com/political-ads/asset/aa3de0c059e011fea222d1233b2796601c79b01450dd924bc37ed53fdbbcd853?mediaType=png)|1,270||18+|norway|
+|NOAH - for dyrs rettigheter|789.00 NOK|[9](https://www.snap.com/political-ads/asset/92aa9cd3ea3bab11450dcdcc14394aacb8c1e49881a59222bc8b5389172c1536?mediaType=mp4)|5,597||18+|norway|
+|NOAH - for dyrs rettigheter|399.00 NOK|[10](https://www.snap.com/political-ads/asset/f18f5607bfc74b72c2073cb74475e771f8e713442bb71c9257e318c8d3688700?mediaType=png)|5,349||18+|norway|
+|NOAH - for dyrs rettigheter|627.00 NOK|[11](https://www.snap.com/political-ads/asset/3c4fb206e5ad6734af7b06b13c64577c99c801f669ad17eca0ec275cc3e99a8b?mediaType=png)|5,250||18+|norway|
+|NOAH - for dyrs rettigheter|462.00 NOK|[12](https://www.snap.com/political-ads/asset/633f0fe9a0e56505bffdd16e0a805eee4097749979681ca8e71b212eef3d8c2f?mediaType=png)|4,677||18+|norway|
+|NOAH - for dyrs rettigheter|226.00 NOK|[13](https://www.snap.com/political-ads/asset/eb683cfe2036b34cd735284168cea1f5f2ef71f756900468beefa15be1c0b468?mediaType=png)|3,166||18+|norway|
+|NOAH - for dyrs rettigheter|163.00 NOK|[14](https://www.snap.com/political-ads/asset/8bc489ec39ba758d17e1170c03ff4591f6214631aba1d4d005d07e3391848216?mediaType=png)|1,747||18+|norway|
+|NOAH - for dyrs rettigheter|164.00 NOK|[15](https://www.snap.com/political-ads/asset/4b75dc6e22142b24fd711abcc989dcad691050755249391aa3b2cf5a40c256e6?mediaType=png)|1,712||18+|norway|
+|NOAH - for dyrs rettigheter|213.00 NOK|[16](https://www.snap.com/political-ads/asset/e4313ef232dc337eb688823d77319158e6d1f1afbaef694b50308028491bb0c4?mediaType=png)|1,341||18+|norway|
+|NOAH - for dyrs rettigheter|156.00 NOK|[17](https://www.snap.com/political-ads/asset/aa3de0c059e011fea222d1233b2796601c79b01450dd924bc37ed53fdbbcd853?mediaType=png)|1,270||18+|norway|
+|NOAH - for dyrs rettigheter|87.00 NOK|[18](https://www.snap.com/political-ads/asset/dd2948769cd02b4b654872e16c878cf3199af95ad3d497f028960fa19877b5c8?mediaType=png)|1,088||18+|norway|
+|NOAH - for dyrs rettigheter|60.00 NOK|[19](https://www.snap.com/political-ads/asset/a820a78c001d306e1466b7fe98e76806cd91e0662b0410092e9454f7d1436beb?mediaType=png)|848||18+|norway|
+|NOAH - for dyrs rettigheter|156.00 NOK|[20](https://www.snap.com/political-ads/asset/c39a3165773b2b3f668381a9a7e3f41d5677515b3c79be800ae68730b1481b7c?mediaType=png)|752||18+|norway|
+|NOAH - for dyrs rettigheter|76.00 NOK|[21](https://www.snap.com/political-ads/asset/2658a88ea32f74121459ef747b6f431f7e5ebaa7e1e0001dd67dd71e1840342d?mediaType=png)|713||18+|norway|
+|NOAH - for dyrs rettigheter|39.00 NOK|[22](https://www.snap.com/political-ads/asset/75549184159cc51d9c8eac3ddc4cdf7454e40732739d5a892b520da39197530f?mediaType=png)|292||18+|norway|
