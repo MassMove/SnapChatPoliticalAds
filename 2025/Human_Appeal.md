@@ -1,7 +1,7 @@
 ## 2025 - Human Appeal 
-**Spent**: 384,808.00
+**Spent**: 384,911.00
 
-**Impressions**: 77,416,334
+**Impressions**: 77,430,861
 
 **Billing Addresses**: Pennine House Carrs Road,Cheadle,SK8 2BL,GB
 
@@ -12,7 +12,7 @@
 |Human Appeal|37,798.00 GBP|[2](https://www.snap.com/political-ads/asset/3e337adabeeb36dcf23e902760ef3a8d0b4fa42605df9fcabdba7d0a0d8f919c?mediaType=jpg)|9,108,972||18+|united kingdom|
 |Human Appeal|3,648.00 GBP|[3](https://www.snap.com/political-ads/asset/41b4f170e2a352607ff44c69bf4b334770703cdc161fdfa41a3761996a1c2e9b?mediaType=jpg)|4,285,262||18+|united kingdom|
 |Human Appeal|24,351.00 GBP|[4](https://www.snap.com/political-ads/asset/f2efdba4722ea3e4992ca2a6aead97c22b882304c1e56195ab9631156d495497?mediaType=mp4)|3,628,324||18+|united kingdom|
-|Human Appeal|21,234.00 GBP|[5](https://www.snap.com/political-ads/asset/2bb9fc963a7a64c08eb6687ba8c4e07274ca8610a18b182ce362ccaa1075f834?mediaType=mp4)|2,980,403||18+|united kingdom|
+|Human Appeal|21,337.00 GBP|[5](https://www.snap.com/political-ads/asset/2bb9fc963a7a64c08eb6687ba8c4e07274ca8610a18b182ce362ccaa1075f834?mediaType=mp4)|2,994,930||18+|united kingdom|
 |Human Appeal|17,327.00 GBP|[6](https://www.snap.com/political-ads/asset/30ee39a036c068a718c3e9484d9154dfc07793250273808483d8f26f09ac0def?mediaType=mp4)|2,899,700||20+|united kingdom|
 |Human Appeal|17,442.00 GBP|[7](https://www.snap.com/political-ads/asset/d16d3b9ae868913658359dcbe590a0f17be36810a274004262bafa38870243d0?mediaType=mp4)|2,362,120||18+|united kingdom|
 |Human Appeal|11,406.00 GBP|[8](https://www.snap.com/political-ads/asset/62d09b19bf048a52a8d63c5916884c959cf2d12e88d7c1ddb0e5a5a7d27318fd?mediaType=png)|2,345,820||18+|united kingdom|

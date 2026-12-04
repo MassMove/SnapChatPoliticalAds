@@ -1,7 +1,7 @@
 ## 2026 - CareNet of Owensboro Kentucky 
-**Spent**: 1,396.00
+**Spent**: 1,405.00
 
-**Impressions**: 139,820
+**Impressions**: 140,279
 
 **Billing Addresses**: 8033 Deer Haven Rd,Wardsville,65101,US
 
@@ -41,5 +41,5 @@
 |Cornerstone Marketing Strategies  LLC|14.00 USD|[31](https://www.snap.com/political-ads/asset/cc00b8c7133e729a9064953be68ea844c58081c6139a79c2181f624c44b3def4?mediaType=mp4)|1,191|FEMALE|16-34|united states|
 |Cornerstone Marketing Strategies  LLC|16.00 USD|[32](https://www.snap.com/political-ads/asset/f5c7cae48a64da2392b79c4dedb0d0142203b6ed940ed622dd4e29f89faa0946?mediaType=mp4)|1,108|FEMALE|16-34|united states|
 |Cornerstone Marketing Strategies  LLC|13.00 USD|[33](https://www.snap.com/political-ads/asset/a11fb6afc7dc97dc9fe15cb8de2a79f7097b4a04778e7126f98b49ae34fbde8a?mediaType=mp4)|1,043|FEMALE|16-34|united states|
-|Cornerstone Marketing Strategies  LLC|11.00 USD|[34](https://www.snap.com/political-ads/asset/254584fb4e9b8d0226ea875ea70009a1e96f439fbab428dff3e173c73b400e7b?mediaType=mp4)|587|FEMALE|16-34|united states|
-|Cornerstone Marketing Strategies  LLC|4.00 USD|[35](https://www.snap.com/political-ads/asset/f5c7cae48a64da2392b79c4dedb0d0142203b6ed940ed622dd4e29f89faa0946?mediaType=mp4)|398|FEMALE|16-34|united states|
+|Cornerstone Marketing Strategies  LLC|18.00 USD|[34](https://www.snap.com/political-ads/asset/254584fb4e9b8d0226ea875ea70009a1e96f439fbab428dff3e173c73b400e7b?mediaType=mp4)|929|FEMALE|16-34|united states|
+|Cornerstone Marketing Strategies  LLC|6.00 USD|[35](https://www.snap.com/political-ads/asset/f5c7cae48a64da2392b79c4dedb0d0142203b6ed940ed622dd4e29f89faa0946?mediaType=mp4)|515|FEMALE|16-34|united states|

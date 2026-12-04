@@ -1,7 +1,7 @@
 ## 2026 - MedGlobal 
-**Spent**: 5,553.00
+**Spent**: 5,611.00
 
-**Impressions**: 331,804
+**Impressions**: 333,634
 
 **Billing Addresses**: US
 
@@ -16,15 +16,15 @@
 |MedGlobal|215.00 USD|[6](https://www.snap.com/political-ads/asset/09f30171e697f2b64c3648cecccbd9043e3975edc3e7646325078e2f9dd56145?mediaType=mp4)|15,777||18+|united states|
 |MedGlobal|252.00 USD|[7](https://www.snap.com/political-ads/asset/cca8a3df3640728118f941c75ed8b61f364505cddd847d72a1e775bd52994abc?mediaType=png)|14,894||18+|united states|
 |MedGlobal|130.00 USD|[8](https://www.snap.com/political-ads/asset/603c338e22a937aca15690d08cb5f0049290cb3499d399ebb091dccd6a7508bf?mediaType=png)|10,796||20+|united states|
-|MedGlobal|105.00 USD|[9](https://www.snap.com/political-ads/asset/d097171ce100044d11931887fc141c27e44143c2acf247b1dcae5bdb04cfd6d5?mediaType=png)|7,773||18+|united states|
-|MedGlobal|379.00 USD|[10](https://www.snap.com/political-ads/asset/01c8a3c3629fb89e99eb0a323098fe2e8a22d650f1f2cea00447c114023f2b60?mediaType=png)|7,598||25+|united states|
+|MedGlobal|404.00 USD|[9](https://www.snap.com/political-ads/asset/01c8a3c3629fb89e99eb0a323098fe2e8a22d650f1f2cea00447c114023f2b60?mediaType=png)|8,301||25+|united states|
+|MedGlobal|105.00 USD|[10](https://www.snap.com/political-ads/asset/d097171ce100044d11931887fc141c27e44143c2acf247b1dcae5bdb04cfd6d5?mediaType=png)|7,773||18+|united states|
 |MedGlobal|143.00 USD|[11](https://www.snap.com/political-ads/asset/d473db527721cc553ac6e1f439fe2cb29fa5864890afbc71db01443e8ddc441a?mediaType=png)|7,350||22+|united states|
 |MedGlobal|65.00 USD|[12](https://www.snap.com/political-ads/asset/4fe131aec6542dfe528f0d08a035bbc04a56592a7c5ed589e3274a585b20c768?mediaType=png)|6,888||18+|united states|
 |MedGlobal|70.00 USD|[13](https://www.snap.com/political-ads/asset/87d05dd64f0b09f24ae417a9d03a94756a983f012fee4d6da040a77202be79a1?mediaType=png)|6,811||18+|united states|
-|MedGlobal|68.00 USD|[14](https://www.snap.com/political-ads/asset/2f466adc22dc5ffdac601bdc07d4c08ab8bced0f50cae5a5aefac85fddab926b?mediaType=png)|6,498||18+|united states|
-|MedGlobal|83.00 USD|[15](https://www.snap.com/political-ads/asset/69f9540e53ac00e32260a2ce56d300512e330cf6d1c3d5e67e04260595a8afcc?mediaType=png)|5,980||18+|united states|
-|MedGlobal|72.00 USD|[16](https://www.snap.com/political-ads/asset/c30c4d802b6ef085323f0f8af92baa7ae38b8fda0725e7da5bfcc4d4addc68df?mediaType=png)|5,662||20+|united states|
-|MedGlobal|247.00 USD|[17](https://www.snap.com/political-ads/asset/1d3e3ba9d5a587b0898376d9b1de8103f14217b082f906850e8aa53fd1912385?mediaType=png)|5,397||25+|united states|
+|MedGlobal|280.00 USD|[14](https://www.snap.com/political-ads/asset/1d3e3ba9d5a587b0898376d9b1de8103f14217b082f906850e8aa53fd1912385?mediaType=png)|6,524||25+|united states|
+|MedGlobal|68.00 USD|[15](https://www.snap.com/political-ads/asset/2f466adc22dc5ffdac601bdc07d4c08ab8bced0f50cae5a5aefac85fddab926b?mediaType=png)|6,498||18+|united states|
+|MedGlobal|83.00 USD|[16](https://www.snap.com/political-ads/asset/69f9540e53ac00e32260a2ce56d300512e330cf6d1c3d5e67e04260595a8afcc?mediaType=png)|5,980||18+|united states|
+|MedGlobal|72.00 USD|[17](https://www.snap.com/political-ads/asset/c30c4d802b6ef085323f0f8af92baa7ae38b8fda0725e7da5bfcc4d4addc68df?mediaType=png)|5,662||20+|united states|
 |MedGlobal|70.00 USD|[18](https://www.snap.com/political-ads/asset/7a2163de1157978717549c9edb74f13c7a1e0cdf23b9e3cd6fcf366c6c99c000?mediaType=png)|5,365||18+|united states|
 |MedGlobal|40.00 USD|[19](https://www.snap.com/political-ads/asset/2f113e6fa6bbfbc3f078209198beafdd724802773e7c2ccc554e2c4492aea317?mediaType=png)|5,073||18+|united states|
 |MedGlobal|79.00 USD|[20](https://www.snap.com/political-ads/asset/e1e73d0e95045c2f79c3bbe1e833919d94b8812844b2a92611e7cbc55644a8a2?mediaType=png)|5,064||20+|united states|

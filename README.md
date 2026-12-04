@@ -4,34 +4,34 @@ A bot to suMMarize the [Snap Chat Political Ads Library](https://www.snap.com/en
 
 Source and summarized data in CSV format: [/SCData](https://github.com/MassMove/SCBot/tree/master/SCData).
 
-Last run: 2026-12-03.
+Last run: 2026-12-04.
 
 ## [2026](2026/README.md) 
 |Advertiser|Spent|Impressions|Genders|Age Brackets|Country Codes|
 |:---|---:|---:|:---|:---|:---|
-|[Blue Square Alliance Against Hat](2026/Blue_Square_Alliance_Against_Hat.md) - standup2jewhate|1,406,742.00 USD|484,152,294||18-34|united states|
+|[Blue Square Alliance Against Hat](2026/Blue_Square_Alliance_Against_Hat.md) - standup2jewhate|1,413,212.00 USD|485,653,096||18-34|united states|
 |[European Commission](2026/European_Commission.md) - Havas Media France|1,095,652.00 EUR|384,797,747||18+|austria, belgium, croatia, czech republic, denmark, finland, france, germany, greece, hungary, ireland, italy, lithuania, luxembourg, netherlands, poland, portugal, romania, slovakia (slovak republic), slovenia, spain, sweden|
 |[No on Prop 40](2026/No_on_Prop_40.md) - GMMB  Inc: 40, No on Prop 40|2,380,957.00 USD|186,400,448|MALE|18+, 18-34, 18-54, 35+|united states|
 |[Electoral Commission](2026/Electoral_Commission.md) - Agenda Media|297,371.00 GBP|173,391,527||16+, 16-17, 18+, 18-24, 25+|united kingdom|
 |[Kalshi](2026/Kalshi.md) - Kalshi Inc|1,350,706.00 USD|132,378,177|MALE|18+|united states|
 |[WinSenate](2026/WinSenate.md) - C+K: WinSenate|1,739,695.00 USD|128,443,824|FEMALE, MALE|18+, 18-44, 18-45, 18-54|united states|
 |[Yes on Prop 42](2026/Yes_on_Prop_42.md) - GMMB  Inc: 42|963,523.00 USD|81,857,393|FEMALE, MALE|18+, 35+|united states|
-|[Project Unloaded Inc](2026/Project_Unloaded_Inc.md) - Project Unloaded|168,160.00 USD|67,791,522||17-, 20-|united states|
-|[Al Khidmat Foundation](2026/Al_Khidmat_Foundation.md) - Jack of Digital (SMC-Pvt.) Limited|9,529.00 USD|66,362,559||13+, 15+, 18+, 20+|pakistan, united states|
+|[Project Unloaded Inc](2026/Project_Unloaded_Inc.md) - Project Unloaded|168,371.00 USD|67,876,151||17-, 20-|united states|
+|[Al Khidmat Foundation](2026/Al_Khidmat_Foundation.md) - Jack of Digital (SMC-Pvt.) Limited|9,678.00 USD|67,599,960||13+, 15+, 18+, 20+|pakistan, united states|
 |[DraftKings](2026/DraftKings.md) - Draft Kings Inc.: Midterms|464,642.00 USD|62,680,984||18+|united states|
 |[Electoral Commission NZ](2026/Electoral_Commission_NZ.md) - VMLY&R|109,695.00 NZD|47,743,891||16-24, 17-17, 18+, 18-18, 18-24|new zealand|
 |[JB for Governor](2026/JB_for_Governor.md) - Gambit Strategies|430,341.00 USD|40,785,196||18+, 18-24, 25+|united states|
 |[Senate Leadership Fund](2026/Senate_Leadership_Fund.md) - Cavalry LLC: SLF PAC, Senate Leadership Fund|364,232.00 USD|34,002,172|MALE|18+, 25+, 35+|united states|
 |[Winsenate](2026/Winsenate.md) - AL Media: WinSenate|188,228.00 USD|31,574,953||18-34|united states|
 |[Working America](2026/Working_America.md) - Working America|291,201.00 USD|30,494,688||18+|united states|
-|[Human Appeal](2026/Human_Appeal.md) - Human Appeal|212,054.00 GBP|30,053,885||18+|united kingdom|
+|[Human Appeal](2026/Human_Appeal.md) - Human Appeal|212,075.00 GBP|30,056,019||18+|united kingdom|
 |[Texas Forever](2026/Texas_Forever.md) - Gambit Strategies|424,449.00 USD|29,347,532||18+|united states|
 |[Ohioans for Lower Costs](2026/Ohioans_for_Lower_Costs.md) - Wavelength Strategy: Ohioans for Lower Costs|196,215.00 USD|27,576,624||18+|united states|
 |[SLF PAC](2026/SLF_PAC.md) - Majority Strategies: Michigander News, SLF PAC, The Iowa Voice News|207,522.00 USD|26,555,669|MALE|25+|united states|
 |[One Nation](2026/One_Nation.md) - Alamo Intelligence LLC: One Nation|316,593.00 USD|25,342,160|MALE|18+, 25+, 25-35, 35+|united states|
 |[Ben & Jerry's](2026/Ben_&_Jerry's.md) - Ben and Jerry s Homemade Inc|238,907.00 USD|25,096,777||18-44|united states|
 |[Jon Ossoff for Senate](2026/Jon_Ossoff_for_Senate.md) - Aisle 518 Strategies LLC: Jon Ossoff for Senate|533,146.00 USD|21,667,603||18+, 18-34|united states|
-|[The Daily Wire LLC](2026/The_Daily_Wire_LLC.md) - The Daily Wire LLC|250,683.00 USD|20,822,171|MALE|18+, 21+, 25+, 35+|united states|
+|[The Daily Wire LLC](2026/The_Daily_Wire_LLC.md) - The Daily Wire LLC|253,594.00 USD|21,003,578|MALE|18+, 21+, 25+, 35+|united states|
 |[FDTN to Combat Antisemitism](2026/FDTN_to_Combat_Antisemitism.md) - standup2jewhate|62,723.00 USD|19,854,710||18-34|united states|
 |[AFL-CIO](2026/AFL-CIO.md) - Assemble the Agency|177,344.00 USD|17,222,380||18+|united states|
 
@@ -39,11 +39,11 @@ Last run: 2026-12-03.
 |Advertiser|Spent|Impressions|Genders|Age Brackets|Country Codes|
 |:---|---:|---:|:---|:---|:---|
 |[ElectionsCanada/ÉlectionsCanada](2025/ElectionsCanada_ÉlectionsCanada.md) - Cossette Media Inc|496,359.00 CAD|181,467,072||16+, 16-17, 18+, 18-24, 18-34|canada|
-|[Human Appeal France](2025/Human_Appeal_France.md) - ORIXA MEDIA|381,166.00 EUR|153,244,497||18+|france|
+|[Human Appeal France](2025/Human_Appeal_France.md) - ORIXA MEDIA|381,174.00 EUR|153,249,154||18+|france|
 |[FDTN to Combat Antisemitism](2025/FDTN_to_Combat_Antisemitism.md) - standup2jewhate|649,983.00 USD|117,469,815||18-34|united states|
 |[Fremskrittspartiet](2025/Fremskrittspartiet.md) - Los & Co|178,944.00 EUR|104,700,513||18+, 18-30|norway|
 |[Electoral Commission](2025/Electoral_Commission.md) - Agenda Media|179,892.00 GBP|91,876,511||18-24, 25+|united kingdom|
-|[Human Appeal](2025/Human_Appeal.md) - Human Appeal|384,808.00 GBP|77,416,334||18+, 20+|united kingdom|
+|[Human Appeal](2025/Human_Appeal.md) - Human Appeal|384,911.00 GBP|77,430,861||18+, 20+|united kingdom|
 |[SOS-barnebyer](2025/SOS-barnebyer.md) - 2XL Online|874,827.00 NOK|73,984,551||18+, 25+|norway|
 |[Høyre](2025/Høyre.md) - Amidays|2,439,061.00 NOK|67,916,331||18+, 18-25, 18-30, 18-45, 18-50, 25-35, 26-35, 35+|norway|
 |[Trumpet of Patriots](2025/Trumpet_of_Patriots.md) - Trumpet of Patriots: Trumpet of Patriots|902,385.00 AUD|48,670,348||16-40, 18+, 20+|australia|
@@ -68,7 +68,7 @@ Last run: 2026-12-03.
 |Advertiser|Spent|Impressions|Genders|Age Brackets|Country Codes|
 |:---|---:|---:|:---|:---|:---|
 |[Harris for President](2024/Harris_for_President.md) - Harris for President: Harris for President, Kamala Harris|8,214,343.00 USD|709,724,159||18+, 18-24, 18-29, 18-34, 30-35|united states|
-|[Human Appeal France](2024/Human_Appeal_France.md) - ORIXA MEDIA|590,461.00 EUR|316,702,066||18+|france|
+|[Human Appeal France](2024/Human_Appeal_France.md) - ORIXA MEDIA|590,482.00 EUR|316,714,246||18+|france|
 |[Biden for President](2024/Biden_for_President.md) - Harris for President: Joe Biden|1,459,637.00 USD|225,956,865||18+, 18-29, 18-35, 30-35|united states|
 |[European Parliament](2024/European_Parliament.md) - Havas Media France|239,768.00 EUR|183,676,975||16+, 18+|austria, belgium, czech republic, denmark, finland, france, germany, greece, hungary, ireland, italy, netherlands, poland, portugal, romania, spain, sweden|
 |[The Daily Wire LLC](2024/The_Daily_Wire_LLC.md) - The Daily Wire LLC|1,203,152.00 USD|141,057,485||18+|united states|

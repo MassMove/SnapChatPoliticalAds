@@ -1,10 +1,10 @@
 ## 2026 - Compass 
-**Spent**: 267.00
+**Spent**: 277.00
 
-**Impressions**: 14,184
+**Impressions**: 14,604
 
 **Billing Addresses**: 4509 Kings Lake Ct,Chattanooga,37416,US
 
 |Organization|Spent|Urls|Impressions|Genders|Age Brackets|Country Codes|
 |:---|---:|:---|---:|:---|:---|:---|
-|Stories Marketing|267.00 USD|[0](https://www.snap.com/political-ads/asset/be3db9a9753b5be1593942a62739849e3ab21fe5700c5f2274bc7a65980c9025?mediaType=mp4)|14,184|FEMALE|17-35|united states|
+|Stories Marketing|277.00 USD|[0](https://www.snap.com/political-ads/asset/be3db9a9753b5be1593942a62739849e3ab21fe5700c5f2274bc7a65980c9025?mediaType=mp4)|14,604|FEMALE|17-35|united states|
