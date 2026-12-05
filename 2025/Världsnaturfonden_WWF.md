@@ -1,7 +1,7 @@
 ## 2025 - Världsnaturfonden WWF 
-**Spent**: 196,304.00
+**Spent**: 196,407.00
 
-**Impressions**: 6,272,854
+**Impressions**: 6,277,971
 
 **Billing Addresses**: Johanna Wolls Väg 18, 2XL Online,Kävlinge,24436,SE
 
@@ -82,25 +82,26 @@
 |2XL Online|143.00 SEK|[72](https://www.snap.com/political-ads/asset/c5619282f2148b8cca203dea0e08a36f3a14d9f908da3e0f44aa6c3bbb4748cb?mediaType=png)|5,697||18+|sweden|
 |2XL Online|151.00 SEK|[73](https://www.snap.com/political-ads/asset/816bb5bdf3292c3ca2223ba763bb9f7bf811bff45a3122007c1e2f7c8a89f8f4?mediaType=png)|5,585||18+|sweden|
 |2XL Online|118.00 SEK|[74](https://www.snap.com/political-ads/asset/75fb1fc02484d954873e164fce9b28e4ca662277b8db6ed9472415c5fe57fa33?mediaType=png)|5,578||18+|sweden|
-|2XL Online|132.00 SEK|[75](https://www.snap.com/political-ads/asset/8784c6cd5d3b6686a781a978e4d0a01014020ee857a70d6ee7b28487a67af20c?mediaType=jpg)|4,931||21+|sweden|
-|2XL Online|168.00 SEK|[76](https://www.snap.com/political-ads/asset/1b42a2d81891200e163401f540ab224c5223cb17bcf0888a530a8f4d5a895320?mediaType=jpeg)|4,449||20+|sweden|
-|2XL Online|109.00 SEK|[77](https://www.snap.com/political-ads/asset/75fb1fc02484d954873e164fce9b28e4ca662277b8db6ed9472415c5fe57fa33?mediaType=png)|4,219||18+|sweden|
-|2XL Online|151.00 SEK|[78](https://www.snap.com/political-ads/asset/1b42a2d81891200e163401f540ab224c5223cb17bcf0888a530a8f4d5a895320?mediaType=jpeg)|3,881||21+|sweden|
-|2XL Online|168.00 SEK|[79](https://www.snap.com/political-ads/asset/e6a751f6a4a9677a84db63d1ad3ec74eeb306a76602489c72811c21ac30d18c6?mediaType=png)|3,680||21+|sweden|
-|2XL Online|162.00 SEK|[80](https://www.snap.com/political-ads/asset/a5ecf2b1ddd602f3baa5c41c94bbade47e1ef251559deed1909788a6604886fd?mediaType=png)|3,340||21+|sweden|
-|2XL Online|123.00 SEK|[81](https://www.snap.com/political-ads/asset/0547c15b25c35168f127028427729776230df7954699d2af0d2de5a241867a15?mediaType=jpg)|2,739||21+|sweden|
-|2XL Online|128.00 SEK|[82](https://www.snap.com/political-ads/asset/8e0b1a90a9e5684b00a9e5604d422caddf01ecd9a0b148f913734a9bf4212e5b?mediaType=png)|2,534||20+|sweden|
-|2XL Online|107.00 SEK|[83](https://www.snap.com/political-ads/asset/342c3895ea0f04b263fe6d871ea978f931e1bd01f516e5cecc640d05704c5b7e?mediaType=png)|2,511||21+|sweden|
-|2XL Online|114.00 SEK|[84](https://www.snap.com/political-ads/asset/0547c15b25c35168f127028427729776230df7954699d2af0d2de5a241867a15?mediaType=jpg)|2,454||21+|sweden|
-|2XL Online|47.00 SEK|[85](https://www.snap.com/political-ads/asset/db99e13e423efe31d90c68cd73ab96a67d25661cffd250afff7d33fef4ff98e5?mediaType=jpg)|2,083||21+|sweden|
-|2XL Online|58.00 SEK|[86](https://www.snap.com/political-ads/asset/10d7cf86818eb85ccde8f7b8f242e1976faaeb30cc16f0f8bfdf51c0f36b8164?mediaType=mp4)|1,674||21+|sweden|
-|2XL Online|57.00 SEK|[87](https://www.snap.com/political-ads/asset/f51ab0c8bba830a3ec1ce622f3c1ec9f4ded61a598ee93eaca1dd718e3a7083b?mediaType=png)|1,512||21+|sweden|
-|2XL Online|52.00 SEK|[88](https://www.snap.com/political-ads/asset/e6a751f6a4a9677a84db63d1ad3ec74eeb306a76602489c72811c21ac30d18c6?mediaType=png)|1,315||21+|sweden|
-|2XL Online|60.00 SEK|[89](https://www.snap.com/political-ads/asset/7bcd64c30d4dd207b2852acf459bbe3202cf7b5e6044fb35987a037d28e2c7a9?mediaType=jpg)|1,241||20+|sweden|
-|2XL Online|40.00 SEK|[90](https://www.snap.com/political-ads/asset/da3dd5bfe8f21b7e1992dcaa39032d65964f670d1f6275db2549e2b921cab06d?mediaType=png)|1,189||21+|sweden|
-|2XL Online|43.00 SEK|[91](https://www.snap.com/political-ads/asset/3a7aa224e308803e6555ae1a9a786f3c8f138bc038cc36e0695985638823f6e5?mediaType=png)|1,109||21+|sweden|
-|2XL Online|43.00 SEK|[92](https://www.snap.com/political-ads/asset/10d7cf86818eb85ccde8f7b8f242e1976faaeb30cc16f0f8bfdf51c0f36b8164?mediaType=mp4)|1,087||21+|sweden|
-|2XL Online|32.00 SEK|[93](https://www.snap.com/political-ads/asset/3a7aa224e308803e6555ae1a9a786f3c8f138bc038cc36e0695985638823f6e5?mediaType=png)|859||21+|sweden|
-|2XL Online|41.00 SEK|[94](https://www.snap.com/political-ads/asset/0547c15b25c35168f127028427729776230df7954699d2af0d2de5a241867a15?mediaType=jpg)|843||20+|sweden|
-|2XL Online|28.00 SEK|[95](https://www.snap.com/political-ads/asset/f51ab0c8bba830a3ec1ce622f3c1ec9f4ded61a598ee93eaca1dd718e3a7083b?mediaType=png)|723||21+|sweden|
-|2XL Online|9.00 SEK|[96](https://www.snap.com/political-ads/asset/db99e13e423efe31d90c68cd73ab96a67d25661cffd250afff7d33fef4ff98e5?mediaType=jpg)|602||21+|sweden|
+|2XL Online|103.00 SEK|[75](https://www.snap.com/political-ads/asset/8784c6cd5d3b6686a781a978e4d0a01014020ee857a70d6ee7b28487a67af20c?mediaType=jpg)|5,117||21+|sweden|
+|2XL Online|132.00 SEK|[76](https://www.snap.com/political-ads/asset/8784c6cd5d3b6686a781a978e4d0a01014020ee857a70d6ee7b28487a67af20c?mediaType=jpg)|4,931||21+|sweden|
+|2XL Online|168.00 SEK|[77](https://www.snap.com/political-ads/asset/1b42a2d81891200e163401f540ab224c5223cb17bcf0888a530a8f4d5a895320?mediaType=jpeg)|4,449||20+|sweden|
+|2XL Online|109.00 SEK|[78](https://www.snap.com/political-ads/asset/75fb1fc02484d954873e164fce9b28e4ca662277b8db6ed9472415c5fe57fa33?mediaType=png)|4,219||18+|sweden|
+|2XL Online|151.00 SEK|[79](https://www.snap.com/political-ads/asset/1b42a2d81891200e163401f540ab224c5223cb17bcf0888a530a8f4d5a895320?mediaType=jpeg)|3,881||21+|sweden|
+|2XL Online|168.00 SEK|[80](https://www.snap.com/political-ads/asset/e6a751f6a4a9677a84db63d1ad3ec74eeb306a76602489c72811c21ac30d18c6?mediaType=png)|3,680||21+|sweden|
+|2XL Online|162.00 SEK|[81](https://www.snap.com/political-ads/asset/a5ecf2b1ddd602f3baa5c41c94bbade47e1ef251559deed1909788a6604886fd?mediaType=png)|3,340||21+|sweden|
+|2XL Online|123.00 SEK|[82](https://www.snap.com/political-ads/asset/0547c15b25c35168f127028427729776230df7954699d2af0d2de5a241867a15?mediaType=jpg)|2,739||21+|sweden|
+|2XL Online|128.00 SEK|[83](https://www.snap.com/political-ads/asset/8e0b1a90a9e5684b00a9e5604d422caddf01ecd9a0b148f913734a9bf4212e5b?mediaType=png)|2,534||20+|sweden|
+|2XL Online|107.00 SEK|[84](https://www.snap.com/political-ads/asset/342c3895ea0f04b263fe6d871ea978f931e1bd01f516e5cecc640d05704c5b7e?mediaType=png)|2,511||21+|sweden|
+|2XL Online|114.00 SEK|[85](https://www.snap.com/political-ads/asset/0547c15b25c35168f127028427729776230df7954699d2af0d2de5a241867a15?mediaType=jpg)|2,454||21+|sweden|
+|2XL Online|47.00 SEK|[86](https://www.snap.com/political-ads/asset/db99e13e423efe31d90c68cd73ab96a67d25661cffd250afff7d33fef4ff98e5?mediaType=jpg)|2,083||21+|sweden|
+|2XL Online|58.00 SEK|[87](https://www.snap.com/political-ads/asset/10d7cf86818eb85ccde8f7b8f242e1976faaeb30cc16f0f8bfdf51c0f36b8164?mediaType=mp4)|1,674||21+|sweden|
+|2XL Online|57.00 SEK|[88](https://www.snap.com/political-ads/asset/f51ab0c8bba830a3ec1ce622f3c1ec9f4ded61a598ee93eaca1dd718e3a7083b?mediaType=png)|1,512||21+|sweden|
+|2XL Online|52.00 SEK|[89](https://www.snap.com/political-ads/asset/e6a751f6a4a9677a84db63d1ad3ec74eeb306a76602489c72811c21ac30d18c6?mediaType=png)|1,315||21+|sweden|
+|2XL Online|60.00 SEK|[90](https://www.snap.com/political-ads/asset/7bcd64c30d4dd207b2852acf459bbe3202cf7b5e6044fb35987a037d28e2c7a9?mediaType=jpg)|1,241||20+|sweden|
+|2XL Online|40.00 SEK|[91](https://www.snap.com/political-ads/asset/da3dd5bfe8f21b7e1992dcaa39032d65964f670d1f6275db2549e2b921cab06d?mediaType=png)|1,189||21+|sweden|
+|2XL Online|43.00 SEK|[92](https://www.snap.com/political-ads/asset/3a7aa224e308803e6555ae1a9a786f3c8f138bc038cc36e0695985638823f6e5?mediaType=png)|1,109||21+|sweden|
+|2XL Online|43.00 SEK|[93](https://www.snap.com/political-ads/asset/10d7cf86818eb85ccde8f7b8f242e1976faaeb30cc16f0f8bfdf51c0f36b8164?mediaType=mp4)|1,087||21+|sweden|
+|2XL Online|32.00 SEK|[94](https://www.snap.com/political-ads/asset/3a7aa224e308803e6555ae1a9a786f3c8f138bc038cc36e0695985638823f6e5?mediaType=png)|859||21+|sweden|
+|2XL Online|41.00 SEK|[95](https://www.snap.com/political-ads/asset/0547c15b25c35168f127028427729776230df7954699d2af0d2de5a241867a15?mediaType=jpg)|843||20+|sweden|
+|2XL Online|28.00 SEK|[96](https://www.snap.com/political-ads/asset/f51ab0c8bba830a3ec1ce622f3c1ec9f4ded61a598ee93eaca1dd718e3a7083b?mediaType=png)|723||21+|sweden|
+|2XL Online|9.00 SEK|[97](https://www.snap.com/political-ads/asset/db99e13e423efe31d90c68cd73ab96a67d25661cffd250afff7d33fef4ff98e5?mediaType=jpg)|602||21+|sweden|
