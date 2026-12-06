@@ -1,7 +1,7 @@
 ## 2026 - Facts for Peace LLC 
-**Spent**: 60,800.00
+**Spent**: 61,281.00
 
-**Impressions**: 11,689,254
+**Impressions**: 11,711,617
 
 **Billing Addresses**: 215 Park Ave S 15th Floor,New York,10003,US
 
@@ -34,11 +34,11 @@
 |Global Strategy Group|395.00 USD|[24](https://www.snap.com/political-ads/asset/45f0850b0e5b01f91113a7e907ceda7961ad87a9f1cc5a8fc4cf298eff466f60?mediaType=mp4)|34,960||18-35|united states|
 |Global Strategy Group|438.00 USD|[25](https://www.snap.com/political-ads/asset/2b40c89b4c30897d78b83aafd9eaa9d87ed1ff23806aaf86e4d62ce44998be7d?mediaType=mp4)|32,742||18-35|united states|
 |Global Strategy Group|470.00 USD|[26](https://www.snap.com/political-ads/asset/3fce83984967c9eeffab71c5ea1ee244d832eed1bd297e0cb912eb01299b533a?mediaType=mp4)|30,484||18-35|united states|
-|Global Strategy Group|458.00 USD|[27](https://www.snap.com/political-ads/asset/aac852e50cc3b5852cc1f901df8817ac60ab429feacfd22c9d2d03dd79220e12?mediaType=mp4)|16,214||18-35|united states|
-|Global Strategy Group|125.00 USD|[28](https://www.snap.com/political-ads/asset/b83dd1353e3485ea2190ca019ae1bda0c59a50bbce840425b230b2e96351301f?mediaType=mp4)|15,871||18-35|united states|
-|Global Strategy Group|397.00 USD|[29](https://www.snap.com/political-ads/asset/2b40c89b4c30897d78b83aafd9eaa9d87ed1ff23806aaf86e4d62ce44998be7d?mediaType=mp4)|14,011||18-35|united states|
-|Global Strategy Group|158.00 USD|[30](https://www.snap.com/political-ads/asset/77e59cdd45baf1dd06a8b72b1576231a77654c37235569b5caa2869f88185360?mediaType=mp4)|11,906||18-35|united states|
-|Global Strategy Group|118.00 USD|[31](https://www.snap.com/political-ads/asset/2b40c89b4c30897d78b83aafd9eaa9d87ed1ff23806aaf86e4d62ce44998be7d?mediaType=mp4)|8,975||18-35|united states|
-|Global Strategy Group|224.00 USD|[32](https://www.snap.com/political-ads/asset/77e59cdd45baf1dd06a8b72b1576231a77654c37235569b5caa2869f88185360?mediaType=mp4)|7,691||18-35|united states|
+|Global Strategy Group|620.00 USD|[27](https://www.snap.com/political-ads/asset/2b40c89b4c30897d78b83aafd9eaa9d87ed1ff23806aaf86e4d62ce44998be7d?mediaType=mp4)|22,432||18-35|united states|
+|Global Strategy Group|244.00 USD|[28](https://www.snap.com/political-ads/asset/77e59cdd45baf1dd06a8b72b1576231a77654c37235569b5caa2869f88185360?mediaType=mp4)|17,908||18-35|united states|
+|Global Strategy Group|458.00 USD|[29](https://www.snap.com/political-ads/asset/aac852e50cc3b5852cc1f901df8817ac60ab429feacfd22c9d2d03dd79220e12?mediaType=mp4)|16,214||18-35|united states|
+|Global Strategy Group|125.00 USD|[30](https://www.snap.com/political-ads/asset/b83dd1353e3485ea2190ca019ae1bda0c59a50bbce840425b230b2e96351301f?mediaType=mp4)|15,871||18-35|united states|
+|Global Strategy Group|172.00 USD|[31](https://www.snap.com/political-ads/asset/2b40c89b4c30897d78b83aafd9eaa9d87ed1ff23806aaf86e4d62ce44998be7d?mediaType=mp4)|12,677||18-35|united states|
+|Global Strategy Group|342.00 USD|[32](https://www.snap.com/political-ads/asset/77e59cdd45baf1dd06a8b72b1576231a77654c37235569b5caa2869f88185360?mediaType=mp4)|11,929||18-35|united states|
 |Global Strategy Group|39.00 USD|[33](https://www.snap.com/political-ads/asset/3fce83984967c9eeffab71c5ea1ee244d832eed1bd297e0cb912eb01299b533a?mediaType=mp4)|4,415||18-35|united states|
 |Global Strategy Group|34.00 USD|[34](https://www.snap.com/political-ads/asset/b45a1780db17b8205acaba2c5ed9719b488107fecf7ddf1fd05d5d97f838b6dd?mediaType=mp4)|2,564||18-35|united states|
