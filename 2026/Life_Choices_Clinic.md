@@ -1,10 +1,10 @@
 ## 2026 - Life Choices Clinic 
-**Spent**: 215.00
+**Spent**: 225.00
 
-**Impressions**: 8,387
+**Impressions**: 8,752
 
 **Billing Addresses**: 4509 Kings Lake Ct,Chattanooga,37416,US
 
 |Organization|Spent|Urls|Impressions|Genders|Age Brackets|Country Codes|
 |:---|---:|:---|---:|:---|:---|:---|
-|Stories Marketing|215.00 USD|[0](https://www.snap.com/political-ads/asset/bf4644c383b93f2e4156f9f2c8c6f748a9ec5a88ffab49573a2b3bceaecbe696?mediaType=mp4)|8,387|FEMALE|18-38|united states|
+|Stories Marketing|225.00 USD|[0](https://www.snap.com/political-ads/asset/bf4644c383b93f2e4156f9f2c8c6f748a9ec5a88ffab49573a2b3bceaecbe696?mediaType=mp4)|8,752|FEMALE|18-38|united states|

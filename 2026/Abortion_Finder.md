@@ -1,7 +1,7 @@
 ## 2026 - Abortion Finder 
-**Spent**: 49,553.00
+**Spent**: 49,682.00
 
-**Impressions**: 4,014,239
+**Impressions**: 4,026,939
 
 **Billing Addresses**: US
 
@@ -21,10 +21,10 @@
 |Abortion Finder|582.00 USD|[11](https://www.snap.com/political-ads/asset/6ef09048f55645f4c47820034f359f51004cc8ee613fcc7b3477112f21fa4f75?mediaType=mp4)|87,779|FEMALE|18-42|united states|
 |Abortion Finder|417.00 USD|[12](https://www.snap.com/political-ads/asset/664f05f9906f77e8f7c362b5c9f4d6523a05a1717da0ae85c074fe72ccc94262?mediaType=mp4)|63,525|FEMALE|18-42|united states|
 |Abortion Finder|492.00 USD|[13](https://www.snap.com/political-ads/asset/e05b99392b8411830d959e3300232f35a16a67f29bb08a7d02303fd30579484e?mediaType=png)|58,615|FEMALE|18-42|united states|
-|Abortion Finder|604.00 USD|[14](https://www.snap.com/political-ads/asset/f6137c41e429d396aaebc023125fe1591f4dad36c8aede7d3ee24902c6be6f0f?mediaType=png)|42,573|FEMALE|18-42|united states|
-|Abortion Finder|280.00 USD|[15](https://www.snap.com/political-ads/asset/6c11a1cf56b7a1c194c22bcaa0fdba9f3a3f792a45b459b176eaded0ce827ed0?mediaType=png)|35,544|FEMALE|18-42|united states|
-|Abortion Finder|768.00 USD|[16](https://www.snap.com/political-ads/asset/82d9b032db6072a1bf158d368faa9b8d014af10e49f9d36b4f75ed7f28ae032c?mediaType=png)|35,349|FEMALE|18-42|united states|
-|Abortion Finder|327.00 USD|[17](https://www.snap.com/political-ads/asset/d5cd87cd7678835303ef0508a583943c7fd72bac9ff4b82a16223f3067f1b8b6?mediaType=mp4)|32,509|FEMALE|18-42|united states|
+|Abortion Finder|445.00 USD|[14](https://www.snap.com/political-ads/asset/d5cd87cd7678835303ef0508a583943c7fd72bac9ff4b82a16223f3067f1b8b6?mediaType=mp4)|43,931|FEMALE|18-42|united states|
+|Abortion Finder|604.00 USD|[15](https://www.snap.com/political-ads/asset/f6137c41e429d396aaebc023125fe1591f4dad36c8aede7d3ee24902c6be6f0f?mediaType=png)|42,573|FEMALE|18-42|united states|
+|Abortion Finder|280.00 USD|[16](https://www.snap.com/political-ads/asset/6c11a1cf56b7a1c194c22bcaa0fdba9f3a3f792a45b459b176eaded0ce827ed0?mediaType=png)|35,544|FEMALE|18-42|united states|
+|Abortion Finder|768.00 USD|[17](https://www.snap.com/political-ads/asset/82d9b032db6072a1bf158d368faa9b8d014af10e49f9d36b4f75ed7f28ae032c?mediaType=png)|35,349|FEMALE|18-42|united states|
 |Abortion Finder|192.00 USD|[18](https://www.snap.com/political-ads/asset/e7b30dae0ab02af6e56e7537d2e712a1adbadf14f5ee5b45e428a229b787850e?mediaType=mp4)|31,791|FEMALE|18-42|united states|
 |Abortion Finder|172.00 USD|[19](https://www.snap.com/political-ads/asset/1edc392b15d7376195bd6fab5dbecef5d51e74c126975fb193050cb7bce63b53?mediaType=mp4)|27,491|FEMALE|18-42|united states|
 |Abortion Finder|255.00 USD|[20](https://www.snap.com/political-ads/asset/e05b99392b8411830d959e3300232f35a16a67f29bb08a7d02303fd30579484e?mediaType=png)|27,074|FEMALE|18-42|united states|
@@ -58,10 +58,10 @@
 |Abortion Finder|20.00 USD|[48](https://www.snap.com/political-ads/asset/24e30d9acd4f6771f91cd973c6e5b52bc7ede5f96574b02c5dc8934a845623a7?mediaType=mp4)|3,106|FEMALE|18-42|united states|
 |Abortion Finder|39.00 USD|[49](https://www.snap.com/political-ads/asset/d83c65342b8c056b1604c184a26154dab543304b04a9cdd7a947cf62807e8aae?mediaType=mp4)|2,897|FEMALE|18-42|united states|
 |Abortion Finder|35.00 USD|[50](https://www.snap.com/political-ads/asset/1f1114fdf702621abbcef1cb622d661f4595f2b103ed101af5f09fdfac75ec4e?mediaType=mp4)|2,721|FEMALE|18-42|united states|
-|Abortion Finder|15.00 USD|[51](https://www.snap.com/political-ads/asset/1418dcf9fe6cf21daf4a62c6d3fdd9a0d345f79b6cb1791993fd6426c3633702?mediaType=mp4)|1,761|FEMALE|18-42|united states|
-|Abortion Finder|13.00 USD|[52](https://www.snap.com/political-ads/asset/e5e6157c17fdc0b964d0672f43aa54094069c8418dc4c584160480c5f9b6c44f?mediaType=mp4)|1,673|FEMALE|18-42|united states|
-|Abortion Finder|9.00 USD|[53](https://www.snap.com/political-ads/asset/2a31eda80e2d2ad1536836e8124502d8233a698879ecd936e6724683adbb4965?mediaType=mp4)|1,093|FEMALE|18-42|united states|
-|Abortion Finder|6.00 USD|[54](https://www.snap.com/political-ads/asset/e35cce0b1a6f33e318365da999a91f97f50e2fac01359275726cb848faeba9f5?mediaType=mp4)|605|FEMALE|18-42|united states|
+|Abortion Finder|18.00 USD|[51](https://www.snap.com/political-ads/asset/1418dcf9fe6cf21daf4a62c6d3fdd9a0d345f79b6cb1791993fd6426c3633702?mediaType=mp4)|2,149|FEMALE|18-42|united states|
+|Abortion Finder|17.00 USD|[52](https://www.snap.com/political-ads/asset/e5e6157c17fdc0b964d0672f43aa54094069c8418dc4c584160480c5f9b6c44f?mediaType=mp4)|2,139|FEMALE|18-42|united states|
+|Abortion Finder|11.00 USD|[53](https://www.snap.com/political-ads/asset/2a31eda80e2d2ad1536836e8124502d8233a698879ecd936e6724683adbb4965?mediaType=mp4)|1,352|FEMALE|18-42|united states|
+|Abortion Finder|8.00 USD|[54](https://www.snap.com/political-ads/asset/e35cce0b1a6f33e318365da999a91f97f50e2fac01359275726cb848faeba9f5?mediaType=mp4)|770|FEMALE|18-42|united states|
 |Abortion Finder|11.00 USD|[55](https://www.snap.com/political-ads/asset/c89abb17c67ecf7ac0c40868a825586d98601ae0e557fb840803fda2485c2d43?mediaType=mp4)|506|FEMALE|18-42|united states|
 |Abortion Finder|10.00 USD|[56](https://www.snap.com/political-ads/asset/664f05f9906f77e8f7c362b5c9f4d6523a05a1717da0ae85c074fe72ccc94262?mediaType=mp4)|495|FEMALE|18-42|united states|
 |Abortion Finder|10.00 USD|[57](https://www.snap.com/political-ads/asset/efc8e7f5630154ba1ad09d84db8099b4ce3eeb466180e99d4826eb0d1108e300?mediaType=mp4)|473|FEMALE|18-42|united states|
