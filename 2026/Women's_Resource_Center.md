@@ -1,7 +1,7 @@
 ## 2026 - Women's Resource Center 
-**Spent**: 2,191.00
+**Spent**: 2,196.00
 
-**Impressions**: 235,537
+**Impressions**: 235,770
 
 **Billing Addresses**: 
 - 1 Manhattanville Road, Ste 202,Purchase,10577,US
@@ -14,4 +14,4 @@
 |Women's Resource Center|527.00 USD|[2](https://www.snap.com/political-ads/asset/3e69ce6d96adb5c1d36549aa16c1e8c5998c22d227f919f2a441dbe87208ced5?mediaType=mp4)|48,558|FEMALE|18-38|united states|US|
 |Women's Resource Center|111.00 USD|[3](https://www.snap.com/political-ads/asset/587411331a5ddf1e458c1e38e29a551f841e1249a4c009ed1495f1d78efba0de?mediaType=mp4)|6,438|FEMALE|16-33|united states|US|
 |Women's Resource Center|112.00 USD|[4](https://www.snap.com/political-ads/asset/3ac1bbdbc5153df0ac399238f1fea6ceb626f378bf0716ef3d5bcaecd17b7b44?mediaType=mp4)|6,086|FEMALE|18-35|united states|US|
-|Women's Resource Center|70.00 USD|[5](https://www.snap.com/political-ads/asset/2cb96659d6528cadabceca1ffc2d31aa2d64079a17ae77651eae800b135b19c3?mediaType=mp4)|2,927|FEMALE|17-35|united states|US|
+|Women's Resource Center|75.00 USD|[5](https://www.snap.com/political-ads/asset/2cb96659d6528cadabceca1ffc2d31aa2d64079a17ae77651eae800b135b19c3?mediaType=mp4)|3,160|FEMALE|17-35|united states|US|
