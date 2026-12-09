@@ -1,7 +1,7 @@
 ## 2026 - Caring Hearts Pregnancy Center 
-**Spent**: 4,151.00
+**Spent**: 4,162.00
 
-**Impressions**: 645,948
+**Impressions**: 646,347
 
 **Billing Addresses**: 
 - 1515 Aldersgate Rd,Little Rock,72205,US
@@ -19,7 +19,7 @@
 |Caring Hearts Pregnancy Center|63.00 USD|[7](https://www.snap.com/political-ads/asset/3a6e00612f5b01b2d7622b0c9b9e13e5750ac377fad493077857f720fe9f0dce?mediaType=mp4)|28,796|FEMALE|18-35|united states|1515 Aldersgate Rd,Little Rock,72205,US|
 |Caring Hearts Pregnancy Center|62.00 USD|[8](https://www.snap.com/political-ads/asset/0d2fbc8126f9d98f90813c37eb245cf6ec924a00c3192e92426517585a9fe4ec?mediaType=mp4)|19,826|FEMALE|18-35|united states|1515 Aldersgate Rd,Little Rock,72205,US|
 |Caring Hearts Pregnancy Center|23.00 USD|[9](https://www.snap.com/political-ads/asset/da6507e1684e31cd1285c7cf6972246feb4f426af105c36176e4ea173102cba8?mediaType=mp4)|10,599|FEMALE|18-35|united states|1515 Aldersgate Rd,Little Rock,72205,US|
-|Stories Marketing|235.00 USD|[10](https://www.snap.com/political-ads/asset/47f00ab4d7651ecbdf3c6f0798d519b2bb691319114ff614b34bdda3d2f6479c?mediaType=mp4)|9,358|FEMALE|18-38|united states|4509 Kings Lake Ct,Chattanooga,37416,US|
+|Stories Marketing|246.00 USD|[10](https://www.snap.com/political-ads/asset/47f00ab4d7651ecbdf3c6f0798d519b2bb691319114ff614b34bdda3d2f6479c?mediaType=mp4)|9,757|FEMALE|18-38|united states|4509 Kings Lake Ct,Chattanooga,37416,US|
 |Caring Hearts Pregnancy Center|27.00 USD|[11](https://www.snap.com/political-ads/asset/3a6e00612f5b01b2d7622b0c9b9e13e5750ac377fad493077857f720fe9f0dce?mediaType=mp4)|8,981|FEMALE|18-35|united states|1515 Aldersgate Rd,Little Rock,72205,US|
 |Caring Hearts Pregnancy Center|20.00 USD|[12](https://www.snap.com/political-ads/asset/914d5ccdeb92e4f792c7a94ef8b4e8d49e96aa55778586bd0e73724e5cdd745d?mediaType=mp4)|8,659|FEMALE|18-35|united states|1515 Aldersgate Rd,Little Rock,72205,US|
 |Caring Hearts Pregnancy Center|60.00 USD|[13](https://www.snap.com/political-ads/asset/f227a349fbcb3b4bc6f65679b3893ebe0a9e016d631ec81eb303b777f6d110d5?mediaType=mp4)|5,952|FEMALE|18-35|united states|1515 Aldersgate Rd,Little Rock,72205,US|

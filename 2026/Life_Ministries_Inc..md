@@ -1,7 +1,7 @@
 ## 2026 - Life Ministries Inc. 
-**Spent**: 2,100.00
+**Spent**: 2,115.00
 
-**Impressions**: 134,293
+**Impressions**: 135,211
 
 **Billing Addresses**: US
 
@@ -14,3 +14,4 @@
 |LIFE Ministries Inc.|300.00 USD|[4](https://www.snap.com/political-ads/asset/26bfe64aa8baf4fe0530e4b47239b8f0430ef3387de6fb38a1850f275d156228?mediaType=mp4)|17,577|FEMALE|18-40|united states|
 |LIFE Ministries Inc.|300.00 USD|[5](https://www.snap.com/political-ads/asset/4f05ccc8382702743c2d9c846fa577c8cbb9ac4f138c2219ea6b655e63032631?mediaType=mp4)|16,021|FEMALE|18-40|united states|
 |LIFE Ministries Inc.|300.00 USD|[6](https://www.snap.com/political-ads/asset/90ee31e43e2fbffd5b02f859b06087e028af60eac46ca403749db1557ee263ad?mediaType=mp4)|15,057||18-40|united states|
+|LIFE Ministries Inc.|15.00 USD|[7](https://www.snap.com/political-ads/asset/0e33994440d2060665a5d6acbe7f63b89ac1d631ae2640a472ca8c054480630a?mediaType=mp4)|918|FEMALE|18-40|united states|

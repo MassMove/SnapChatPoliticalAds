@@ -1,7 +1,7 @@
 ## 2026 - Bedsider 
-**Spent**: 6,651.00
+**Spent**: 6,654.00
 
-**Impressions**: 294,809
+**Impressions**: 295,046
 
 **Billing Addresses**: 1015 15th St NW, Suite 1225,Washington,20005,US
 
@@ -29,5 +29,5 @@
 |Bedsider|59.00 USD|[19](https://www.snap.com/political-ads/asset/722423309ec64248f3bcb1b363634e27e56ff07fda40d970e572046369a81f15?mediaType=mp4)|3,518|FEMALE|18-29|united states|
 |Bedsider|51.00 USD|[20](https://www.snap.com/political-ads/asset/3bb4e29effffaa5c7595a171cd925c64580b44003c9f62e09eae6a8456f24821?mediaType=mp4)|2,658|FEMALE|18-29|united states|
 |Bedsider|38.00 USD|[21](https://www.snap.com/political-ads/asset/b4fffdfab84fc61437ed827b2f06a3e36dc8d3c65f188d01d1a431d7fa0e9ad7?mediaType=mp4)|1,860|FEMALE|18-29|united states|
-|Bedsider|3.00 USD|[22](https://www.snap.com/political-ads/asset/ec32e296377acaa73c5919fd30eca8ddaf0c98873f4621939d0dd8a7a6f45ea9?mediaType=mp4)|464|FEMALE|18-29|united states|
-|Bedsider|0.00 USD|[23](https://www.snap.com/political-ads/asset/ec32e296377acaa73c5919fd30eca8ddaf0c98873f4621939d0dd8a7a6f45ea9?mediaType=mp4)|72|FEMALE|18-29|united states|
+|Bedsider|5.00 USD|[22](https://www.snap.com/political-ads/asset/ec32e296377acaa73c5919fd30eca8ddaf0c98873f4621939d0dd8a7a6f45ea9?mediaType=mp4)|654|FEMALE|18-29|united states|
+|Bedsider|1.00 USD|[23](https://www.snap.com/political-ads/asset/ec32e296377acaa73c5919fd30eca8ddaf0c98873f4621939d0dd8a7a6f45ea9?mediaType=mp4)|119|FEMALE|18-29|united states|

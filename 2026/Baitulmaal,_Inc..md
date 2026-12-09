@@ -1,17 +1,17 @@
 ## 2026 - Baitulmaal, Inc. 
-**Spent**: 12,425.00
+**Spent**: 12,473.00
 
-**Impressions**: 753,345
+**Impressions**: 758,540
 
 **Billing Addresses**: US
 
 |Organization|Spent|Urls|Impressions|Genders|Age Brackets|Country Codes|
 |:---|---:|:---|---:|:---|:---|:---|
-|Baitulmaal  Inc.|3,436.00 USD|[0](https://www.snap.com/political-ads/asset/2e7b6e997e3ee77ad3a8ea9a553e6a41f7f86e7aecb229d66ab5827ba74aafbf?mediaType=mp4)|240,323||18+|united states|
+|Baitulmaal  Inc.|3,451.00 USD|[0](https://www.snap.com/political-ads/asset/2e7b6e997e3ee77ad3a8ea9a553e6a41f7f86e7aecb229d66ab5827ba74aafbf?mediaType=mp4)|241,377||18+|united states|
 |Baitulmaal  Inc.|2,301.00 USD|[1](https://www.snap.com/political-ads/asset/f5d9b9aa00475bdeabb6965e8d8424b277bb3879c5f658a71846d724232d77ec?mediaType=mp4)|137,058||18+|united states|
 |Baitulmaal  Inc.|867.00 USD|[2](https://www.snap.com/political-ads/asset/2dc8dc6bb0a88fd37df06b2f04a3fdc299bb00091101359b3e59dc2ae9b8d34d?mediaType=mp4)|53,289||18+|united states|
 |Baitulmaal  Inc.|629.00 USD|[3](https://www.snap.com/political-ads/asset/350c6fa583e5f0f97fc83d23531cedba29a469c0f65fe4f5ec7c719b1de9c184?mediaType=mp4)|45,475||18+|united states|
-|Baitulmaal  Inc.|163.00 USD|[4](https://www.snap.com/political-ads/asset/f02584ec133c6f6b05bd14f48d872c304f17312e5b76db8e36308df5ae0d039c?mediaType=mp4)|30,508|||united states|
+|Baitulmaal  Inc.|184.00 USD|[4](https://www.snap.com/political-ads/asset/f02584ec133c6f6b05bd14f48d872c304f17312e5b76db8e36308df5ae0d039c?mediaType=mp4)|33,960|||united states|
 |Baitulmaal  Inc.|310.00 USD|[5](https://www.snap.com/political-ads/asset/619ca7639cb9f4fe3ee20669139a6b51a6c173b7c42f27e1fa1eb43c8879ff10?mediaType=mp4)|22,193||18+|united states|
 |Baitulmaal  Inc.|487.00 USD|[6](https://www.snap.com/political-ads/asset/79677568e2501a0b2258e242789108334b9c96ea21cdc7a7c81c817cc0baee53?mediaType=mp4)|21,953||18+|united states|
 |Baitulmaal  Inc.|311.00 USD|[7](https://www.snap.com/political-ads/asset/6cd0cb37e3d258c2df1487efd43ddb0b3a8de041f1fca1c60677bc00a4dd5ba4?mediaType=mp4)|16,572||18+|united states|
@@ -26,10 +26,10 @@
 |Baitulmaal  Inc.|108.00 USD|[16](https://www.snap.com/political-ads/asset/28486dba81a9d4ee86b5c9e326ddb090e4fd64793f5037994947d69a63eabca1?mediaType=png)|4,658||22+|united states|
 |Baitulmaal  Inc.|106.00 USD|[17](https://www.snap.com/political-ads/asset/eb74c2d8ffd2a572796cae317f6588b27e3d58adc1bb0580580018849e1d41d5?mediaType=png)|4,650||22+|united states|
 |Baitulmaal  Inc.|132.00 USD|[18](https://www.snap.com/political-ads/asset/b5ee699ae14073f679203c6b679f51c4d54d00912c7cc801b2971978979680b7?mediaType=png)|4,609||18+|united states|
-|Baitulmaal  Inc.|109.00 USD|[19](https://www.snap.com/political-ads/asset/4d2f5348f70f4f47d4343a8f1dabcb3f1a18ed26c37dcc1235c4bd78feaf563f?mediaType=png)|4,492||22+|united states|
-|Baitulmaal  Inc.|49.00 USD|[20](https://www.snap.com/political-ads/asset/ee1894c27ac433dd2252fa315f81cf71e68d65019a2e292b670d8541f804ea3f?mediaType=mp4)|4,409||18+|united states|
-|Baitulmaal  Inc.|118.00 USD|[21](https://www.snap.com/political-ads/asset/fcc3960a906a331d002e10c6829613fd05dddfc3f599c74724c934d209b3f06c?mediaType=png)|4,171||18+|united states|
-|Baitulmaal  Inc.|65.00 USD|[22](https://www.snap.com/political-ads/asset/409204d2c8d1caf1c8b9627b16b3547b1f6fa73d48767df45a04609d1c96e25d?mediaType=png)|4,097||18+|united states|
+|Baitulmaal  Inc.|72.00 USD|[19](https://www.snap.com/political-ads/asset/409204d2c8d1caf1c8b9627b16b3547b1f6fa73d48767df45a04609d1c96e25d?mediaType=png)|4,510||18+|united states|
+|Baitulmaal  Inc.|109.00 USD|[20](https://www.snap.com/political-ads/asset/4d2f5348f70f4f47d4343a8f1dabcb3f1a18ed26c37dcc1235c4bd78feaf563f?mediaType=png)|4,492||22+|united states|
+|Baitulmaal  Inc.|49.00 USD|[21](https://www.snap.com/political-ads/asset/ee1894c27ac433dd2252fa315f81cf71e68d65019a2e292b670d8541f804ea3f?mediaType=mp4)|4,409||18+|united states|
+|Baitulmaal  Inc.|118.00 USD|[22](https://www.snap.com/political-ads/asset/fcc3960a906a331d002e10c6829613fd05dddfc3f599c74724c934d209b3f06c?mediaType=png)|4,171||18+|united states|
 |Baitulmaal  Inc.|129.00 USD|[23](https://www.snap.com/political-ads/asset/53451e5eec0ea370e6c3332e9775e0cec29be5e6a346760b5e859592bc030238?mediaType=png)|4,070||18+|united states|
 |Baitulmaal  Inc.|54.00 USD|[24](https://www.snap.com/political-ads/asset/dbc707a5fd249c4e202a2f7cddb1d0daaa031db25873248b06877608d7f3f103?mediaType=png)|3,859||22+|united states|
 |Baitulmaal  Inc.|40.00 USD|[25](https://www.snap.com/political-ads/asset/9b0fcdab853fe83d3b28981bc338bf8f91e7d8259a7cbe567b62568f495168c2?mediaType=mp4)|3,621||18+|united states|
@@ -62,16 +62,16 @@
 |Baitulmaal  Inc.|25.00 USD|[52](https://www.snap.com/political-ads/asset/2b4d0e1f997d9896c719ce872ae3233588a4b8c95b5c16a816f40e74580b31a5?mediaType=mp4)|1,586||18+|united states|
 |Baitulmaal  Inc.|76.00 USD|[53](https://www.snap.com/political-ads/asset/e1ee52ea79fe21ccb158bb49c5ea80a613455d89ffe637bab791f8a6e29b2b8d?mediaType=png)|1,563||18+|united states|
 |Baitulmaal  Inc.|44.00 USD|[54](https://www.snap.com/political-ads/asset/7244788e2c84b6e834fb853447737cc22658bc8ae372bbfda6616691ee82bfb1?mediaType=png)|1,500||20+|united states|
-|Baitulmaal  Inc.|45.00 USD|[55](https://www.snap.com/political-ads/asset/16cc33c5a77da56e74e9eb354dcb95006e6746b0d205a8b90891703c5111f48e?mediaType=png)|1,403||18+|united states|
+|Baitulmaal  Inc.|48.00 USD|[55](https://www.snap.com/political-ads/asset/16cc33c5a77da56e74e9eb354dcb95006e6746b0d205a8b90891703c5111f48e?mediaType=png)|1,483||18+|united states|
 |Baitulmaal  Inc.|17.00 USD|[56](https://www.snap.com/political-ads/asset/c44f5d53b71d9a96f380d81b5c806cfa272b33435f8eac1c8ab7398b233fc2ee?mediaType=mp4)|1,385||18+|united states|
 |Baitulmaal  Inc.|24.00 USD|[57](https://www.snap.com/political-ads/asset/080c3bf05ac6f81b7b290db6ad7304d701e8a7508fd540dcdcece7da60ef1c68?mediaType=mp4)|1,384||18+|united states|
 |Baitulmaal  Inc.|28.00 USD|[58](https://www.snap.com/political-ads/asset/350c6fa583e5f0f97fc83d23531cedba29a469c0f65fe4f5ec7c719b1de9c184?mediaType=mp4)|1,298||18+|united states|
 |Baitulmaal  Inc.|28.00 USD|[59](https://www.snap.com/political-ads/asset/350c6fa583e5f0f97fc83d23531cedba29a469c0f65fe4f5ec7c719b1de9c184?mediaType=mp4)|1,286||18+|united states|
 |Baitulmaal  Inc.|40.00 USD|[60](https://www.snap.com/political-ads/asset/2b4d0e1f997d9896c719ce872ae3233588a4b8c95b5c16a816f40e74580b31a5?mediaType=mp4)|1,170||18+|united states|
 |Baitulmaal  Inc.|40.00 USD|[61](https://www.snap.com/political-ads/asset/2b4d0e1f997d9896c719ce872ae3233588a4b8c95b5c16a816f40e74580b31a5?mediaType=mp4)|1,110||18+|united states|
-|Baitulmaal  Inc.|30.00 USD|[62](https://www.snap.com/political-ads/asset/01f8b2ff12fe34bad739cfb09303ca2629b9699385c5d7f25b3c7bbe4950950d?mediaType=png)|947||22+|united states|
-|Baitulmaal  Inc.|15.00 USD|[63](https://www.snap.com/political-ads/asset/7e418823e1dbb13ba0b720fceb9e9b194817b86ab02e17ee7b7ae7addfc67087?mediaType=png)|911||18+|united states|
+|Baitulmaal  Inc.|16.00 USD|[62](https://www.snap.com/political-ads/asset/7e418823e1dbb13ba0b720fceb9e9b194817b86ab02e17ee7b7ae7addfc67087?mediaType=png)|992||18+|united states|
+|Baitulmaal  Inc.|30.00 USD|[63](https://www.snap.com/political-ads/asset/01f8b2ff12fe34bad739cfb09303ca2629b9699385c5d7f25b3c7bbe4950950d?mediaType=png)|947||22+|united states|
 |Baitulmaal  Inc.|26.00 USD|[64](https://www.snap.com/political-ads/asset/89fd4df0c3446719153fa17418dbb76878158ef4d77f5d3597a7870e81bb5a19?mediaType=png)|852||22+|united states|
-|Baitulmaal  Inc.|21.00 USD|[65](https://www.snap.com/political-ads/asset/046750c66a5cc49f79cc4722cbe8154de361b90da43af4f0f8cdd69129d0834e?mediaType=png)|593||20+|united states|
-|Baitulmaal  Inc.|14.00 USD|[66](https://www.snap.com/political-ads/asset/df37b5f07672ebe67512ae79ba40c2db787b9468631dab643c1d3a19cb807a0b?mediaType=png)|497||18+|united states|
+|Baitulmaal  Inc.|15.00 USD|[65](https://www.snap.com/political-ads/asset/df37b5f07672ebe67512ae79ba40c2db787b9468631dab643c1d3a19cb807a0b?mediaType=png)|612||18+|united states|
+|Baitulmaal  Inc.|21.00 USD|[66](https://www.snap.com/political-ads/asset/046750c66a5cc49f79cc4722cbe8154de361b90da43af4f0f8cdd69129d0834e?mediaType=png)|593||20+|united states|
 |Baitulmaal  Inc.|10.00 USD|[67](https://www.snap.com/political-ads/asset/22faf3b142b3d13a7df71c487a04a7816cb6aab15aff430d7ca201bce5e15d53?mediaType=png)|363||20+|united states|
