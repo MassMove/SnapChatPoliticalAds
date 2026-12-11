@@ -1,7 +1,7 @@
 ## 2026 - SOS-Barnebyer 
-**Spent**: 45,464.00
+**Spent**: 43,299.00
 
-**Impressions**: 1,060,380
+**Impressions**: 1,006,260
 
 **Billing Addresses**: Johanna Wolls Väg 18, 2XL Online,Kävlinge,24436,SE
 
@@ -13,5 +13,4 @@
 |2XL Online|5,055.00 NOK|[3](https://www.snap.com/political-ads/asset/d976a9e1dcf49fadaab120944cbb7f2746191ae46aa59c503872a0664c763f5b?mediaType=png)|129,444||25+|norway|
 |2XL Online|4,145.00 NOK|[4](https://www.snap.com/political-ads/asset/1208647817142a8a93d9611ae371a799aa2e2d1ef2b4b8f0eb574b2967805efe?mediaType=png)|108,663||25+|norway|
 |2XL Online|2,083.00 NOK|[5](https://www.snap.com/political-ads/asset/4038881962b0b0bfff2e8760274724d66a3afd49a33c25d01a4223da4cafcdc0?mediaType=png)|55,747||25+|norway|
-|2XL Online|2,165.00 NOK|[6](https://www.snap.com/political-ads/asset/9183140969a6c401d4b7894a9e0051832b886c455172c85e23799f74fe8d9ce9?mediaType=png)|54,120||25+|norway|
-|2XL Online|1,547.00 NOK|[7](https://www.snap.com/political-ads/asset/00d5be67ca4ddc1e859cf38ae0cb60d85f113a580d338a4344ad1126acd10abf?mediaType=png)|43,323||25+|norway|
+|2XL Online|1,547.00 NOK|[6](https://www.snap.com/political-ads/asset/00d5be67ca4ddc1e859cf38ae0cb60d85f113a580d338a4344ad1126acd10abf?mediaType=png)|43,323||25+|norway|

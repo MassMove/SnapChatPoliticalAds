@@ -2,11 +2,11 @@
 |Advertiser|Spent|Impressions|Genders|Age Brackets|Country Codes|
 |:---|---:|---:|:---|:---|:---|
 |[ElectionsCanada/ÉlectionsCanada](ElectionsCanada_ÉlectionsCanada.md) - Cossette Media Inc|496,359.00 CAD|181,467,072||16+, 16-17, 18+, 18-24, 18-34|canada|
-|[Human Appeal France](Human_Appeal_France.md) - ORIXA MEDIA|381,225.00 EUR|153,285,331||18+|france|
+|[Human Appeal France](Human_Appeal_France.md) - ORIXA MEDIA|381,232.00 EUR|153,291,434||18+|france|
 |[FDTN to Combat Antisemitism](FDTN_to_Combat_Antisemitism.md) - standup2jewhate|649,983.00 USD|117,469,815||18-34|united states|
 |[Fremskrittspartiet](Fremskrittspartiet.md) - Los & Co|178,944.00 EUR|104,700,513||18+, 18-30|norway|
 |[Electoral Commission](Electoral_Commission.md) - Agenda Media|179,892.00 GBP|91,876,511||18-24, 25+|united kingdom|
-|[Human Appeal](Human_Appeal.md) - Human Appeal|385,600.00 GBP|77,536,539||18+, 20+|united kingdom|
+|[Human Appeal](Human_Appeal.md) - Human Appeal|385,639.00 GBP|77,540,789||18+, 20+|united kingdom|
 |[SOS-barnebyer](SOS-barnebyer.md) - 2XL Online|874,827.00 NOK|73,984,551||18+, 25+|norway|
 |[Høyre](Høyre.md) - Amidays|2,439,061.00 NOK|67,916,331||18+, 18-25, 18-30, 18-45, 18-50, 25-35, 26-35, 35+|norway|
 |[Trumpet of Patriots](Trumpet_of_Patriots.md) - Trumpet of Patriots: Trumpet of Patriots|902,385.00 AUD|48,670,348||16-40, 18+, 20+|australia|
@@ -102,7 +102,7 @@
 |[American Civil Liberties Union](American_Civil_Liberties_Union.md) - Bully Pulpit Interactive|27,367.00 USD|1,430,846||18-35|united states|
 |[Anchor of Hope](Anchor_of_Hope.md) - Anchor of Hope|2,611.00 USD|1,416,401|FEMALE|18+|united states|
 |[Planned Parenthood](Planned_Parenthood.md) - M&R Strategic Services  Inc.|19,806.00 USD|1,415,001|FEMALE|18+, 18-35|united states|
-|[Avant Garde Media](Avant_Garde_Media.md) - MI Digital Solution|33,096.00 USD|1,395,771|FEMALE|18+, 18-45, 21+, 21-45|united states|
+|[Avant Garde Media](Avant_Garde_Media.md) - MI Digital Solution|33,129.00 USD|1,397,941|FEMALE|18+, 18-45, 21+, 21-45|united states|
 |[WALKINSHAW FOR CONGRESS](WALKINSHAW_FOR_CONGRESS.md) - BCom Solutions: Walkinshaw for Congress|4,000.00 USD|1,345,125||18+|united states|
 |[Manraj Thukral](Manraj_Thukral.md) - Adsol|3,087.00 INR|1,309,804||18+|india|
 |[Østfold fylkeskommune](Østfold_fylkeskommune.md) - Ostfold fylkeskommune: Stortingsvalg 2025|2,258.00 USD|1,307,434||18+, 18-35, 35+|norway|
