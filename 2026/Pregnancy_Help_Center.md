@@ -1,10 +1,10 @@
 ## 2026 - Pregnancy Help Center 
-**Spent**: 263.00
+**Spent**: 272.00
 
-**Impressions**: 24,564
+**Impressions**: 25,418
 
 **Billing Addresses**: 4509 Kings Lake Court,Chattanooga,37416,US
 
 |Organization|Spent|Urls|Impressions|Genders|Age Brackets|Country Codes|
 |:---|---:|:---|---:|:---|:---|:---|
-|Stories Marketing|263.00 USD|[0](https://www.snap.com/political-ads/asset/287750effe4fce5165655f00c45a13bbf2bf1502abcd380259f0766b6c7bb90c?mediaType=mp4)|24,564|FEMALE|16-38|united states|
+|Stories Marketing|272.00 USD|[0](https://www.snap.com/political-ads/asset/287750effe4fce5165655f00c45a13bbf2bf1502abcd380259f0766b6c7bb90c?mediaType=mp4)|25,418|FEMALE|16-38|united states|

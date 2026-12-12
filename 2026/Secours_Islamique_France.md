@@ -1,7 +1,7 @@
 ## 2026 - Secours Islamique France 
-**Spent**: 21,198.00
+**Spent**: 21,409.00
 
-**Impressions**: 13,982,221
+**Impressions**: 14,062,298
 
 **Billing Addresses**: FR
 
@@ -16,15 +16,15 @@
 |Secours Islamique France|452.00 EUR|[6](https://www.snap.com/political-ads/asset/e394ccfd338b18d6fb5d7020455d2bfa3b542ea882a4d310f11f07f1169382a0?mediaType=mp4)|227,903||20-45|france|
 |Secours Islamique France|188.00 EUR|[7](https://www.snap.com/political-ads/asset/1ea320dc9fe2a4c125ab41ba7be2fd0f34414906c48933ac5744fd69b8a95351?mediaType=mp4)|89,537||20-45|france|
 |Secours Islamique France|104.00 EUR|[8](https://www.snap.com/political-ads/asset/2edb8f4babaf5c7b808f93f60eb50a4ee7f5fbed48686255803001db56addbbd?mediaType=mp4)|60,122||20-45|france|
-|Secours Islamique France|27.00 EUR|[9](https://www.snap.com/political-ads/asset/c009879fc9a00df2356701baa56d68453e735b055acda74897cfcf04cb5bd560?mediaType=mp4)|18,810||20-45|france|
-|Secours Islamique France|26.00 EUR|[10](https://www.snap.com/political-ads/asset/300bf9cf407ef3246d56cb06e2bee0e94a1be3b979f7df29172d83dc0cab1c08?mediaType=mp4)|17,723||20-45|france|
-|Secours Islamique France|25.00 EUR|[11](https://www.snap.com/political-ads/asset/94a87e2a2639a1058f949792a47f7b362b1760b3f6afe868e18469acdf2817b9?mediaType=mp4)|17,634||20-45|france|
-|Secours Islamique France|25.00 EUR|[12](https://www.snap.com/political-ads/asset/4a9d6f327c263ef4462f4df84650f58ff7210f12880ffaedd1ddb272e1f1ac50?mediaType=mp4)|17,516||20-45|france|
-|Secours Islamique France|24.00 EUR|[13](https://www.snap.com/political-ads/asset/f33d3db5e42d6360ce6a59b71d609ac95e89c353cdd16784f0bf851f97b4f9fe?mediaType=mp4)|17,025||20-45|france|
-|Secours Islamique France|24.00 EUR|[14](https://www.snap.com/political-ads/asset/bc51876e4c7f3e24880e5668c56c60ad5706ad2ba66685d2f518fa1e2b8d2807?mediaType=mp4)|17,015||20-45|france|
-|Secours Islamique France|26.00 EUR|[15](https://www.snap.com/political-ads/asset/9e0030807ebc0876ba5a59d8a2df945459327b642f79777ff8928c73f77063e6?mediaType=mp4)|13,621||18+|france|
-|Secours Islamique France|25.00 EUR|[16](https://www.snap.com/political-ads/asset/8d6c7b6fc6cb112ad80356544121c528f8c6257770cad9e5752b4c8c82e0e770?mediaType=mp4)|12,170||18+|france|
-|Secours Islamique France|16.00 EUR|[17](https://www.snap.com/political-ads/asset/ab49005d9e252220a4abcb30ce9d0de90bce9d4bcaeff69522d3c7dceced2e5a?mediaType=mp4)|4,892||18+|france|
-|Secours Islamique France|9.00 EUR|[18](https://www.snap.com/political-ads/asset/31143c99f91f7061acd3808d0de464bac332ca77cca6ba15976dfda558ff9586?mediaType=mp4)|4,673||18+|france|
-|Secours Islamique France|5.00 EUR|[19](https://www.snap.com/political-ads/asset/c9751fe18d5f59d8bbadb59e1e1d322b368355a057009c3b16e3616dbabe16b6?mediaType=mp4)|2,827||18+|france|
-|Secours Islamique France|7.00 EUR|[20](https://www.snap.com/political-ads/asset/cf3458b7080ad7e8295211d89cc0a2a5044347d5e2ff1b8b0cba5b9dda1d5544?mediaType=mp4)|2,807||18+|france|
+|Secours Islamique France|85.00 EUR|[9](https://www.snap.com/political-ads/asset/9e0030807ebc0876ba5a59d8a2df945459327b642f79777ff8928c73f77063e6?mediaType=mp4)|35,391||18+|france|
+|Secours Islamique France|79.00 EUR|[10](https://www.snap.com/political-ads/asset/8d6c7b6fc6cb112ad80356544121c528f8c6257770cad9e5752b4c8c82e0e770?mediaType=mp4)|34,974||18+|france|
+|Secours Islamique France|27.00 EUR|[11](https://www.snap.com/political-ads/asset/c009879fc9a00df2356701baa56d68453e735b055acda74897cfcf04cb5bd560?mediaType=mp4)|18,810||20-45|france|
+|Secours Islamique France|57.00 EUR|[12](https://www.snap.com/political-ads/asset/ab49005d9e252220a4abcb30ce9d0de90bce9d4bcaeff69522d3c7dceced2e5a?mediaType=mp4)|18,308||18+|france|
+|Secours Islamique France|26.00 EUR|[13](https://www.snap.com/political-ads/asset/300bf9cf407ef3246d56cb06e2bee0e94a1be3b979f7df29172d83dc0cab1c08?mediaType=mp4)|17,723||20-45|france|
+|Secours Islamique France|25.00 EUR|[14](https://www.snap.com/political-ads/asset/94a87e2a2639a1058f949792a47f7b362b1760b3f6afe868e18469acdf2817b9?mediaType=mp4)|17,634||20-45|france|
+|Secours Islamique France|25.00 EUR|[15](https://www.snap.com/political-ads/asset/4a9d6f327c263ef4462f4df84650f58ff7210f12880ffaedd1ddb272e1f1ac50?mediaType=mp4)|17,516||20-45|france|
+|Secours Islamique France|24.00 EUR|[16](https://www.snap.com/political-ads/asset/f33d3db5e42d6360ce6a59b71d609ac95e89c353cdd16784f0bf851f97b4f9fe?mediaType=mp4)|17,025||20-45|france|
+|Secours Islamique France|24.00 EUR|[17](https://www.snap.com/political-ads/asset/bc51876e4c7f3e24880e5668c56c60ad5706ad2ba66685d2f518fa1e2b8d2807?mediaType=mp4)|17,015||20-45|france|
+|Secours Islamique France|31.00 EUR|[18](https://www.snap.com/political-ads/asset/31143c99f91f7061acd3808d0de464bac332ca77cca6ba15976dfda558ff9586?mediaType=mp4)|14,293||18+|france|
+|Secours Islamique France|31.00 EUR|[19](https://www.snap.com/political-ads/asset/cf3458b7080ad7e8295211d89cc0a2a5044347d5e2ff1b8b0cba5b9dda1d5544?mediaType=mp4)|9,896||18+|france|
+|Secours Islamique France|16.00 EUR|[20](https://www.snap.com/political-ads/asset/c9751fe18d5f59d8bbadb59e1e1d322b368355a057009c3b16e3616dbabe16b6?mediaType=mp4)|8,205||18+|france|
