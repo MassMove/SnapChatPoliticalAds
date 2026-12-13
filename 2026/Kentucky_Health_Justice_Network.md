@@ -1,11 +1,11 @@
 ## 2026 - Kentucky Health Justice Network 
-**Spent**: 3,396.00
+**Spent**: 3,780.00
 
-**Impressions**: 306,701
+**Impressions**: 342,505
 
 **Billing Addresses**: US
 
 |Organization|Spent|Urls|Impressions|Genders|Age Brackets|Country Codes|
 |:---|---:|:---|---:|:---|:---|:---|
-|Neta Collab|2,509.00 USD|[0](https://www.snap.com/political-ads/asset/303e49e007dc8fecc09826ab9759443b966b756196585117665066ab5674bb19?mediaType=mp4)|253,275||18-44|united states|
-|Neta Collab|887.00 USD|[1](https://www.snap.com/political-ads/asset/5c21feee8d2301682c4b812e57ad6c68924b01b6884e01281814a137ed278b26?mediaType=mp4)|53,426||18-44|united states|
+|Neta Collab|2,791.00 USD|[0](https://www.snap.com/political-ads/asset/303e49e007dc8fecc09826ab9759443b966b756196585117665066ab5674bb19?mediaType=mp4)|282,513||18-44|united states|
+|Neta Collab|989.00 USD|[1](https://www.snap.com/political-ads/asset/5c21feee8d2301682c4b812e57ad6c68924b01b6884e01281814a137ed278b26?mediaType=mp4)|59,992||18-44|united states|
