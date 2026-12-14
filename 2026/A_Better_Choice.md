@@ -1,10 +1,10 @@
 ## 2026 - A Better Choice 
-**Spent**: 286.00
+**Spent**: 298.00
 
-**Impressions**: 13,102
+**Impressions**: 13,610
 
 **Billing Addresses**: 4509 Kings Lake Ct,Chattanooga,37416,US
 
 |Organization|Spent|Urls|Impressions|Genders|Age Brackets|Country Codes|
 |:---|---:|:---|---:|:---|:---|:---|
-|Stories Marketing|286.00 USD|[0](https://www.snap.com/political-ads/asset/ccdfdb6c4e626d89c88da2b839f8c433875e12a58021a97627d22cef182b7b3b?mediaType=mp4)|13,102|FEMALE|17-35|united states|
+|Stories Marketing|298.00 USD|[0](https://www.snap.com/political-ads/asset/ccdfdb6c4e626d89c88da2b839f8c433875e12a58021a97627d22cef182b7b3b?mediaType=mp4)|13,610|FEMALE|17-35|united states|
