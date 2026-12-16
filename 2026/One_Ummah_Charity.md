@@ -1,56 +1,56 @@
 ## 2026 - One Ummah Charity 
-**Spent**: 12,154.00
+**Spent**: 12,183.00
 
-**Impressions**: 2,530,831
+**Impressions**: 2,540,853
 
 **Billing Addresses**: GB
 
 |Organization|Spent|Urls|Impressions|Genders|Age Brackets|Country Codes|
 |:---|---:|:---|---:|:---|:---|:---|
-|One Ummah Charity|899.00 GBP|[0](https://www.snap.com/political-ads/asset/d70406c7189e9edd9a34f34aa4b7f9d90b7ecdcd0b863823effc05e4d8c00c48?mediaType=mp4)|223,321||18+|united kingdom|
+|One Ummah Charity|901.00 GBP|[0](https://www.snap.com/political-ads/asset/d70406c7189e9edd9a34f34aa4b7f9d90b7ecdcd0b863823effc05e4d8c00c48?mediaType=mp4)|223,811||18+|united kingdom|
 |One Ummah Charity|1,209.00 GBP|[1](https://www.snap.com/political-ads/asset/9dd1e64363f9a8f860da1d25975f05ca46b07a9ddf2d31d3876787ade85515ce?mediaType=mp4)|222,470||18+|united kingdom|
-|One Ummah Charity|990.00 GBP|[2](https://www.snap.com/political-ads/asset/db05e11cc759c68fcbeff7e3c0aa802cedf4c6f9dab716de4cc971130d7ac19b?mediaType=mp4)|176,831||18+|united kingdom|
-|One Ummah Charity|1,081.00 GBP|[3](https://www.snap.com/political-ads/asset/b54bc8c19c331e821921a4791bf31dd2675b531dc7af22ca902cdc49d739792b?mediaType=mp4)|164,781||22+|united kingdom|
-|One Ummah Charity|861.00 GBP|[4](https://www.snap.com/political-ads/asset/f495667f97547cf1291df8695c8e09a512104150d085944a39d60e8a4eb454b5?mediaType=png)|162,113||22+|united kingdom|
-|One Ummah Charity|708.00 GBP|[5](https://www.snap.com/political-ads/asset/6fdf2c7cf347b6bd8ef533b9cd1b608d3e7a62111e41a13e1ae1a553186eb665?mediaType=png)|150,613||18+|united kingdom|
-|One Ummah Charity|387.00 GBP|[6](https://www.snap.com/political-ads/asset/7a93f1f04334b2d8dd311312d2ced5f2a2bc94e1f2c7b85cd3c492267ed54091?mediaType=png)|90,127||18+|united kingdom|
-|One Ummah Charity|320.00 GBP|[7](https://www.snap.com/political-ads/asset/2edbf900b7dac49c8ffd037a7e95357fc1d2f287036e10061cfab0bd62fcd960?mediaType=png)|85,738||20+|united kingdom|
-|One Ummah Charity|309.00 GBP|[8](https://www.snap.com/political-ads/asset/e963c12c959d1b1ab7b8b54e4f33bd0a81ee8875ebdc9ae6a6ccc2630dde1e67?mediaType=png)|79,652||18+|united kingdom|
-|One Ummah Charity|355.00 GBP|[9](https://www.snap.com/political-ads/asset/9fc35ab1f9d981cc34f2c4273f2682bfb220abce7d6b43c52ec22f0709c4a3ca?mediaType=png)|64,701||18+|united kingdom|
-|One Ummah Charity|241.00 GBP|[10](https://www.snap.com/political-ads/asset/411f100f48929e5961c8c24de9543114796b99360073428875ff0451328e961c?mediaType=png)|61,209||20+|united kingdom|
+|One Ummah Charity|992.00 GBP|[2](https://www.snap.com/political-ads/asset/db05e11cc759c68fcbeff7e3c0aa802cedf4c6f9dab716de4cc971130d7ac19b?mediaType=mp4)|177,648||18+|united kingdom|
+|One Ummah Charity|1,083.00 GBP|[3](https://www.snap.com/political-ads/asset/b54bc8c19c331e821921a4791bf31dd2675b531dc7af22ca902cdc49d739792b?mediaType=mp4)|165,159||22+|united kingdom|
+|One Ummah Charity|863.00 GBP|[4](https://www.snap.com/political-ads/asset/f495667f97547cf1291df8695c8e09a512104150d085944a39d60e8a4eb454b5?mediaType=png)|162,916||22+|united kingdom|
+|One Ummah Charity|710.00 GBP|[5](https://www.snap.com/political-ads/asset/6fdf2c7cf347b6bd8ef533b9cd1b608d3e7a62111e41a13e1ae1a553186eb665?mediaType=png)|151,448||18+|united kingdom|
+|One Ummah Charity|389.00 GBP|[6](https://www.snap.com/political-ads/asset/7a93f1f04334b2d8dd311312d2ced5f2a2bc94e1f2c7b85cd3c492267ed54091?mediaType=png)|90,706||18+|united kingdom|
+|One Ummah Charity|321.00 GBP|[7](https://www.snap.com/political-ads/asset/2edbf900b7dac49c8ffd037a7e95357fc1d2f287036e10061cfab0bd62fcd960?mediaType=png)|86,019||20+|united kingdom|
+|One Ummah Charity|311.00 GBP|[8](https://www.snap.com/political-ads/asset/e963c12c959d1b1ab7b8b54e4f33bd0a81ee8875ebdc9ae6a6ccc2630dde1e67?mediaType=png)|80,473||18+|united kingdom|
+|One Ummah Charity|355.00 GBP|[9](https://www.snap.com/political-ads/asset/9fc35ab1f9d981cc34f2c4273f2682bfb220abce7d6b43c52ec22f0709c4a3ca?mediaType=png)|64,737||18+|united kingdom|
+|One Ummah Charity|241.00 GBP|[10](https://www.snap.com/political-ads/asset/411f100f48929e5961c8c24de9543114796b99360073428875ff0451328e961c?mediaType=png)|61,300||20+|united kingdom|
 |One Ummah Charity|358.00 GBP|[11](https://www.snap.com/political-ads/asset/66114aa70b0e071dd1c7b28e08ddab0d17243fac9beeed2b976679b071374b84?mediaType=mp4)|59,101||20+|united kingdom|
-|One Ummah Charity|257.00 GBP|[12](https://www.snap.com/political-ads/asset/a5adeea230e583a85c4f9d0ef866a2e59b0f6d84136f468cd8a17579839d1334?mediaType=png)|51,498||22+|united kingdom|
-|One Ummah Charity|195.00 GBP|[13](https://www.snap.com/political-ads/asset/f175ed4f59e25dd22cf8b42b54b98b80703e7c4cc29c8917a7fb1ae89125b459?mediaType=png)|48,009||18+|united kingdom|
-|One Ummah Charity|162.00 GBP|[14](https://www.snap.com/political-ads/asset/230d01f1acc31faa8b1fae4fbcb025b46974fc25027ccde7888c71f675166a83?mediaType=png)|46,117||18+|united kingdom|
-|One Ummah Charity|154.00 GBP|[15](https://www.snap.com/political-ads/asset/f385bbde0520a7a5c613dd1abd56768b354633827d125d3a31791a246a061b70?mediaType=png)|41,963||18+|united kingdom|
-|One Ummah Charity|123.00 GBP|[16](https://www.snap.com/political-ads/asset/a3ad6485fca7de2da85a2c3103118ab86cfa8e699aa62fda92a065570a5764fe?mediaType=png)|40,364||18+|united kingdom|
-|One Ummah Charity|201.00 GBP|[17](https://www.snap.com/political-ads/asset/ad769ec12414ad4285daa15ce38043567baec3ac65c7a3e22029b882d310e517?mediaType=mp4)|39,215||22+|united kingdom|
-|One Ummah Charity|139.00 GBP|[18](https://www.snap.com/political-ads/asset/59c755d264abcfa11e1ab6eb4c508d8c4301ba3ca91fb17951df98e942cb535e?mediaType=png)|38,089||18+|united kingdom|
-|One Ummah Charity|207.00 GBP|[19](https://www.snap.com/political-ads/asset/945709837d89a6dded1c5509720be18f2203d76510aae90ec0564eba26b03e77?mediaType=png)|32,755||18+|united kingdom|
-|One Ummah Charity|132.00 GBP|[20](https://www.snap.com/political-ads/asset/eb3ab816e9e3141f5474c8ded76398aa9db8c3544855e6061db25347f51e66f4?mediaType=png)|32,171||18+|united kingdom|
-|One Ummah Charity|132.00 GBP|[21](https://www.snap.com/political-ads/asset/f5bfd971d9eb2744422ce125ed411672dcc126500351bcab2523ee09f0907900?mediaType=png)|32,045||18+|united kingdom|
-|One Ummah Charity|145.00 GBP|[22](https://www.snap.com/political-ads/asset/8b8dec7fe0809b8c8b7e5179afdcd65f6dc8de6608a1294051430fbeed381f9a?mediaType=png)|30,960||22+|united kingdom|
-|One Ummah Charity|122.00 GBP|[23](https://www.snap.com/political-ads/asset/e7fdf821df637f612c95f3b75b9d93fd7f1a9365bbebc40554e3d97fcbad4c9e?mediaType=png)|28,836||22+|united kingdom|
+|One Ummah Charity|258.00 GBP|[12](https://www.snap.com/political-ads/asset/a5adeea230e583a85c4f9d0ef866a2e59b0f6d84136f468cd8a17579839d1334?mediaType=png)|51,913||22+|united kingdom|
+|One Ummah Charity|195.00 GBP|[13](https://www.snap.com/political-ads/asset/f175ed4f59e25dd22cf8b42b54b98b80703e7c4cc29c8917a7fb1ae89125b459?mediaType=png)|48,058||18+|united kingdom|
+|One Ummah Charity|163.00 GBP|[14](https://www.snap.com/political-ads/asset/230d01f1acc31faa8b1fae4fbcb025b46974fc25027ccde7888c71f675166a83?mediaType=png)|46,271||18+|united kingdom|
+|One Ummah Charity|155.00 GBP|[15](https://www.snap.com/political-ads/asset/f385bbde0520a7a5c613dd1abd56768b354633827d125d3a31791a246a061b70?mediaType=png)|42,359||18+|united kingdom|
+|One Ummah Charity|124.00 GBP|[16](https://www.snap.com/political-ads/asset/a3ad6485fca7de2da85a2c3103118ab86cfa8e699aa62fda92a065570a5764fe?mediaType=png)|40,996||18+|united kingdom|
+|One Ummah Charity|201.00 GBP|[17](https://www.snap.com/political-ads/asset/ad769ec12414ad4285daa15ce38043567baec3ac65c7a3e22029b882d310e517?mediaType=mp4)|39,292||22+|united kingdom|
+|One Ummah Charity|139.00 GBP|[18](https://www.snap.com/political-ads/asset/59c755d264abcfa11e1ab6eb4c508d8c4301ba3ca91fb17951df98e942cb535e?mediaType=png)|38,260||18+|united kingdom|
+|One Ummah Charity|208.00 GBP|[19](https://www.snap.com/political-ads/asset/945709837d89a6dded1c5509720be18f2203d76510aae90ec0564eba26b03e77?mediaType=png)|32,935||18+|united kingdom|
+|One Ummah Charity|133.00 GBP|[20](https://www.snap.com/political-ads/asset/eb3ab816e9e3141f5474c8ded76398aa9db8c3544855e6061db25347f51e66f4?mediaType=png)|32,455||18+|united kingdom|
+|One Ummah Charity|133.00 GBP|[21](https://www.snap.com/political-ads/asset/f5bfd971d9eb2744422ce125ed411672dcc126500351bcab2523ee09f0907900?mediaType=png)|32,306||18+|united kingdom|
+|One Ummah Charity|145.00 GBP|[22](https://www.snap.com/political-ads/asset/8b8dec7fe0809b8c8b7e5179afdcd65f6dc8de6608a1294051430fbeed381f9a?mediaType=png)|30,982||22+|united kingdom|
+|One Ummah Charity|122.00 GBP|[23](https://www.snap.com/political-ads/asset/e7fdf821df637f612c95f3b75b9d93fd7f1a9365bbebc40554e3d97fcbad4c9e?mediaType=png)|28,943||22+|united kingdom|
 |One Ummah Charity|79.00 GBP|[24](https://www.snap.com/political-ads/asset/e1bf7a2bc80a096fff574c86463bc06ef613760f6ae8807b1b15ca1ea0008fa4?mediaType=png)|27,975||18+|united kingdom|
 |One Ummah Charity|55.00 GBP|[25](https://www.snap.com/political-ads/asset/4fd85a0f2a7332994b6537460f3ce98650d404f0d7eb97da784f47da2372746b?mediaType=png)|27,936||18+|united kingdom|
-|One Ummah Charity|100.00 GBP|[26](https://www.snap.com/political-ads/asset/ea835549c99e985576cbb68b49c0e7fe5b9be83c28647be7209e32d3eb72652f?mediaType=png)|27,113||18+|united kingdom|
-|One Ummah Charity|117.00 GBP|[27](https://www.snap.com/political-ads/asset/dbccd5b7de48eb329aeaf005a6b713fcb14182776ad523584bbc5f75fc81d5b5?mediaType=mp4)|27,044||20+|united kingdom|
+|One Ummah Charity|117.00 GBP|[26](https://www.snap.com/political-ads/asset/dbccd5b7de48eb329aeaf005a6b713fcb14182776ad523584bbc5f75fc81d5b5?mediaType=mp4)|27,133||20+|united kingdom|
+|One Ummah Charity|100.00 GBP|[27](https://www.snap.com/political-ads/asset/ea835549c99e985576cbb68b49c0e7fe5b9be83c28647be7209e32d3eb72652f?mediaType=png)|27,113||18+|united kingdom|
 |One Ummah Charity|72.00 GBP|[28](https://www.snap.com/political-ads/asset/3898f0a2dec66cf38e25904058416cf2d57c384123451587c659068389eb47d7?mediaType=mp4)|20,810||18+|united kingdom|
-|One Ummah Charity|138.00 GBP|[29](https://www.snap.com/political-ads/asset/34c8b2b5914826e283617621284e1a6ad7326a90a52aba8e9bacf7e0f83e5e62?mediaType=mp4)|20,762||18+|united kingdom|
-|One Ummah Charity|123.00 GBP|[30](https://www.snap.com/political-ads/asset/76598c2e3535802126e9f8bc03ae987ea83461919479ead87b47c1817e7c6277?mediaType=png)|20,629||22+|united kingdom|
-|One Ummah Charity|95.00 GBP|[31](https://www.snap.com/political-ads/asset/eaaf6f94871417632fbd61d99ce2faef29a00d59afb252a45cfa1c0f22ffe314?mediaType=png)|19,667||18+|united kingdom|
-|One Ummah Charity|94.00 GBP|[32](https://www.snap.com/political-ads/asset/28e653796195e5618aa9427768ebd6d4c686d444187123f5feb50001b8a367ad?mediaType=png)|18,785||18+|united kingdom|
-|One Ummah Charity|127.00 GBP|[33](https://www.snap.com/political-ads/asset/6e80c234a203b07db545877acfc2ed6b1c7fa1250a15f2db0e875cb622514b05?mediaType=png)|18,754||18+|united kingdom|
+|One Ummah Charity|124.00 GBP|[29](https://www.snap.com/political-ads/asset/76598c2e3535802126e9f8bc03ae987ea83461919479ead87b47c1817e7c6277?mediaType=png)|20,803||22+|united kingdom|
+|One Ummah Charity|138.00 GBP|[30](https://www.snap.com/political-ads/asset/34c8b2b5914826e283617621284e1a6ad7326a90a52aba8e9bacf7e0f83e5e62?mediaType=mp4)|20,762||18+|united kingdom|
+|One Ummah Charity|95.00 GBP|[31](https://www.snap.com/political-ads/asset/eaaf6f94871417632fbd61d99ce2faef29a00d59afb252a45cfa1c0f22ffe314?mediaType=png)|19,738||18+|united kingdom|
+|One Ummah Charity|127.00 GBP|[32](https://www.snap.com/political-ads/asset/6e80c234a203b07db545877acfc2ed6b1c7fa1250a15f2db0e875cb622514b05?mediaType=png)|18,994||18+|united kingdom|
+|One Ummah Charity|94.00 GBP|[33](https://www.snap.com/political-ads/asset/28e653796195e5618aa9427768ebd6d4c686d444187123f5feb50001b8a367ad?mediaType=png)|18,923||18+|united kingdom|
 |One Ummah Charity|82.00 GBP|[34](https://www.snap.com/political-ads/asset/7673141d5feee2842ba13128026b06ec9b657753564f819272598cd16f6a986d?mediaType=png)|18,733||18+|united kingdom|
-|One Ummah Charity|91.00 GBP|[35](https://www.snap.com/political-ads/asset/5aa63f65f1d4e5ad3baac9e54bcb914d4afbd4c61fdb9e1d03c139284941fb16?mediaType=png)|18,375||20+|united kingdom|
+|One Ummah Charity|92.00 GBP|[35](https://www.snap.com/political-ads/asset/5aa63f65f1d4e5ad3baac9e54bcb914d4afbd4c61fdb9e1d03c139284941fb16?mediaType=png)|18,539||20+|united kingdom|
 |One Ummah Charity|45.00 GBP|[36](https://www.snap.com/political-ads/asset/1278e695e5254d6467dcc6f084b291ba93661715a3da28a14ac68c9462b7bafc?mediaType=png)|17,898||18+|united kingdom|
-|One Ummah Charity|104.00 GBP|[37](https://www.snap.com/political-ads/asset/d21ee6a85cc037eb7fd910827a76fa088673cb7a11932c21c5d23c1ed09520a2?mediaType=png)|17,542||20+|united kingdom|
-|One Ummah Charity|78.00 GBP|[38](https://www.snap.com/political-ads/asset/46f513dbc49fb192e1ed96dd19b6e43e814e5694b0237503b269bde54e072cbb?mediaType=png)|16,419||18+|united kingdom|
-|One Ummah Charity|86.00 GBP|[39](https://www.snap.com/political-ads/asset/2272962dde68551c0fb999af94bfb59096b96323a1c49f4cd5ee128b23184b3e?mediaType=png)|15,956||18+|united kingdom|
-|One Ummah Charity|74.00 GBP|[40](https://www.snap.com/political-ads/asset/5eb20b31c6e37e1bd5cb1fc2a3dc352cc37b8ae6510d75d20387b16cb1e158fa?mediaType=png)|14,761||18+|united kingdom|
-|One Ummah Charity|54.00 GBP|[41](https://www.snap.com/political-ads/asset/a7876b2ca9c18d2491eb8c0f016f368763bc9ec489dde931e70ab19cbd2b8b19?mediaType=mp4)|14,462||18+|united kingdom|
-|One Ummah Charity|109.00 GBP|[42](https://www.snap.com/political-ads/asset/06914a5f8e1f8a68c0286f3a34463f05e6e25c0adc8d5df5c499e91e3c51fb71?mediaType=mp4)|14,404||18+|united kingdom|
-|One Ummah Charity|77.00 GBP|[43](https://www.snap.com/political-ads/asset/34c8b2b5914826e283617621284e1a6ad7326a90a52aba8e9bacf7e0f83e5e62?mediaType=mp4)|11,136||18+|united kingdom|
+|One Ummah Charity|104.00 GBP|[37](https://www.snap.com/political-ads/asset/d21ee6a85cc037eb7fd910827a76fa088673cb7a11932c21c5d23c1ed09520a2?mediaType=png)|17,612||20+|united kingdom|
+|One Ummah Charity|79.00 GBP|[38](https://www.snap.com/political-ads/asset/46f513dbc49fb192e1ed96dd19b6e43e814e5694b0237503b269bde54e072cbb?mediaType=png)|16,663||18+|united kingdom|
+|One Ummah Charity|87.00 GBP|[39](https://www.snap.com/political-ads/asset/2272962dde68551c0fb999af94bfb59096b96323a1c49f4cd5ee128b23184b3e?mediaType=png)|16,128||18+|united kingdom|
+|One Ummah Charity|75.00 GBP|[40](https://www.snap.com/political-ads/asset/5eb20b31c6e37e1bd5cb1fc2a3dc352cc37b8ae6510d75d20387b16cb1e158fa?mediaType=png)|15,204||18+|united kingdom|
+|One Ummah Charity|111.00 GBP|[41](https://www.snap.com/political-ads/asset/06914a5f8e1f8a68c0286f3a34463f05e6e25c0adc8d5df5c499e91e3c51fb71?mediaType=mp4)|14,654||18+|united kingdom|
+|One Ummah Charity|54.00 GBP|[42](https://www.snap.com/political-ads/asset/a7876b2ca9c18d2491eb8c0f016f368763bc9ec489dde931e70ab19cbd2b8b19?mediaType=mp4)|14,462||18+|united kingdom|
+|One Ummah Charity|77.00 GBP|[43](https://www.snap.com/political-ads/asset/34c8b2b5914826e283617621284e1a6ad7326a90a52aba8e9bacf7e0f83e5e62?mediaType=mp4)|11,224||18+|united kingdom|
 |One Ummah Charity|77.00 GBP|[44](https://www.snap.com/political-ads/asset/b973c5811755ea731a6989a8817e0b168c7e2673242a5b8498272b27aba19118?mediaType=png)|11,111||18+|united kingdom|
 |One Ummah Charity|51.00 GBP|[45](https://www.snap.com/political-ads/asset/c8da34384fc004b3b4e5de19d7901db3f2c516e4969e8cd172a9edae6fb6fc17?mediaType=png)|10,981||18+|united kingdom|
 |One Ummah Charity|54.00 GBP|[46](https://www.snap.com/political-ads/asset/438facd6389cd05265905734c62692ed4c0a87a24fdd73e058dfa5a57ebdb068?mediaType=mp4)|10,686||22+|united kingdom|

@@ -1,7 +1,7 @@
 ## 2026 - Catholic Teachers (OECTA) 
-**Spent**: 10,735.00
+**Spent**: 10,772.00
 
-**Impressions**: 2,345,411
+**Impressions**: 2,353,664
 
 **Billing Addresses**: CA
 
@@ -10,8 +10,8 @@
 |Pound & Grain|1,271.00 CAD|[0](https://www.snap.com/political-ads/asset/209efad7864c9cb171c74fb1dd5302b0d2249e60e47e97b52cca224b90875d9f?mediaType=mp4)|656,969||18+|canada|
 |Pound & Grain|2,052.00 CAD|[1](https://www.snap.com/political-ads/asset/f2dda710e22f9a33e94b3bdd5e72d2df39a0a2856aa0d63979a1b26d844b9a71?mediaType=mp4)|404,270||18+|canada|
 |Pound & Grain|2,296.00 CAD|[2](https://www.snap.com/political-ads/asset/f2dda710e22f9a33e94b3bdd5e72d2df39a0a2856aa0d63979a1b26d844b9a71?mediaType=mp4)|385,559||18+|canada|
-|Pound & Grain|1,623.00 CAD|[3](https://www.snap.com/political-ads/asset/4a148b1bdc1e64c60aab8ad0b78a8563ea6c7def118cc2b0aeac608d368311b9?mediaType=mp4)|375,704||18+|canada|
-|Pound & Grain|615.00 CAD|[4](https://www.snap.com/political-ads/asset/f2dda710e22f9a33e94b3bdd5e72d2df39a0a2856aa0d63979a1b26d844b9a71?mediaType=mp4)|125,941||18+|canada|
+|Pound & Grain|1,653.00 CAD|[3](https://www.snap.com/political-ads/asset/4a148b1bdc1e64c60aab8ad0b78a8563ea6c7def118cc2b0aeac608d368311b9?mediaType=mp4)|382,147||18+|canada|
+|Pound & Grain|622.00 CAD|[4](https://www.snap.com/political-ads/asset/f2dda710e22f9a33e94b3bdd5e72d2df39a0a2856aa0d63979a1b26d844b9a71?mediaType=mp4)|127,751||18+|canada|
 |Pound & Grain|1,354.00 CAD|[5](https://www.snap.com/political-ads/asset/e093466bc038957bc682639a4efbabf604e1a3fa7f91b55502721df6e55be2c7?mediaType=mp4)|109,784||18+|canada|
 |Pound & Grain|229.00 CAD|[6](https://www.snap.com/political-ads/asset/209efad7864c9cb171c74fb1dd5302b0d2249e60e47e97b52cca224b90875d9f?mediaType=mp4)|107,933||18+|canada|
 |Pound & Grain|453.00 CAD|[7](https://www.snap.com/political-ads/asset/4a148b1bdc1e64c60aab8ad0b78a8563ea6c7def118cc2b0aeac608d368311b9?mediaType=mp4)|91,459||18+|canada|

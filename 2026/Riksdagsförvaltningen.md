@@ -1,7 +1,7 @@
 ## 2026 - Riksdagsförvaltningen 
-**Spent**: 128,596.00
+**Spent**: 129,636.00
 
-**Impressions**: 2,452,684
+**Impressions**: 2,484,865
 
 **Billing Addresses**: Södra Hamngatan 35,Göteborg,41114,SE
 
@@ -10,8 +10,8 @@
 |Nowa Kommunikation AB|17,000.00 SEK|[0](https://www.snap.com/political-ads/asset/63cb057cbafd03f8a81467a51410b45663e4fc7f13eeaf7ec4876643783f07ba?mediaType=mp4)|451,600||18-30|sweden|
 |Nowa Kommunikation AB|17,000.00 SEK|[1](https://www.snap.com/political-ads/asset/63cb057cbafd03f8a81467a51410b45663e4fc7f13eeaf7ec4876643783f07ba?mediaType=mp4)|266,217||18-35|sweden|
 |Nowa Kommunikation AB|5,392.00 SEK|[2](https://www.snap.com/political-ads/asset/551d61c9d8259ef7cd6d5b71a0d3b1e5a211bde43ab3a7af5087305e48e844ac?mediaType=mp4)|114,898||18-30|sweden|
-|Nowa Kommunikation AB|4,808.00 SEK|[3](https://www.snap.com/political-ads/asset/551d61c9d8259ef7cd6d5b71a0d3b1e5a211bde43ab3a7af5087305e48e844ac?mediaType=mp4)|98,143||18-35|sweden|
-|Nowa Kommunikation AB|3,482.00 SEK|[4](https://www.snap.com/political-ads/asset/551d61c9d8259ef7cd6d5b71a0d3b1e5a211bde43ab3a7af5087305e48e844ac?mediaType=mp4)|88,453||18-30|sweden|
+|Nowa Kommunikation AB|3,841.00 SEK|[3](https://www.snap.com/political-ads/asset/551d61c9d8259ef7cd6d5b71a0d3b1e5a211bde43ab3a7af5087305e48e844ac?mediaType=mp4)|98,741||18-30|sweden|
+|Nowa Kommunikation AB|4,808.00 SEK|[4](https://www.snap.com/political-ads/asset/551d61c9d8259ef7cd6d5b71a0d3b1e5a211bde43ab3a7af5087305e48e844ac?mediaType=mp4)|98,143||18-35|sweden|
 |Nowa Kommunikation AB|4,582.00 SEK|[5](https://www.snap.com/political-ads/asset/02235e48694a173f178959b6267c77d5d91b1255aaee4c14e03be648e9afa619?mediaType=mp4)|85,671||18-30|sweden|
 |Nowa Kommunikation AB|3,983.00 SEK|[6](https://www.snap.com/political-ads/asset/1c335c4a273413893177795179e00ae47c04baaa734a9a3aab9c7f8fbd111392?mediaType=mp4)|85,576||18-30|sweden|
 |Nowa Kommunikation AB|3,697.00 SEK|[7](https://www.snap.com/political-ads/asset/68fd0a4e01eae11b67115349e3961e0a21e38de6db72d6f8769ef10d341e90c2?mediaType=mp4)|75,711||18-35|sweden|
@@ -21,32 +21,32 @@
 |Nowa Kommunikation AB|3,720.00 SEK|[11](https://www.snap.com/political-ads/asset/551d61c9d8259ef7cd6d5b71a0d3b1e5a211bde43ab3a7af5087305e48e844ac?mediaType=mp4)|63,476||18-30|sweden|
 |Nowa Kommunikation AB|3,735.00 SEK|[12](https://www.snap.com/political-ads/asset/1c335c4a273413893177795179e00ae47c04baaa734a9a3aab9c7f8fbd111392?mediaType=mp4)|62,917||18-30|sweden|
 |Nowa Kommunikation AB|3,601.00 SEK|[13](https://www.snap.com/political-ads/asset/68fd0a4e01eae11b67115349e3961e0a21e38de6db72d6f8769ef10d341e90c2?mediaType=mp4)|62,253||18-30|sweden|
-|Nowa Kommunikation AB|5,895.00 SEK|[14](https://www.snap.com/political-ads/asset/1c335c4a273413893177795179e00ae47c04baaa734a9a3aab9c7f8fbd111392?mediaType=mp4)|60,164||18-30|sweden|
-|Nowa Kommunikation AB|1,950.00 SEK|[15](https://www.snap.com/political-ads/asset/71a471df41a5b0601b7adb7ba1f442a4bb892b9d8506d2e55f4dac186aa36f9f?mediaType=mp4)|58,628||18-30|sweden|
-|Nowa Kommunikation AB|2,100.00 SEK|[16](https://www.snap.com/political-ads/asset/b98c4b72e4ea7cfa0b3ecb9bbda13d6c5a69e3b5f37d4cfebb70fb5ebbf49db3?mediaType=mp4)|57,699||18-35|sweden|
+|Nowa Kommunikation AB|2,242.00 SEK|[14](https://www.snap.com/political-ads/asset/b98c4b72e4ea7cfa0b3ecb9bbda13d6c5a69e3b5f37d4cfebb70fb5ebbf49db3?mediaType=mp4)|61,858||18-35|sweden|
+|Nowa Kommunikation AB|5,895.00 SEK|[15](https://www.snap.com/political-ads/asset/1c335c4a273413893177795179e00ae47c04baaa734a9a3aab9c7f8fbd111392?mediaType=mp4)|60,164||18-30|sweden|
+|Nowa Kommunikation AB|1,950.00 SEK|[16](https://www.snap.com/political-ads/asset/71a471df41a5b0601b7adb7ba1f442a4bb892b9d8506d2e55f4dac186aa36f9f?mediaType=mp4)|58,628||18-30|sweden|
 |Nowa Kommunikation AB|2,221.00 SEK|[17](https://www.snap.com/political-ads/asset/02235e48694a173f178959b6267c77d5d91b1255aaee4c14e03be648e9afa619?mediaType=mp4)|56,997||18-35|sweden|
-|Nowa Kommunikation AB|4,758.00 SEK|[18](https://www.snap.com/political-ads/asset/71a471df41a5b0601b7adb7ba1f442a4bb892b9d8506d2e55f4dac186aa36f9f?mediaType=mp4)|50,170||18-30|sweden|
-|Nowa Kommunikation AB|1,871.00 SEK|[19](https://www.snap.com/political-ads/asset/02235e48694a173f178959b6267c77d5d91b1255aaee4c14e03be648e9afa619?mediaType=mp4)|49,505||18-35|sweden|
+|Nowa Kommunikation AB|2,012.00 SEK|[18](https://www.snap.com/political-ads/asset/02235e48694a173f178959b6267c77d5d91b1255aaee4c14e03be648e9afa619?mediaType=mp4)|53,458||18-35|sweden|
+|Nowa Kommunikation AB|4,758.00 SEK|[19](https://www.snap.com/political-ads/asset/71a471df41a5b0601b7adb7ba1f442a4bb892b9d8506d2e55f4dac186aa36f9f?mediaType=mp4)|50,170||18-30|sweden|
 |Nowa Kommunikation AB|2,363.00 SEK|[20](https://www.snap.com/political-ads/asset/1c335c4a273413893177795179e00ae47c04baaa734a9a3aab9c7f8fbd111392?mediaType=mp4)|43,462||18-35|sweden|
 |Nowa Kommunikation AB|4,719.00 SEK|[21](https://www.snap.com/political-ads/asset/68fd0a4e01eae11b67115349e3961e0a21e38de6db72d6f8769ef10d341e90c2?mediaType=mp4)|43,429||18-30|sweden|
 |Nowa Kommunikation AB|3,270.00 SEK|[22](https://www.snap.com/political-ads/asset/02235e48694a173f178959b6267c77d5d91b1255aaee4c14e03be648e9afa619?mediaType=mp4)|42,806||18-30|sweden|
 |Nowa Kommunikation AB|1,622.00 SEK|[23](https://www.snap.com/political-ads/asset/68fd0a4e01eae11b67115349e3961e0a21e38de6db72d6f8769ef10d341e90c2?mediaType=mp4)|36,669||18-30|sweden|
 |Nowa Kommunikation AB|1,551.00 SEK|[24](https://www.snap.com/political-ads/asset/02235e48694a173f178959b6267c77d5d91b1255aaee4c14e03be648e9afa619?mediaType=mp4)|35,833||18-30|sweden|
 |Nowa Kommunikation AB|1,409.00 SEK|[25](https://www.snap.com/political-ads/asset/71a471df41a5b0601b7adb7ba1f442a4bb892b9d8506d2e55f4dac186aa36f9f?mediaType=mp4)|32,687||18-35|sweden|
-|Nowa Kommunikation AB|1,025.00 SEK|[26](https://www.snap.com/political-ads/asset/71a471df41a5b0601b7adb7ba1f442a4bb892b9d8506d2e55f4dac186aa36f9f?mediaType=mp4)|29,586||18-35|sweden|
-|Nowa Kommunikation AB|959.00 SEK|[27](https://www.snap.com/political-ads/asset/551d61c9d8259ef7cd6d5b71a0d3b1e5a211bde43ab3a7af5087305e48e844ac?mediaType=mp4)|29,480||18-35|sweden|
-|Nowa Kommunikation AB|974.00 SEK|[28](https://www.snap.com/political-ads/asset/1c335c4a273413893177795179e00ae47c04baaa734a9a3aab9c7f8fbd111392?mediaType=mp4)|18,528||18-30|sweden|
-|Nowa Kommunikation AB|428.00 SEK|[29](https://www.snap.com/political-ads/asset/68fd0a4e01eae11b67115349e3961e0a21e38de6db72d6f8769ef10d341e90c2?mediaType=mp4)|17,271||18-35|sweden|
-|Nowa Kommunikation AB|379.00 SEK|[30](https://www.snap.com/political-ads/asset/0e59944c404d60dd1cc76aa2b2de1969f87c405055c44f63d66725d798bfea0b?mediaType=mp4)|15,971||18-35|sweden|
-|Nowa Kommunikation AB|703.00 SEK|[31](https://www.snap.com/political-ads/asset/71a471df41a5b0601b7adb7ba1f442a4bb892b9d8506d2e55f4dac186aa36f9f?mediaType=mp4)|15,721||18-30|sweden|
-|Nowa Kommunikation AB|298.00 SEK|[32](https://www.snap.com/political-ads/asset/d55b18d579b83645d035a7f46eb72c2e71285f494d2a0fcc962e501170110bb5?mediaType=mp4)|13,159||18-35|sweden|
-|Nowa Kommunikation AB|272.00 SEK|[33](https://www.snap.com/political-ads/asset/1c335c4a273413893177795179e00ae47c04baaa734a9a3aab9c7f8fbd111392?mediaType=mp4)|11,633||18-35|sweden|
-|Nowa Kommunikation AB|284.00 SEK|[34](https://www.snap.com/political-ads/asset/def189a46de6c7d81bf7fb0e2a8c39ec52ab16c982f59f5fce19f2c5f56dd7fa?mediaType=mp4)|10,921||18-35|sweden|
-|Nowa Kommunikation AB|699.00 SEK|[35](https://www.snap.com/political-ads/asset/b98c4b72e4ea7cfa0b3ecb9bbda13d6c5a69e3b5f37d4cfebb70fb5ebbf49db3?mediaType=mp4)|10,427||18-30|sweden|
-|Nowa Kommunikation AB|215.00 SEK|[36](https://www.snap.com/political-ads/asset/3acb765217d9bf0dcc45f7e2f01c87e03a60bfe2dd97bab99148d8ebbd09f8f9?mediaType=mp4)|10,116||18-35|sweden|
-|Nowa Kommunikation AB|403.00 SEK|[37](https://www.snap.com/political-ads/asset/68fd0a4e01eae11b67115349e3961e0a21e38de6db72d6f8769ef10d341e90c2?mediaType=mp4)|8,718||18-30|sweden|
-|Nowa Kommunikation AB|526.00 SEK|[38](https://www.snap.com/political-ads/asset/d55b18d579b83645d035a7f46eb72c2e71285f494d2a0fcc962e501170110bb5?mediaType=mp4)|8,500||18-30|sweden|
-|Nowa Kommunikation AB|429.00 SEK|[39](https://www.snap.com/political-ads/asset/02235e48694a173f178959b6267c77d5d91b1255aaee4c14e03be648e9afa619?mediaType=mp4)|7,784||18-30|sweden|
-|Nowa Kommunikation AB|192.00 SEK|[40](https://www.snap.com/political-ads/asset/def189a46de6c7d81bf7fb0e2a8c39ec52ab16c982f59f5fce19f2c5f56dd7fa?mediaType=mp4)|5,213||18-30|sweden|
-|Nowa Kommunikation AB|189.00 SEK|[41](https://www.snap.com/political-ads/asset/0e59944c404d60dd1cc76aa2b2de1969f87c405055c44f63d66725d798bfea0b?mediaType=mp4)|5,178||18-30|sweden|
-|Nowa Kommunikation AB|124.00 SEK|[42](https://www.snap.com/political-ads/asset/3acb765217d9bf0dcc45f7e2f01c87e03a60bfe2dd97bab99148d8ebbd09f8f9?mediaType=mp4)|3,520||18-30|sweden|
+|Nowa Kommunikation AB|1,098.00 SEK|[26](https://www.snap.com/political-ads/asset/71a471df41a5b0601b7adb7ba1f442a4bb892b9d8506d2e55f4dac186aa36f9f?mediaType=mp4)|31,847||18-35|sweden|
+|Nowa Kommunikation AB|978.00 SEK|[27](https://www.snap.com/political-ads/asset/551d61c9d8259ef7cd6d5b71a0d3b1e5a211bde43ab3a7af5087305e48e844ac?mediaType=mp4)|30,364||18-35|sweden|
+|Nowa Kommunikation AB|992.00 SEK|[28](https://www.snap.com/political-ads/asset/1c335c4a273413893177795179e00ae47c04baaa734a9a3aab9c7f8fbd111392?mediaType=mp4)|19,024||18-30|sweden|
+|Nowa Kommunikation AB|467.00 SEK|[29](https://www.snap.com/political-ads/asset/68fd0a4e01eae11b67115349e3961e0a21e38de6db72d6f8769ef10d341e90c2?mediaType=mp4)|18,735||18-35|sweden|
+|Nowa Kommunikation AB|437.00 SEK|[30](https://www.snap.com/political-ads/asset/0e59944c404d60dd1cc76aa2b2de1969f87c405055c44f63d66725d798bfea0b?mediaType=mp4)|18,183||18-35|sweden|
+|Nowa Kommunikation AB|726.00 SEK|[31](https://www.snap.com/political-ads/asset/71a471df41a5b0601b7adb7ba1f442a4bb892b9d8506d2e55f4dac186aa36f9f?mediaType=mp4)|16,348||18-30|sweden|
+|Nowa Kommunikation AB|313.00 SEK|[32](https://www.snap.com/political-ads/asset/d55b18d579b83645d035a7f46eb72c2e71285f494d2a0fcc962e501170110bb5?mediaType=mp4)|13,994||18-35|sweden|
+|Nowa Kommunikation AB|282.00 SEK|[33](https://www.snap.com/political-ads/asset/1c335c4a273413893177795179e00ae47c04baaa734a9a3aab9c7f8fbd111392?mediaType=mp4)|12,259||18-35|sweden|
+|Nowa Kommunikation AB|303.00 SEK|[34](https://www.snap.com/political-ads/asset/def189a46de6c7d81bf7fb0e2a8c39ec52ab16c982f59f5fce19f2c5f56dd7fa?mediaType=mp4)|11,613||18-35|sweden|
+|Nowa Kommunikation AB|733.00 SEK|[35](https://www.snap.com/political-ads/asset/b98c4b72e4ea7cfa0b3ecb9bbda13d6c5a69e3b5f37d4cfebb70fb5ebbf49db3?mediaType=mp4)|11,030||18-30|sweden|
+|Nowa Kommunikation AB|227.00 SEK|[36](https://www.snap.com/political-ads/asset/3acb765217d9bf0dcc45f7e2f01c87e03a60bfe2dd97bab99148d8ebbd09f8f9?mediaType=mp4)|10,755||18-35|sweden|
+|Nowa Kommunikation AB|423.00 SEK|[37](https://www.snap.com/political-ads/asset/68fd0a4e01eae11b67115349e3961e0a21e38de6db72d6f8769ef10d341e90c2?mediaType=mp4)|9,320||18-30|sweden|
+|Nowa Kommunikation AB|542.00 SEK|[38](https://www.snap.com/political-ads/asset/d55b18d579b83645d035a7f46eb72c2e71285f494d2a0fcc962e501170110bb5?mediaType=mp4)|8,915||18-30|sweden|
+|Nowa Kommunikation AB|444.00 SEK|[39](https://www.snap.com/political-ads/asset/02235e48694a173f178959b6267c77d5d91b1255aaee4c14e03be648e9afa619?mediaType=mp4)|8,209||18-30|sweden|
+|Nowa Kommunikation AB|204.00 SEK|[40](https://www.snap.com/political-ads/asset/def189a46de6c7d81bf7fb0e2a8c39ec52ab16c982f59f5fce19f2c5f56dd7fa?mediaType=mp4)|5,635||18-30|sweden|
+|Nowa Kommunikation AB|197.00 SEK|[41](https://www.snap.com/political-ads/asset/0e59944c404d60dd1cc76aa2b2de1969f87c405055c44f63d66725d798bfea0b?mediaType=mp4)|5,479||18-30|sweden|
+|Nowa Kommunikation AB|131.00 SEK|[42](https://www.snap.com/political-ads/asset/3acb765217d9bf0dcc45f7e2f01c87e03a60bfe2dd97bab99148d8ebbd09f8f9?mediaType=mp4)|3,797||18-30|sweden|
