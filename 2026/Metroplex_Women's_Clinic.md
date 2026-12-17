@@ -1,16 +1,16 @@
 ## 2026 - Metroplex Women's Clinic 
-**Spent**: 1,150.00
+**Spent**: 1,157.00
 
-**Impressions**: 79,460
+**Impressions**: 80,017
 
 **Billing Addresses**: 8033 Deer Haven Rd,Wardsville,65101,US
 
 |Organization|Spent|Urls|Impressions|Genders|Age Brackets|Country Codes|
 |:---|---:|:---|---:|:---|:---|:---|
 |Cornerstone Marketing Strategies  LLC|132.00 USD|[0](https://www.snap.com/political-ads/asset/8ad592922f41204abe0654bf484160c6837d893835a04ac5a41898f162e7be7a?mediaType=mp4)|16,250|FEMALE|16-34|united states|
-|Cornerstone Marketing Strategies  LLC|65.00 USD|[1](https://www.snap.com/political-ads/asset/cdc0630265ae24c29b0b5d99686ca45fec05d3906632cd162041df40688e1e8d?mediaType=mp4)|4,950|FEMALE|16-34|united states|
-|Cornerstone Marketing Strategies  LLC|59.00 USD|[2](https://www.snap.com/political-ads/asset/29680befcb0857ddf8c366904025016f1695dab9c30f81526eb326f96fef12f4?mediaType=mp4)|4,629|FEMALE|16-34|united states|
-|Cornerstone Marketing Strategies  LLC|87.00 USD|[3](https://www.snap.com/political-ads/asset/7d0bf6bddb686e80f4a1e6aa802c1797a67bf83b19b035f5f5d7bcb2100d5d53?mediaType=mp4)|4,552|FEMALE|16-34|united states|
+|Cornerstone Marketing Strategies  LLC|93.00 USD|[1](https://www.snap.com/political-ads/asset/7d0bf6bddb686e80f4a1e6aa802c1797a67bf83b19b035f5f5d7bcb2100d5d53?mediaType=mp4)|4,978|FEMALE|16-34|united states|
+|Cornerstone Marketing Strategies  LLC|65.00 USD|[2](https://www.snap.com/political-ads/asset/cdc0630265ae24c29b0b5d99686ca45fec05d3906632cd162041df40688e1e8d?mediaType=mp4)|4,950|FEMALE|16-34|united states|
+|Cornerstone Marketing Strategies  LLC|59.00 USD|[3](https://www.snap.com/political-ads/asset/29680befcb0857ddf8c366904025016f1695dab9c30f81526eb326f96fef12f4?mediaType=mp4)|4,629|FEMALE|16-34|united states|
 |Cornerstone Marketing Strategies  LLC|67.00 USD|[4](https://www.snap.com/political-ads/asset/cdc0630265ae24c29b0b5d99686ca45fec05d3906632cd162041df40688e1e8d?mediaType=mp4)|4,461|FEMALE|16-34|united states|
 |Cornerstone Marketing Strategies  LLC|64.00 USD|[5](https://www.snap.com/political-ads/asset/cdc0630265ae24c29b0b5d99686ca45fec05d3906632cd162041df40688e1e8d?mediaType=mp4)|3,856|FEMALE|16-34|united states|
 |Cornerstone Marketing Strategies  LLC|74.00 USD|[6](https://www.snap.com/political-ads/asset/7d0bf6bddb686e80f4a1e6aa802c1797a67bf83b19b035f5f5d7bcb2100d5d53?mediaType=mp4)|3,730|FEMALE|16-34|united states|
@@ -21,7 +21,7 @@
 |Cornerstone Marketing Strategies  LLC|56.00 USD|[11](https://www.snap.com/political-ads/asset/09f00ff5b5c40cf167eba4e07acd184f04b42a4175db9b1d0e4c76bc997c90b5?mediaType=mp4)|3,108|FEMALE|16-34|united states|
 |Cornerstone Marketing Strategies  LLC|63.00 USD|[12](https://www.snap.com/political-ads/asset/7d0bf6bddb686e80f4a1e6aa802c1797a67bf83b19b035f5f5d7bcb2100d5d53?mediaType=mp4)|2,734|FEMALE|16-34|united states|
 |Cornerstone Marketing Strategies  LLC|41.00 USD|[13](https://www.snap.com/political-ads/asset/cdc0630265ae24c29b0b5d99686ca45fec05d3906632cd162041df40688e1e8d?mediaType=mp4)|2,300|FEMALE|16-34|united states|
-|Cornerstone Marketing Strategies  LLC|37.00 USD|[14](https://www.snap.com/political-ads/asset/cdc0630265ae24c29b0b5d99686ca45fec05d3906632cd162041df40688e1e8d?mediaType=mp4)|2,128|FEMALE|16-34|united states|
+|Cornerstone Marketing Strategies  LLC|38.00 USD|[14](https://www.snap.com/political-ads/asset/cdc0630265ae24c29b0b5d99686ca45fec05d3906632cd162041df40688e1e8d?mediaType=mp4)|2,259|FEMALE|16-34|united states|
 |Cornerstone Marketing Strategies  LLC|22.00 USD|[15](https://www.snap.com/political-ads/asset/cdc0630265ae24c29b0b5d99686ca45fec05d3906632cd162041df40688e1e8d?mediaType=mp4)|1,644|FEMALE|16-34|united states|
 |Cornerstone Marketing Strategies  LLC|21.00 USD|[16](https://www.snap.com/political-ads/asset/513bc204c5c4fe226688e32edacf5134441c5579fe7e74f260fd56e9cf3b1ecf?mediaType=mp4)|1,562|FEMALE|16-34|united states|
 |Cornerstone Marketing Strategies  LLC|18.00 USD|[17](https://www.snap.com/political-ads/asset/513bc204c5c4fe226688e32edacf5134441c5579fe7e74f260fd56e9cf3b1ecf?mediaType=mp4)|1,464|FEMALE|16-34|united states|

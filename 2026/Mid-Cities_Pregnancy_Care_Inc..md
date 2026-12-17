@@ -1,17 +1,17 @@
 ## 2026 - Mid-Cities Pregnancy Care Inc. 
-**Spent**: 833.00
+**Spent**: 839.00
 
-**Impressions**: 75,112
+**Impressions**: 75,906
 
 **Billing Addresses**: 8033 Deer Haven Rd,Wardsville,65101,US
 
 |Organization|Spent|Urls|Impressions|Genders|Age Brackets|Country Codes|
 |:---|---:|:---|---:|:---|:---|:---|
-|Cornerstone Marketing Strategies  LLC|54.00 USD|[0](https://www.snap.com/political-ads/asset/dc23b3974af206db877f2d1eccc91c9c74e6cb9b21db058ad1d16058f2c478a6?mediaType=mp4)|7,696|FEMALE|16-34|united states|
+|Cornerstone Marketing Strategies  LLC|58.00 USD|[0](https://www.snap.com/political-ads/asset/dc23b3974af206db877f2d1eccc91c9c74e6cb9b21db058ad1d16058f2c478a6?mediaType=mp4)|8,243|FEMALE|16-34|united states|
 |Cornerstone Marketing Strategies  LLC|47.00 USD|[1](https://www.snap.com/political-ads/asset/dc23b3974af206db877f2d1eccc91c9c74e6cb9b21db058ad1d16058f2c478a6?mediaType=mp4)|5,479|FEMALE|16-34|united states|
 |Cornerstone Marketing Strategies  LLC|59.00 USD|[2](https://www.snap.com/political-ads/asset/dc23b3974af206db877f2d1eccc91c9c74e6cb9b21db058ad1d16058f2c478a6?mediaType=mp4)|5,433|FEMALE|16-34|united states|
 |Cornerstone Marketing Strategies  LLC|69.00 USD|[3](https://www.snap.com/political-ads/asset/dc23b3974af206db877f2d1eccc91c9c74e6cb9b21db058ad1d16058f2c478a6?mediaType=mp4)|5,187|FEMALE|16-34|united states|
-|Cornerstone Marketing Strategies  LLC|30.00 USD|[4](https://www.snap.com/political-ads/asset/1b0d7032cd2efb07c946223d547be34c077b9f84f86203a6e7e0fe9bf12e2334?mediaType=mp4)|4,413|FEMALE|16-34|united states|
+|Cornerstone Marketing Strategies  LLC|32.00 USD|[4](https://www.snap.com/political-ads/asset/1b0d7032cd2efb07c946223d547be34c077b9f84f86203a6e7e0fe9bf12e2334?mediaType=mp4)|4,660|FEMALE|16-34|united states|
 |Cornerstone Marketing Strategies  LLC|54.00 USD|[5](https://www.snap.com/political-ads/asset/dc23b3974af206db877f2d1eccc91c9c74e6cb9b21db058ad1d16058f2c478a6?mediaType=mp4)|3,926|FEMALE|16-34|united states|
 |Cornerstone Marketing Strategies  LLC|36.00 USD|[6](https://www.snap.com/political-ads/asset/dc23b3974af206db877f2d1eccc91c9c74e6cb9b21db058ad1d16058f2c478a6?mediaType=mp4)|3,765|FEMALE|16-34|united states|
 |Cornerstone Marketing Strategies  LLC|36.00 USD|[7](https://www.snap.com/political-ads/asset/1b0d7032cd2efb07c946223d547be34c077b9f84f86203a6e7e0fe9bf12e2334?mediaType=mp4)|3,294|FEMALE|16-34|united states|

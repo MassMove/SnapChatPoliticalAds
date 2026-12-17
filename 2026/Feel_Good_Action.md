@@ -1,7 +1,7 @@
 ## 2026 - Feel Good Action 
-**Spent**: 26,382.00
+**Spent**: 26,407.00
 
-**Impressions**: 10,531,327
+**Impressions**: 10,541,413
 
 **Billing Addresses**: 2339 Fairview Ave East #L,Seattle,98102,US
 
@@ -52,3 +52,9 @@
 |Feel Good Action|39.00 USD|[42](https://www.snap.com/political-ads/asset/00daf2bf2ed096908261b16bd218eba6f2c1cca0b71c59d551b7dd6931d35201?mediaType=png)|6,921||17-|united states|
 |Feel Good Action|33.00 USD|[43](https://www.snap.com/political-ads/asset/c3ba6a8338f8e6eaaddd03d1dab80f18de1a4173ec5843af7b6da0ac41aceae0?mediaType=mp4)|5,797||17-|united states|
 |Feel Good Action|29.00 USD|[44](https://www.snap.com/political-ads/asset/08f16a4cb49f47867e9b2ec7cf9dd414d8d6fb01fc061e556c4d5847eddeca97?mediaType=mp4)|4,637||17-|united states|
+|Feel Good Action|10.00 USD|[45](https://www.snap.com/political-ads/asset/cdda9f96f292bb4eab5ee3618792bb1cd476e7e19ecfb80692d6c68b04956771?mediaType=mp4)|4,299||18-|united states|
+|Feel Good Action|5.00 USD|[46](https://www.snap.com/political-ads/asset/b5052d71ffcac5469dd889a27e2900fc1ab1d3f582bedaa922bbe74dd213a35d?mediaType=mp4)|2,226||18-|united states|
+|Feel Good Action|4.00 USD|[47](https://www.snap.com/political-ads/asset/28ac5109e104b90020650ecdd4cdc5c420efe8739675a436d76261bf2ce9a462?mediaType=mp4)|1,965||18-|united states|
+|Feel Good Action|4.00 USD|[48](https://www.snap.com/political-ads/asset/6a6d64bb093b38ec7c141b6faa2b67462292c1eaeeaa37eb8c17631b03323881?mediaType=mp4)|1,343||18-|united states|
+|Feel Good Action|2.00 USD|[49](https://www.snap.com/political-ads/asset/ffd31bd2798df277233d8820cc45742f49c4d3824907702888bc2dd1f626d29a?mediaType=mp4)|165||18-|united states|
+|Feel Good Action|0.00 USD|[50](https://www.snap.com/political-ads/asset/9be41ac0d6ba049af86f2bf6b588ff77e3817bfff7a9e7638a8016357d6f0370?mediaType=mp4)|88||18-|united states|
