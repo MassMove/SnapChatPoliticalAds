@@ -1,7 +1,7 @@
 ## 2026 - The Free Press 
-**Spent**: 54,486.00
+**Spent**: 54,728.00
 
-**Impressions**: 8,899,834
+**Impressions**: 8,929,116
 
 **Billing Addresses**: 82 Nassau St., Suite 62658,New York,10038,US
 
@@ -12,7 +12,7 @@
 |The Free Press|6,226.00 USD|[2](https://www.snap.com/political-ads/asset/9aeef02945c8ce1ae7d9f440f777af3173c5b94d96ef41610a75ded6cac8fd93?mediaType=png)|967,724||18+|united states|
 |The Free Press|4,588.00 USD|[3](https://www.snap.com/political-ads/asset/7e6c120c3f460da03be45620bd8abbfc25dfb9d3d7d8002d3c07a74b0f476d99?mediaType=png)|875,933||18+|united states|
 |The Free Press|4,160.00 USD|[4](https://www.snap.com/political-ads/asset/10eaada8a60154d8073625e8efe7650ec486e5c25d4e4dac0a72ce706fcd459f?mediaType=png)|669,610||18+|united states|
-|The Free Press|4,666.00 USD|[5](https://www.snap.com/political-ads/asset/43e5f6d713f16763701c73836337c0b5b117fbe771b9c1acf2f708577e092089?mediaType=png)|586,348||18+|united states|
+|The Free Press|4,847.00 USD|[5](https://www.snap.com/political-ads/asset/43e5f6d713f16763701c73836337c0b5b117fbe771b9c1acf2f708577e092089?mediaType=png)|607,140||18+|united states|
 |The Free Press|2,171.00 USD|[6](https://www.snap.com/political-ads/asset/8bd032f0d7cc8259d8e9097194498aae0f6b65992fb49e250119523387f46812?mediaType=png)|405,505||18+|united states|
 |The Free Press|1,189.00 USD|[7](https://www.snap.com/political-ads/asset/a3b317a725d7738610eda8b2103dd3506cc012d33c92459df195f2685ff9c2d4?mediaType=mp4)|251,800||18+|united states|
 |The Free Press|1,396.00 USD|[8](https://www.snap.com/political-ads/asset/300c36becead83b842a080f0dad877fbc8a126b3daacb5510f46ad45a8cdb6c1?mediaType=png)|173,863||18+|united states|
@@ -23,8 +23,8 @@
 |The Free Press|887.00 USD|[13](https://www.snap.com/political-ads/asset/3177838ce1a3d220ebbd475bf27a26b859758cf2d3f9fae654867a58ef58cba3?mediaType=mp4)|115,726||18+|united states|
 |The Free Press|870.00 USD|[14](https://www.snap.com/political-ads/asset/344970378bc8a51429880f9e2e9a60686a7b2729cae0df9dbcc862f5b556f516?mediaType=png)|115,459||18+|united states|
 |The Free Press|701.00 USD|[15](https://www.snap.com/political-ads/asset/8f716eb4ef7cc077b564a54a26687fece681d94ba96f9f8efd1bb49e023f49e7?mediaType=png)|114,212||18+|united states|
-|The Free Press|641.00 USD|[16](https://www.snap.com/political-ads/asset/00b60facad5c8abf01cb9b0ce6578c053c42f04bc9c6e2d285348d2c09bce141?mediaType=mp4)|104,502||18+|united states|
-|The Free Press|677.00 USD|[17](https://www.snap.com/political-ads/asset/2699dfb5958d3809166aeff50bda261278906ddc808bbb1e316ba8bf5449a119?mediaType=png)|98,369||18+|united states|
+|The Free Press|738.00 USD|[16](https://www.snap.com/political-ads/asset/2699dfb5958d3809166aeff50bda261278906ddc808bbb1e316ba8bf5449a119?mediaType=png)|106,859||18+|united states|
+|The Free Press|641.00 USD|[17](https://www.snap.com/political-ads/asset/00b60facad5c8abf01cb9b0ce6578c053c42f04bc9c6e2d285348d2c09bce141?mediaType=mp4)|104,502||18+|united states|
 |The Free Press|550.00 USD|[18](https://www.snap.com/political-ads/asset/27286f8ce1e6ce17755c2f37625f4277a1601dbd4cd2de64cd9c683e784518aa?mediaType=png)|84,775||18+|united states|
 |The Free Press|463.00 USD|[19](https://www.snap.com/political-ads/asset/9aeef02945c8ce1ae7d9f440f777af3173c5b94d96ef41610a75ded6cac8fd93?mediaType=png)|79,706||18+|united states|
 |The Free Press|528.00 USD|[20](https://www.snap.com/political-ads/asset/a3b317a725d7738610eda8b2103dd3506cc012d33c92459df195f2685ff9c2d4?mediaType=mp4)|78,150||18+|united states|
