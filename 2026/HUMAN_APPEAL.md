@@ -1,7 +1,7 @@
 ## 2026 - HUMAN APPEAL 
-**Spent**: 15,392.00
+**Spent**: 15,413.00
 
-**Impressions**: 5,493,619
+**Impressions**: 5,495,886
 
 **Billing Addresses**: GB
 
@@ -10,7 +10,7 @@
 |Human Appeal  Arabic|192.00 GBP|[0](https://www.snap.com/political-ads/asset/7c505f3e28efac1e02046d63ddf4cd566e44d480a5cef6471d30a458ed150556?mediaType=mp4)|585,252||26+|united arab emirates|
 |Human Appeal  Arabic|136.00 GBP|[1](https://www.snap.com/political-ads/asset/3ee4dbe69af859925a097c5481cf86ec9d5443d35ac6c426336c4f84b4308bd0?mediaType=mp4)|364,197||26+|united arab emirates|
 |Human Appeal  Arabic|135.00 GBP|[2](https://www.snap.com/political-ads/asset/3ee4dbe69af859925a097c5481cf86ec9d5443d35ac6c426336c4f84b4308bd0?mediaType=mp4)|284,107||26+|qatar|
-|Human Appeal  Arabic|1,582.00 GBP|[3](https://www.snap.com/political-ads/asset/9d3447a29c9bf099225913c0aa545baa00b2c0395d6a7f00f2253c211f4152ed?mediaType=mp4)|217,831||25+|united arab emirates|
+|Human Appeal  Arabic|1,598.00 GBP|[3](https://www.snap.com/political-ads/asset/9d3447a29c9bf099225913c0aa545baa00b2c0395d6a7f00f2253c211f4152ed?mediaType=mp4)|219,662||25+|united arab emirates|
 |Human Appeal  Arabic|47.00 GBP|[4](https://www.snap.com/political-ads/asset/af45263103cba391437c26fcddc022a107c3900268e4cdd462eb0a47c0ef0f4c?mediaType=mp4)|122,789||26+|united arab emirates|
 |Human Appeal  Arabic|351.00 GBP|[5](https://www.snap.com/political-ads/asset/592ee0e7d308ee0682f0e112d4fc612178c9790cc85436fee66949e6700d258b?mediaType=mp4)|113,647||25-54|united arab emirates|
 |Human Appeal  Arabic|451.00 GBP|[6](https://www.snap.com/political-ads/asset/689bba29106dcff2c3f403840413470435b360f1005c9959783e16d3a1b8a177?mediaType=mp4)|111,251||25-54|united arab emirates|
@@ -164,8 +164,8 @@
 |Human Appeal  Arabic|2.00 GBP|[154](https://www.snap.com/political-ads/asset/6396a60ecf3da5d27bcb42750a6a91aba44688408498fc738e000c37361b8cf9?mediaType=mp4)|5,649||26+|united arab emirates|
 |Human Appeal  Arabic|2.00 GBP|[155](https://www.snap.com/political-ads/asset/11e1dbd3af73b7a90fa50144ac669d57553be95110127f0d3815c4fe955584f1?mediaType=mp4)|5,642||26+|united arab emirates|
 |Human Appeal  Arabic|2.00 GBP|[156](https://www.snap.com/political-ads/asset/0f4cfc7b01065d1f7377a7f2b1528a8182d3f7ce9a7c15d0a749597452b84952?mediaType=mp4)|5,601||26+|united arab emirates|
-|Human Appeal  Arabic|29.00 GBP|[157](https://www.snap.com/political-ads/asset/6681929eb5e45bb3ddeb2b0d5a3f3d417f07deaece21d5d51fa21ea1b1382b74?mediaType=mp4)|5,507||25-54|qatar|
-|Human Appeal  Arabic|29.00 GBP|[158](https://www.snap.com/political-ads/asset/b074cd27c3f3e6b5671636d4dd07a4b515c2a927e34bdf7e9a709286f11a9729?mediaType=mp4)|5,507||25+|united arab emirates|
+|Human Appeal  Arabic|29.00 GBP|[157](https://www.snap.com/political-ads/asset/b074cd27c3f3e6b5671636d4dd07a4b515c2a927e34bdf7e9a709286f11a9729?mediaType=mp4)|5,587||25+|united arab emirates|
+|Human Appeal  Arabic|29.00 GBP|[158](https://www.snap.com/political-ads/asset/6681929eb5e45bb3ddeb2b0d5a3f3d417f07deaece21d5d51fa21ea1b1382b74?mediaType=mp4)|5,507||25-54|qatar|
 |Human Appeal  Arabic|21.00 GBP|[159](https://www.snap.com/political-ads/asset/752cdb4c2d0362448f0bd94dfe8662d88b7dd0a85a7202dd4bae8d5c1cd34bc4?mediaType=mp4)|5,490||24+|united arab emirates|
 |Human Appeal  Arabic|19.00 GBP|[160](https://www.snap.com/political-ads/asset/c1946c67634eeb953c7699725aed45171dea76039c8478f603c2abe829b25a27?mediaType=mp4)|5,440||25+|qatar|
 |Human Appeal  Arabic|33.00 GBP|[161](https://www.snap.com/political-ads/asset/e43df643dcc8092c4f5575ea38b9b8da61b0d701fa9074ff1452dbdb3f0ca790?mediaType=mp4)|5,437||25+|united arab emirates|
@@ -177,15 +177,15 @@
 |Human Appeal  Arabic|13.00 GBP|[167](https://www.snap.com/political-ads/asset/dd3e7c41fd120e1386e45ddcc935728729c21802ae4c16d942cb8f359d5e27e1?mediaType=mp4)|5,233||25+|qatar|
 |Human Appeal  Arabic|23.00 GBP|[168](https://www.snap.com/political-ads/asset/6b344eb1390da801d81476ac4d310af6d01df86836aa69ec58f747d438a36062?mediaType=mp4)|5,208||24+|qatar|
 |Human Appeal  Arabic|22.00 GBP|[169](https://www.snap.com/political-ads/asset/8e5db5b969b97a42edc99a14f361ef218ed352dfb0d173fc21c3a4ea9bfd2639?mediaType=mp4)|5,164||25+|united arab emirates|
-|Human Appeal  Arabic|37.00 GBP|[170](https://www.snap.com/political-ads/asset/1c78bf54310a5cb5458e475609dc75fd90aa09d3a475fcb4bab175262b3283bc?mediaType=mp4)|5,114||25+|united arab emirates|
+|Human Appeal  Arabic|37.00 GBP|[170](https://www.snap.com/political-ads/asset/1c78bf54310a5cb5458e475609dc75fd90aa09d3a475fcb4bab175262b3283bc?mediaType=mp4)|5,125||25+|united arab emirates|
 |Human Appeal  Arabic|37.00 GBP|[171](https://www.snap.com/political-ads/asset/0d93bfebbf221614a0a346db22e3efbfc3b2aa170dad3025f280d9f1d9d5d1b7?mediaType=mp4)|5,088||25+|united arab emirates|
 |Human Appeal  Arabic|18.00 GBP|[172](https://www.snap.com/political-ads/asset/891425be295d8a818a8beb09ac80572ee7b6ab57790396bea835329a79ea4120?mediaType=mp4)|5,044||25-54|united arab emirates|
 |Human Appeal  Arabic|1.00 GBP|[173](https://www.snap.com/political-ads/asset/6681929eb5e45bb3ddeb2b0d5a3f3d417f07deaece21d5d51fa21ea1b1382b74?mediaType=mp4)|4,898||26+|united arab emirates|
 |Human Appeal  Arabic|34.00 GBP|[174](https://www.snap.com/political-ads/asset/7a6fa5656e480f3c33f71c43770b0092f9bb562ff6d89467265c0779bf89adc8?mediaType=mp4)|4,891||25+|united arab emirates|
 |Human Appeal  Arabic|32.00 GBP|[175](https://www.snap.com/political-ads/asset/69d7087af0a3c7f4f300a1795fd3d879d68b519bde1608b868dbcc88bdc195d2?mediaType=mp4)|4,886||25+|united arab emirates|
-|Human Appeal  Arabic|11.00 GBP|[176](https://www.snap.com/political-ads/asset/dcc03a4c04ab7473fe46445a1eef40d44d385cc9237387dcf1c47182eb41af80?mediaType=mp4)|4,837||25-54|qatar|
-|Human Appeal  Arabic|25.00 GBP|[177](https://www.snap.com/political-ads/asset/dcbe2992d740bc8026dc628e0d8491011af152db4607bcdf7f604604de4356ae?mediaType=mp4)|4,812||25+|united arab emirates|
-|Human Appeal  Arabic|21.00 GBP|[178](https://www.snap.com/political-ads/asset/b074cd27c3f3e6b5671636d4dd07a4b515c2a927e34bdf7e9a709286f11a9729?mediaType=mp4)|4,786||25+|qatar|
+|Human Appeal  Arabic|22.00 GBP|[176](https://www.snap.com/political-ads/asset/b074cd27c3f3e6b5671636d4dd07a4b515c2a927e34bdf7e9a709286f11a9729?mediaType=mp4)|4,840||25+|qatar|
+|Human Appeal  Arabic|11.00 GBP|[177](https://www.snap.com/political-ads/asset/dcc03a4c04ab7473fe46445a1eef40d44d385cc9237387dcf1c47182eb41af80?mediaType=mp4)|4,837||25-54|qatar|
+|Human Appeal  Arabic|25.00 GBP|[178](https://www.snap.com/political-ads/asset/dcbe2992d740bc8026dc628e0d8491011af152db4607bcdf7f604604de4356ae?mediaType=mp4)|4,812||25+|united arab emirates|
 |Human Appeal  Arabic|8.00 GBP|[179](https://www.snap.com/political-ads/asset/061f4476483c4d5b4e159568dd7ad2dbe261f6439eada01e978fef44193ef1e6?mediaType=mp4)|4,737||25-54|qatar|
 |Human Appeal  Arabic|26.00 GBP|[180](https://www.snap.com/political-ads/asset/244415d2f92b9803c2e36265e8fe1cdf0b99c8910e551a08715a12e2df2895cb?mediaType=mp4)|4,654||25+|united arab emirates|
 |Human Appeal  Arabic|36.00 GBP|[181](https://www.snap.com/political-ads/asset/be40f7b3832856edd2c86f33fe5acd072c5b671f5cb4a0bcb5a2e2884937b6ca?mediaType=mp4)|4,647||25+|united arab emirates|
@@ -292,34 +292,34 @@
 |Human Appeal  Arabic|17.00 GBP|[282](https://www.snap.com/political-ads/asset/8265a5d6f29eaf0105830182bf9fbc318ff370f5a254140a66bec10682e673c3?mediaType=mp4)|2,340||25+|united arab emirates|
 |Human Appeal  Arabic|8.00 GBP|[283](https://www.snap.com/political-ads/asset/257b5f6310aacf238f4f376f73acc99c9d58398289cba899154d43fd1f8dd1f3?mediaType=mp4)|2,340||24+|qatar|
 |Human Appeal  Arabic|5.00 GBP|[284](https://www.snap.com/political-ads/asset/f8bee45c86e1480127de8a6e122543ce1b451047e7cd362f95217f65c9e676fe?mediaType=mp4)|2,338||25+|united arab emirates|
-|Human Appeal  Arabic|9.00 GBP|[285](https://www.snap.com/political-ads/asset/60a890065bd625e8f20e7d55358325b61f6a25f6e331dff9ff0b06179dc0ca59?mediaType=mp4)|2,301||25-54|united arab emirates|
-|Human Appeal  Arabic|17.00 GBP|[286](https://www.snap.com/political-ads/asset/468c8053be4b75db8c079439acad9d046b33c53288514d40d2d18d616df02b92?mediaType=mp4)|2,292||25+|qatar|
-|Human Appeal  Arabic|5.00 GBP|[287](https://www.snap.com/political-ads/asset/891425be295d8a818a8beb09ac80572ee7b6ab57790396bea835329a79ea4120?mediaType=mp4)|2,282||25-54|qatar|
-|Human Appeal  Arabic|10.00 GBP|[288](https://www.snap.com/political-ads/asset/850b6be2bcc855d5b91f7e3fb9b724bfc3a59751d6b66d5d082658975e75e502?mediaType=mp4)|2,240||25+|qatar|
-|Human Appeal  Arabic|13.00 GBP|[289](https://www.snap.com/political-ads/asset/cea24f8dafbef2ba11cc22e21c0bb0238b5d149bae0d07cdd6994872ee15a9bc?mediaType=mp4)|2,226||24+|qatar|
-|Human Appeal  Arabic|8.00 GBP|[290](https://www.snap.com/political-ads/asset/298df8dac4dbaef7fb3af479ec2dfc4e0b0d63a6bacb0c47aabbe43e242bdfd2?mediaType=mp4)|2,197||25+|qatar|
-|Human Appeal  Arabic|9.00 GBP|[291](https://www.snap.com/political-ads/asset/8e2011d91ad06265b042fdc5100b3ac0e5c9d1e9a234350b5e3e09350d476e7d?mediaType=mp4)|2,194||24+|united arab emirates|
-|Human Appeal  Arabic|8.00 GBP|[292](https://www.snap.com/political-ads/asset/92126f80b7dd6fc76d9e10d252ca8682a4eb0b518727662cfb71245baa7fa50c?mediaType=mp4)|2,188||25+|united arab emirates|
-|Human Appeal  Arabic|12.00 GBP|[293](https://www.snap.com/political-ads/asset/0c4869aa6eb353434932e2003428763fecc269655152ca900e832402e603e4f5?mediaType=mp4)|2,186||25+|qatar|
-|Human Appeal  Arabic|8.00 GBP|[294](https://www.snap.com/political-ads/asset/d6835396c1ad7b3bb2abfe70ed58db4e1eb6b7f151fc3162f25270a2d1f1d72e?mediaType=mp4)|2,177||25-54|united arab emirates|
-|Human Appeal  Arabic|6.00 GBP|[295](https://www.snap.com/political-ads/asset/a1cdc3ee5fa71c7e94c1833d53077af5374e1e8a23dee4b325a819ba13fd3985?mediaType=mp4)|2,177||25-54|united arab emirates|
-|Human Appeal  Arabic|17.00 GBP|[296](https://www.snap.com/political-ads/asset/99ef33ea4deb177b276cfb5185012cbb44b5a4cb9a3f8d471d0fbd5ae6e5f625?mediaType=mp4)|2,147||25+|qatar|
-|Human Appeal  Arabic|9.00 GBP|[297](https://www.snap.com/political-ads/asset/5fb5ce7ffbe3c1730ac04188aa4c74b6d61339254a1b41c8268dc914bca2cf71?mediaType=mp4)|2,147||25+|qatar|
-|Human Appeal  Arabic|5.00 GBP|[298](https://www.snap.com/political-ads/asset/acc5f8d64e346e0dc8b4d048f7b0d483596f738b81e84f220d76d147f7f7bf23?mediaType=mp4)|2,146||25+|qatar|
-|Human Appeal  Arabic|6.00 GBP|[299](https://www.snap.com/political-ads/asset/d6835396c1ad7b3bb2abfe70ed58db4e1eb6b7f151fc3162f25270a2d1f1d72e?mediaType=mp4)|2,145||25-54|qatar|
-|Human Appeal  Arabic|10.00 GBP|[300](https://www.snap.com/political-ads/asset/bcd3a6b283dd08f758d140f0173d0c6e87c745488651cd7b242436a08ea10894?mediaType=mp4)|2,144||25+|united arab emirates|
-|Human Appeal  Arabic|19.00 GBP|[301](https://www.snap.com/political-ads/asset/0fa0feabfbb2cdd349a717d3dc96373e33b58d0e5c937db6a0581f2b79588e3c?mediaType=mp4)|2,136||25+|united arab emirates|
-|Human Appeal  Arabic|7.00 GBP|[302](https://www.snap.com/political-ads/asset/446f0d237de6bb367b806156c8a03b4c0b6ca6f182c7e4a0bea5745c43d00c00?mediaType=mp4)|2,122||25+|united arab emirates|
-|Human Appeal  Arabic|10.00 GBP|[303](https://www.snap.com/political-ads/asset/4a9f6fdc2f423c9362869216e46988775c8248a049718b0f4ab4017d04f3d6a7?mediaType=mp4)|2,120||24+|united arab emirates|
-|Human Appeal  Arabic|6.00 GBP|[304](https://www.snap.com/political-ads/asset/78c74ae40927aa94ba79461e51b7dda9c6a38655a7416d0d7a493a602eb8cd1f?mediaType=mp4)|2,118||24+|united arab emirates|
-|Human Appeal  Arabic|6.00 GBP|[305](https://www.snap.com/political-ads/asset/45554a1f172a79ff82b44421801e538fc7a565110af6b2d0876fdda6d4f6e42a?mediaType=mp4)|2,106||25-54|qatar|
-|Human Appeal  Arabic|10.00 GBP|[306](https://www.snap.com/political-ads/asset/e15b0cd26b3ab49d09817216fed61beead2312b18010059fe625b82afd67065d?mediaType=mp4)|2,097||25+|united arab emirates|
-|Human Appeal  Arabic|14.00 GBP|[307](https://www.snap.com/political-ads/asset/134e176b45f290e5cd894b1665f3e21bd1cedf3345ff655a1595683a5bfbe4af?mediaType=mp4)|2,094||25+|united arab emirates|
-|Human Appeal  Arabic|9.00 GBP|[308](https://www.snap.com/political-ads/asset/4f17b429d7063220e7fd1b7687d827ef074a78508176bf89b0ba17ca117406bb?mediaType=mp4)|2,091||25+|united arab emirates|
-|Human Appeal  Arabic|20.00 GBP|[309](https://www.snap.com/political-ads/asset/cfbbf08edd72376a6a62a559648ed35b59ccfb81d17cbcc9930bdd224a57cc5c?mediaType=mp4)|2,082||25+|united arab emirates|
-|Human Appeal  Arabic|6.00 GBP|[310](https://www.snap.com/political-ads/asset/5effae29bd3df0c51713bd1fc49a842fa73acecc21d71d77722f957de96965da?mediaType=mp4)|2,076||25-54|qatar|
-|Human Appeal  Arabic|10.00 GBP|[311](https://www.snap.com/political-ads/asset/1c78bf54310a5cb5458e475609dc75fd90aa09d3a475fcb4bab175262b3283bc?mediaType=mp4)|2,071||25+|qatar|
-|Human Appeal  Arabic|6.00 GBP|[312](https://www.snap.com/political-ads/asset/33ee3b65d1de950d1d5fb40019e9ac1605e0cce6af47bf230b861d6216b3847a?mediaType=mp4)|2,068||25+|united arab emirates|
+|Human Appeal  Arabic|7.00 GBP|[285](https://www.snap.com/political-ads/asset/33ee3b65d1de950d1d5fb40019e9ac1605e0cce6af47bf230b861d6216b3847a?mediaType=mp4)|2,335||25+|united arab emirates|
+|Human Appeal  Arabic|9.00 GBP|[286](https://www.snap.com/political-ads/asset/60a890065bd625e8f20e7d55358325b61f6a25f6e331dff9ff0b06179dc0ca59?mediaType=mp4)|2,301||25-54|united arab emirates|
+|Human Appeal  Arabic|17.00 GBP|[287](https://www.snap.com/political-ads/asset/468c8053be4b75db8c079439acad9d046b33c53288514d40d2d18d616df02b92?mediaType=mp4)|2,292||25+|qatar|
+|Human Appeal  Arabic|5.00 GBP|[288](https://www.snap.com/political-ads/asset/891425be295d8a818a8beb09ac80572ee7b6ab57790396bea835329a79ea4120?mediaType=mp4)|2,282||25-54|qatar|
+|Human Appeal  Arabic|10.00 GBP|[289](https://www.snap.com/political-ads/asset/850b6be2bcc855d5b91f7e3fb9b724bfc3a59751d6b66d5d082658975e75e502?mediaType=mp4)|2,240||25+|qatar|
+|Human Appeal  Arabic|13.00 GBP|[290](https://www.snap.com/political-ads/asset/cea24f8dafbef2ba11cc22e21c0bb0238b5d149bae0d07cdd6994872ee15a9bc?mediaType=mp4)|2,226||24+|qatar|
+|Human Appeal  Arabic|8.00 GBP|[291](https://www.snap.com/political-ads/asset/298df8dac4dbaef7fb3af479ec2dfc4e0b0d63a6bacb0c47aabbe43e242bdfd2?mediaType=mp4)|2,197||25+|qatar|
+|Human Appeal  Arabic|9.00 GBP|[292](https://www.snap.com/political-ads/asset/8e2011d91ad06265b042fdc5100b3ac0e5c9d1e9a234350b5e3e09350d476e7d?mediaType=mp4)|2,194||24+|united arab emirates|
+|Human Appeal  Arabic|8.00 GBP|[293](https://www.snap.com/political-ads/asset/92126f80b7dd6fc76d9e10d252ca8682a4eb0b518727662cfb71245baa7fa50c?mediaType=mp4)|2,188||25+|united arab emirates|
+|Human Appeal  Arabic|12.00 GBP|[294](https://www.snap.com/political-ads/asset/0c4869aa6eb353434932e2003428763fecc269655152ca900e832402e603e4f5?mediaType=mp4)|2,186||25+|qatar|
+|Human Appeal  Arabic|8.00 GBP|[295](https://www.snap.com/political-ads/asset/d6835396c1ad7b3bb2abfe70ed58db4e1eb6b7f151fc3162f25270a2d1f1d72e?mediaType=mp4)|2,177||25-54|united arab emirates|
+|Human Appeal  Arabic|6.00 GBP|[296](https://www.snap.com/political-ads/asset/a1cdc3ee5fa71c7e94c1833d53077af5374e1e8a23dee4b325a819ba13fd3985?mediaType=mp4)|2,177||25-54|united arab emirates|
+|Human Appeal  Arabic|17.00 GBP|[297](https://www.snap.com/political-ads/asset/99ef33ea4deb177b276cfb5185012cbb44b5a4cb9a3f8d471d0fbd5ae6e5f625?mediaType=mp4)|2,147||25+|qatar|
+|Human Appeal  Arabic|9.00 GBP|[298](https://www.snap.com/political-ads/asset/5fb5ce7ffbe3c1730ac04188aa4c74b6d61339254a1b41c8268dc914bca2cf71?mediaType=mp4)|2,147||25+|qatar|
+|Human Appeal  Arabic|5.00 GBP|[299](https://www.snap.com/political-ads/asset/acc5f8d64e346e0dc8b4d048f7b0d483596f738b81e84f220d76d147f7f7bf23?mediaType=mp4)|2,146||25+|qatar|
+|Human Appeal  Arabic|6.00 GBP|[300](https://www.snap.com/political-ads/asset/d6835396c1ad7b3bb2abfe70ed58db4e1eb6b7f151fc3162f25270a2d1f1d72e?mediaType=mp4)|2,145||25-54|qatar|
+|Human Appeal  Arabic|10.00 GBP|[301](https://www.snap.com/political-ads/asset/bcd3a6b283dd08f758d140f0173d0c6e87c745488651cd7b242436a08ea10894?mediaType=mp4)|2,144||25+|united arab emirates|
+|Human Appeal  Arabic|19.00 GBP|[302](https://www.snap.com/political-ads/asset/0fa0feabfbb2cdd349a717d3dc96373e33b58d0e5c937db6a0581f2b79588e3c?mediaType=mp4)|2,136||25+|united arab emirates|
+|Human Appeal  Arabic|7.00 GBP|[303](https://www.snap.com/political-ads/asset/446f0d237de6bb367b806156c8a03b4c0b6ca6f182c7e4a0bea5745c43d00c00?mediaType=mp4)|2,122||25+|united arab emirates|
+|Human Appeal  Arabic|10.00 GBP|[304](https://www.snap.com/political-ads/asset/4a9f6fdc2f423c9362869216e46988775c8248a049718b0f4ab4017d04f3d6a7?mediaType=mp4)|2,120||24+|united arab emirates|
+|Human Appeal  Arabic|6.00 GBP|[305](https://www.snap.com/political-ads/asset/78c74ae40927aa94ba79461e51b7dda9c6a38655a7416d0d7a493a602eb8cd1f?mediaType=mp4)|2,118||24+|united arab emirates|
+|Human Appeal  Arabic|6.00 GBP|[306](https://www.snap.com/political-ads/asset/45554a1f172a79ff82b44421801e538fc7a565110af6b2d0876fdda6d4f6e42a?mediaType=mp4)|2,106||25-54|qatar|
+|Human Appeal  Arabic|10.00 GBP|[307](https://www.snap.com/political-ads/asset/e15b0cd26b3ab49d09817216fed61beead2312b18010059fe625b82afd67065d?mediaType=mp4)|2,097||25+|united arab emirates|
+|Human Appeal  Arabic|14.00 GBP|[308](https://www.snap.com/political-ads/asset/134e176b45f290e5cd894b1665f3e21bd1cedf3345ff655a1595683a5bfbe4af?mediaType=mp4)|2,094||25+|united arab emirates|
+|Human Appeal  Arabic|9.00 GBP|[309](https://www.snap.com/political-ads/asset/4f17b429d7063220e7fd1b7687d827ef074a78508176bf89b0ba17ca117406bb?mediaType=mp4)|2,091||25+|united arab emirates|
+|Human Appeal  Arabic|20.00 GBP|[310](https://www.snap.com/political-ads/asset/cfbbf08edd72376a6a62a559648ed35b59ccfb81d17cbcc9930bdd224a57cc5c?mediaType=mp4)|2,082||25+|united arab emirates|
+|Human Appeal  Arabic|12.00 GBP|[311](https://www.snap.com/political-ads/asset/1c78bf54310a5cb5458e475609dc75fd90aa09d3a475fcb4bab175262b3283bc?mediaType=mp4)|2,081||25+|qatar|
+|Human Appeal  Arabic|6.00 GBP|[312](https://www.snap.com/political-ads/asset/5effae29bd3df0c51713bd1fc49a842fa73acecc21d71d77722f957de96965da?mediaType=mp4)|2,076||25-54|qatar|
 |Human Appeal  Arabic|2.00 GBP|[313](https://www.snap.com/political-ads/asset/f2739775281432e94449c651d088e8bbb7023f436aabca4832987a3e0e10a377?mediaType=mp4)|2,045||25-54|qatar|
 |Human Appeal  Arabic|16.00 GBP|[314](https://www.snap.com/political-ads/asset/3776f66240d3d4ba7377ede23fc773686854c03721c2c593fd8534132370bee3?mediaType=mp4)|2,005||25+|qatar|
 |Human Appeal  Arabic|17.00 GBP|[315](https://www.snap.com/political-ads/asset/2befaac430ec834d7654dc8a46cff674023bad22641b0da5d7a82891050ffc94?mediaType=mp4)|1,975||25+|qatar|
@@ -383,8 +383,8 @@
 |Human Appeal  Arabic|6.00 GBP|[373](https://www.snap.com/political-ads/asset/a452b136107d9ecbaaec6babf1bc3f1d4f8f806557d00800f903ecdcc13ed5b6?mediaType=mp4)|1,390||25+|united arab emirates|
 |Human Appeal  Arabic|4.00 GBP|[374](https://www.snap.com/political-ads/asset/4cfde6ff8cf0c4f93c33348047094872338b80331a161a00d5047efada7e6452?mediaType=mp4)|1,386||24+|qatar|
 |Human Appeal  Arabic|8.00 GBP|[375](https://www.snap.com/political-ads/asset/8538a4dc34781e6215fb1be95cd809ea56d1f804b96e3e71116c2599b6b0b81b?mediaType=mp4)|1,370||25+|united arab emirates|
-|Human Appeal  Arabic|1.00 GBP|[376](https://www.snap.com/political-ads/asset/95dde3830fb927ba6f415795c63cf1b66ea6b258175eaf3a8096eb29c92e463c?mediaType=mp4)|1,335||25-54|qatar|
-|Human Appeal  Arabic|8.00 GBP|[377](https://www.snap.com/political-ads/asset/45ad52f6e439b74fd5e9dc426c41de7dc36df7703574de6509f2e1eb3c8d2911?mediaType=mp4)|1,332||25+|united arab emirates|
+|Human Appeal  Arabic|8.00 GBP|[376](https://www.snap.com/political-ads/asset/45ad52f6e439b74fd5e9dc426c41de7dc36df7703574de6509f2e1eb3c8d2911?mediaType=mp4)|1,338||25+|united arab emirates|
+|Human Appeal  Arabic|1.00 GBP|[377](https://www.snap.com/political-ads/asset/95dde3830fb927ba6f415795c63cf1b66ea6b258175eaf3a8096eb29c92e463c?mediaType=mp4)|1,335||25-54|qatar|
 |Human Appeal  Arabic|13.00 GBP|[378](https://www.snap.com/political-ads/asset/ce293a61a660a6c25364b906119821c03842e538437a0e7d0972caeb74a07f47?mediaType=mp4)|1,331||25+|qatar|
 |Human Appeal  Arabic|5.00 GBP|[379](https://www.snap.com/political-ads/asset/4a9f6fdc2f423c9362869216e46988775c8248a049718b0f4ab4017d04f3d6a7?mediaType=mp4)|1,327||24+|qatar|
 |Human Appeal  Arabic|3.00 GBP|[380](https://www.snap.com/political-ads/asset/4e3d6a8bbb522dc7b3cd85babf12b4904e2718c9057d7dc45ca412fd07cd7362?mediaType=mp4)|1,311||25-54|qatar|
@@ -481,7 +481,7 @@
 |Human Appeal  Arabic|6.00 GBP|[471](https://www.snap.com/political-ads/asset/7cbedb260f22498ee3e44e6e29dc5d55f8f623aeb75312031ee7721edb604ece?mediaType=mp4)|782||25+|united arab emirates|
 |Human Appeal  Arabic|5.00 GBP|[472](https://www.snap.com/political-ads/asset/3bd852555be9ed64fe0fef269de4abb0571e9cf4792c2dcd065e329bc5ace172?mediaType=mp4)|782||25+|qatar|
 |Human Appeal  Arabic|5.00 GBP|[473](https://www.snap.com/political-ads/asset/8235371a651fa2914aae15b02ec47981c6fa962d6952ab5011e1e09b7e57b3a7?mediaType=mp4)|777||24+|united arab emirates|
-|Human Appeal  Arabic|5.00 GBP|[474](https://www.snap.com/political-ads/asset/f91293cda27456a6d399c4ed407c7d80036316ff60871a1c0cfa1f69e7baad60?mediaType=mp4)|770||25+|united arab emirates|
+|Human Appeal  Arabic|5.00 GBP|[474](https://www.snap.com/political-ads/asset/f91293cda27456a6d399c4ed407c7d80036316ff60871a1c0cfa1f69e7baad60?mediaType=mp4)|772||25+|united arab emirates|
 |Human Appeal  Arabic|3.00 GBP|[475](https://www.snap.com/political-ads/asset/558b012bc852c69aa152cff6d8c239ee5cd56a4261d7efd350663f68e0ddecaf?mediaType=mp4)|769||25+|united arab emirates|
 |Human Appeal  Arabic|4.00 GBP|[476](https://www.snap.com/political-ads/asset/36ca3d9d2692f4bdc083db8f5edabe5d9fdbfc6bb3c05b6eb3e3fe1c59466934?mediaType=mp4)|766||25+|united arab emirates|
 |Human Appeal  Arabic|5.00 GBP|[477](https://www.snap.com/political-ads/asset/25a70014ce0a3a8e1428da66418b944c2316617568ab0a7a1e9cbc5ff5566be7?mediaType=mp4)|765||25+|united arab emirates|
@@ -811,12 +811,12 @@
 |Human Appeal  Arabic|0.00 GBP|[801](https://www.snap.com/political-ads/asset/967136204f31938faa83aa1319b31840bb03ec2866a22ece9772f63f4a0e00aa?mediaType=mp4)|119||25-54|united arab emirates|
 |Human Appeal  Arabic|0.00 GBP|[802](https://www.snap.com/political-ads/asset/af45263103cba391437c26fcddc022a107c3900268e4cdd462eb0a47c0ef0f4c?mediaType=mp4)|116||25-54|qatar|
 |Human Appeal  Arabic|0.00 GBP|[803](https://www.snap.com/political-ads/asset/cc1531c13e925b2c1887f71dbb63958703a398e31c05dd0e31aac32651efd1a1?mediaType=mp4)|115||25+|qatar|
-|Human Appeal  Arabic|0.00 GBP|[804](https://www.snap.com/political-ads/asset/027b51f6c251e404f0ee2416be21887b12ce097761c1726947a085b9efa9f6b1?mediaType=mp4)|114||25+|united arab emirates|
-|Human Appeal  Arabic|0.00 GBP|[805](https://www.snap.com/political-ads/asset/1db73f89f3b75df2d98da2a73e915cac189c5c95c0589cefb39673d240ad12cb?mediaType=mp4)|114||25+|united arab emirates|
-|Human Appeal  Arabic|0.00 GBP|[806](https://www.snap.com/political-ads/asset/7edbf423b26b306388b875018936a2e344779e2860a30a9f16275b08e2e548a8?mediaType=mp4)|114||25-54|united arab emirates|
-|Human Appeal  Arabic|2.00 GBP|[807](https://www.snap.com/political-ads/asset/83cf1779d8a06bf58fd821df974422770817d0b6e69c373abdd78f4def0a9a59?mediaType=mp4)|110||25+|qatar|
-|Human Appeal  Arabic|0.00 GBP|[808](https://www.snap.com/political-ads/asset/91fa60811a827922f9f1d0bf0b3bfda641d07dd1fc489c0a43a84d9e2bb9b938?mediaType=mp4)|110||25+|united arab emirates|
-|Human Appeal  Arabic|0.00 GBP|[809](https://www.snap.com/political-ads/asset/33ee3b65d1de950d1d5fb40019e9ac1605e0cce6af47bf230b861d6216b3847a?mediaType=mp4)|108||25+|qatar|
+|Human Appeal  Arabic|1.00 GBP|[804](https://www.snap.com/political-ads/asset/33ee3b65d1de950d1d5fb40019e9ac1605e0cce6af47bf230b861d6216b3847a?mediaType=mp4)|114||25+|qatar|
+|Human Appeal  Arabic|0.00 GBP|[805](https://www.snap.com/political-ads/asset/027b51f6c251e404f0ee2416be21887b12ce097761c1726947a085b9efa9f6b1?mediaType=mp4)|114||25+|united arab emirates|
+|Human Appeal  Arabic|0.00 GBP|[806](https://www.snap.com/political-ads/asset/1db73f89f3b75df2d98da2a73e915cac189c5c95c0589cefb39673d240ad12cb?mediaType=mp4)|114||25+|united arab emirates|
+|Human Appeal  Arabic|0.00 GBP|[807](https://www.snap.com/political-ads/asset/7edbf423b26b306388b875018936a2e344779e2860a30a9f16275b08e2e548a8?mediaType=mp4)|114||25-54|united arab emirates|
+|Human Appeal  Arabic|2.00 GBP|[808](https://www.snap.com/political-ads/asset/83cf1779d8a06bf58fd821df974422770817d0b6e69c373abdd78f4def0a9a59?mediaType=mp4)|110||25+|qatar|
+|Human Appeal  Arabic|0.00 GBP|[809](https://www.snap.com/political-ads/asset/91fa60811a827922f9f1d0bf0b3bfda641d07dd1fc489c0a43a84d9e2bb9b938?mediaType=mp4)|110||25+|united arab emirates|
 |Human Appeal  Arabic|0.00 GBP|[810](https://www.snap.com/political-ads/asset/ac10a866b6dd1dab803a098c7d4fde4fd03debc46ab45170efa5df6d107a0e12?mediaType=mp4)|108||25-54|united arab emirates|
 |Human Appeal  Arabic|1.00 GBP|[811](https://www.snap.com/political-ads/asset/a080961930011b7a5eef2e2990eecb37254119cdbe6f9808515a4cc912d9d248?mediaType=mp4)|107||25-54|united arab emirates|
 |Human Appeal  Arabic|0.00 GBP|[812](https://www.snap.com/political-ads/asset/63fc0243d7f1ba21a5680bfba9f5f527c3b5ab3331a93835ef860a2f1fbdfe77?mediaType=mp4)|107||25-54|united arab emirates|

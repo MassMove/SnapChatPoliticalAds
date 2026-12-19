@@ -1,7 +1,7 @@
 ## 2024 - Human Appeal France 
-**Spent**: 591,017.00
+**Spent**: 591,072.00
 
-**Impressions**: 316,949,980
+**Impressions**: 316,972,236
 
 **Billing Addresses**: 72 rue d'hauteville,PARIS,75010,FR
 
@@ -34,11 +34,11 @@
 |ORIXA MEDIA|5,724.00 EUR|[24](https://www.snap.com/political-ads/asset/44f140265fe788e3ee8dd1d773cda1e5644231d74483e3e2241f4c01b2a42b6d?mediaType=mp4)|3,251,235||18+|france|
 |ORIXA MEDIA|5,344.00 EUR|[25](https://www.snap.com/political-ads/asset/e9c32b51a4f07b940c0fc21207b7ce8265aaa8dc1ce68b4df28bb3d3b10bc1f4?mediaType=mp4)|3,116,245||18+|france|
 |ORIXA MEDIA|4,511.00 EUR|[26](https://www.snap.com/political-ads/asset/93f13cd6bd5bef6a8eb5a241ee0a3c9521e132cfe764f99626dd966f4c9dd454?mediaType=mp4)|3,082,414||18+|france|
-|ORIXA MEDIA|5,741.00 EUR|[27](https://www.snap.com/political-ads/asset/6440cb863d1c389c81e171856af8f3f31c94724b4a5fff00731a5ee329ba5deb?mediaType=mp4)|3,054,148||18+|france|
-|ORIXA MEDIA|4,946.00 EUR|[28](https://www.snap.com/political-ads/asset/6440cb863d1c389c81e171856af8f3f31c94724b4a5fff00731a5ee329ba5deb?mediaType=mp4)|2,896,023||18+|france|
+|ORIXA MEDIA|5,758.00 EUR|[27](https://www.snap.com/political-ads/asset/6440cb863d1c389c81e171856af8f3f31c94724b4a5fff00731a5ee329ba5deb?mediaType=mp4)|3,061,780||18+|france|
+|ORIXA MEDIA|4,958.00 EUR|[28](https://www.snap.com/political-ads/asset/6440cb863d1c389c81e171856af8f3f31c94724b4a5fff00731a5ee329ba5deb?mediaType=mp4)|2,900,959||18+|france|
 |ORIXA MEDIA|4,809.00 EUR|[29](https://www.snap.com/political-ads/asset/2bd24d9de5ca5a16a0d83557cf75c36458268eb597e989c2e90bcb0adfb28e0c?mediaType=mp4)|2,541,181||18+|france|
 |ORIXA MEDIA|4,091.00 EUR|[30](https://www.snap.com/political-ads/asset/e9c32b51a4f07b940c0fc21207b7ce8265aaa8dc1ce68b4df28bb3d3b10bc1f4?mediaType=mp4)|2,532,717||18+|france|
-|ORIXA MEDIA|3,980.00 EUR|[31](https://www.snap.com/political-ads/asset/677de7558a9a55e6344135b3fd8d58a684aa57f53278394444e601258c4e47fb?mediaType=mp4)|2,498,888||18+|france|
+|ORIXA MEDIA|3,981.00 EUR|[31](https://www.snap.com/political-ads/asset/677de7558a9a55e6344135b3fd8d58a684aa57f53278394444e601258c4e47fb?mediaType=mp4)|2,499,488||18+|france|
 |ORIXA MEDIA|10,235.00 EUR|[32](https://www.snap.com/political-ads/asset/0fd26101c756bb4a859354fd4fc1fa4dab3a3474e342b108492eabea0b3503f3?mediaType=mp4)|2,331,684||18+|france|
 |ORIXA MEDIA|3,401.00 EUR|[33](https://www.snap.com/political-ads/asset/1172f21265bbc61e735eac0547c90e08b7e574ef6f7ac9ffbd40e4c69ccadc0b?mediaType=mp4)|2,019,700||18+|france|
 |ORIXA MEDIA|3,379.00 EUR|[34](https://www.snap.com/political-ads/asset/00536caffd5cc444e9d1b1f29859b37ec722c3a5161e4c7cee262861880671f2?mediaType=mp4)|1,617,836||18+|france|
@@ -72,8 +72,8 @@
 |ORIXA MEDIA|1,985.00 EUR|[62](https://www.snap.com/political-ads/asset/4c28399b5bb2de1584ca3d2ce179f9e8d3387294b6c4509c7fdeb36ebc35eea7?mediaType=mp4)|503,525||18+|france|
 |ORIXA MEDIA|831.00 EUR|[63](https://www.snap.com/political-ads/asset/212210963cc46b2ace6eb78a6c6167dbd71dc7b3f325344e9fefe43ff4074d4f?mediaType=mp4)|494,503||18+|france|
 |ORIXA MEDIA|731.00 EUR|[64](https://www.snap.com/political-ads/asset/b3270473b7550f3061ecb7b8bc2ac076b9df1f2170492a0fecb699a87de5bd8b?mediaType=mp4)|398,432||18+|france|
-|ORIXA MEDIA|1,429.00 EUR|[65](https://www.snap.com/political-ads/asset/b53072fa642e63962102c46ccd4afb585483574d328ccc72a0d0591e5c747235?mediaType=mp4)|394,948||18+|france|
-|ORIXA MEDIA|1,770.00 EUR|[66](https://www.snap.com/political-ads/asset/6440cb863d1c389c81e171856af8f3f31c94724b4a5fff00731a5ee329ba5deb?mediaType=mp4)|392,926||18+|france|
+|ORIXA MEDIA|1,781.00 EUR|[65](https://www.snap.com/political-ads/asset/6440cb863d1c389c81e171856af8f3f31c94724b4a5fff00731a5ee329ba5deb?mediaType=mp4)|395,005||18+|france|
+|ORIXA MEDIA|1,429.00 EUR|[66](https://www.snap.com/political-ads/asset/b53072fa642e63962102c46ccd4afb585483574d328ccc72a0d0591e5c747235?mediaType=mp4)|394,948||18+|france|
 |ORIXA MEDIA|647.00 EUR|[67](https://www.snap.com/political-ads/asset/d06b0737fbf37728054cd67e4144c3d6c200bddf6c7a3414df7fcdb78b91679a?mediaType=mp4)|390,821||18+|france|
 |ORIXA MEDIA|1,793.00 EUR|[68](https://www.snap.com/political-ads/asset/663b02a9175b26b4039b796162a2a799173d29fb90e0e2283928ed6085cd40b7?mediaType=mp4)|388,993||18+|france|
 |ORIXA MEDIA|651.00 EUR|[69](https://www.snap.com/political-ads/asset/3b10158a409138ed303c70a41def11f2bfd16e7b7ee849bb951a07c5e3017ee6?mediaType=mp4)|383,212||18+|france|
@@ -85,7 +85,7 @@
 |ORIXA MEDIA|882.00 EUR|[75](https://www.snap.com/political-ads/asset/663b02a9175b26b4039b796162a2a799173d29fb90e0e2283928ed6085cd40b7?mediaType=mp4)|341,999||18+|france|
 |ORIXA MEDIA|599.00 EUR|[76](https://www.snap.com/political-ads/asset/89fa2cc1817b2481e43b6a93c7d539f4d0d6435ce28e5f2b1b822b0294ae7564?mediaType=mp4)|334,916||18+|france|
 |ORIXA MEDIA|468.00 EUR|[77](https://www.snap.com/political-ads/asset/6de82676e0b58ba85c4ee384a938b74b0196f3821e58f79be6b6f2a784e88598?mediaType=mp4)|292,011||18+|france|
-|ORIXA MEDIA|1,321.00 EUR|[78](https://www.snap.com/political-ads/asset/677de7558a9a55e6344135b3fd8d58a684aa57f53278394444e601258c4e47fb?mediaType=mp4)|290,083||18+|france|
+|ORIXA MEDIA|1,325.00 EUR|[78](https://www.snap.com/political-ads/asset/677de7558a9a55e6344135b3fd8d58a684aa57f53278394444e601258c4e47fb?mediaType=mp4)|290,818||18+|france|
 |ORIXA MEDIA|436.00 EUR|[79](https://www.snap.com/political-ads/asset/e6156d45335cb80e2d82246ca953518e4ad7fa9adcf5d0c05e694962c0c96552?mediaType=mp4)|277,146||18+|france|
 |ORIXA MEDIA|1,135.00 EUR|[80](https://www.snap.com/political-ads/asset/cf3de56e341e565164c6a59503068bbd616c4fa837baa0827eb5f8f82ab1515e?mediaType=mp4)|275,115||18+|france|
 |ORIXA MEDIA|456.00 EUR|[81](https://www.snap.com/political-ads/asset/5f3c56185cea5ce66eb3735f7559b158f9be4290ed353c7c9d41857f2ba068d5?mediaType=mp4)|258,906||18+|france|
@@ -113,8 +113,8 @@
 |ORIXA MEDIA|222.00 EUR|[103](https://www.snap.com/political-ads/asset/d3d5fd7e4f8bab2b952e868a408e0b53c0175ec667bbf0e12731fdd18d47dbb6?mediaType=mp4)|103,178||18+|france|
 |ORIXA MEDIA|198.00 EUR|[104](https://www.snap.com/political-ads/asset/9458778f9046b995fd9565de6de11d35f27c9e2e79fc75b7e64acdb97edd0887?mediaType=mp4)|103,013||18+|france|
 |ORIXA MEDIA|161.00 EUR|[105](https://www.snap.com/political-ads/asset/cf3de56e341e565164c6a59503068bbd616c4fa837baa0827eb5f8f82ab1515e?mediaType=mp4)|102,979||18+|france|
-|ORIXA MEDIA|186.00 EUR|[106](https://www.snap.com/political-ads/asset/6de82676e0b58ba85c4ee384a938b74b0196f3821e58f79be6b6f2a784e88598?mediaType=mp4)|98,173||18+|france|
-|ORIXA MEDIA|233.00 EUR|[107](https://www.snap.com/political-ads/asset/6440cb863d1c389c81e171856af8f3f31c94724b4a5fff00731a5ee329ba5deb?mediaType=mp4)|98,023||18+|france|
+|ORIXA MEDIA|234.00 EUR|[106](https://www.snap.com/political-ads/asset/6440cb863d1c389c81e171856af8f3f31c94724b4a5fff00731a5ee329ba5deb?mediaType=mp4)|98,470||18+|france|
+|ORIXA MEDIA|186.00 EUR|[107](https://www.snap.com/political-ads/asset/6de82676e0b58ba85c4ee384a938b74b0196f3821e58f79be6b6f2a784e88598?mediaType=mp4)|98,173||18+|france|
 |ORIXA MEDIA|260.00 EUR|[108](https://www.snap.com/political-ads/asset/44f140265fe788e3ee8dd1d773cda1e5644231d74483e3e2241f4c01b2a42b6d?mediaType=mp4)|97,297||18+|france|
 |ORIXA MEDIA|183.00 EUR|[109](https://www.snap.com/political-ads/asset/e6156d45335cb80e2d82246ca953518e4ad7fa9adcf5d0c05e694962c0c96552?mediaType=mp4)|97,214||18+|france|
 |ORIXA MEDIA|181.00 EUR|[110](https://www.snap.com/political-ads/asset/93f13cd6bd5bef6a8eb5a241ee0a3c9521e132cfe764f99626dd966f4c9dd454?mediaType=mp4)|96,111||18+|france|
@@ -137,17 +137,17 @@
 |ORIXA MEDIA|136.00 EUR|[127](https://www.snap.com/political-ads/asset/a8fac7c80ea2fa1ba672471fbf6c0f24ad8419bf406adfb50ad08a15498d4f39?mediaType=mp4)|56,120||18+|france|
 |ORIXA MEDIA|107.00 EUR|[128](https://www.snap.com/political-ads/asset/dcd9eb94688f39a785bc95e0495293c328c2c48a36a5b2f516a9e97959f11935?mediaType=mp4)|54,708||18+|france|
 |ORIXA MEDIA|140.00 EUR|[129](https://www.snap.com/political-ads/asset/a8fac7c80ea2fa1ba672471fbf6c0f24ad8419bf406adfb50ad08a15498d4f39?mediaType=mp4)|54,212||18+|france|
-|ORIXA MEDIA|124.00 EUR|[130](https://www.snap.com/political-ads/asset/93f13cd6bd5bef6a8eb5a241ee0a3c9521e132cfe764f99626dd966f4c9dd454?mediaType=mp4)|51,257||18+|france|
+|ORIXA MEDIA|126.00 EUR|[130](https://www.snap.com/political-ads/asset/93f13cd6bd5bef6a8eb5a241ee0a3c9521e132cfe764f99626dd966f4c9dd454?mediaType=mp4)|52,305||18+|france|
 |ORIXA MEDIA|214.00 EUR|[131](https://www.snap.com/political-ads/asset/93f13cd6bd5bef6a8eb5a241ee0a3c9521e132cfe764f99626dd966f4c9dd454?mediaType=mp4)|51,151||18+|france|
 |ORIXA MEDIA|133.00 EUR|[132](https://www.snap.com/political-ads/asset/eb27014fdf9d8fd83db201317dde30b0df9818cd1120d7d04d8922298fd092ff?mediaType=mp4)|50,031||18+|france|
-|ORIXA MEDIA|97.00 EUR|[133](https://www.snap.com/political-ads/asset/250e686b7ad7504f73af0ebd758919e23b72e015a22abbd362e8c25729004c85?mediaType=mp4)|49,084||18+|france|
+|ORIXA MEDIA|98.00 EUR|[133](https://www.snap.com/political-ads/asset/250e686b7ad7504f73af0ebd758919e23b72e015a22abbd362e8c25729004c85?mediaType=mp4)|49,681||18+|france|
 |ORIXA MEDIA|86.00 EUR|[134](https://www.snap.com/political-ads/asset/d3d5fd7e4f8bab2b952e868a408e0b53c0175ec667bbf0e12731fdd18d47dbb6?mediaType=mp4)|48,946||18+|france|
 |ORIXA MEDIA|220.00 EUR|[135](https://www.snap.com/political-ads/asset/b3270473b7550f3061ecb7b8bc2ac076b9df1f2170492a0fecb699a87de5bd8b?mediaType=mp4)|48,806||18+|france|
-|ORIXA MEDIA|89.00 EUR|[136](https://www.snap.com/political-ads/asset/e9c32b51a4f07b940c0fc21207b7ce8265aaa8dc1ce68b4df28bb3d3b10bc1f4?mediaType=mp4)|47,097||18+|france|
+|ORIXA MEDIA|91.00 EUR|[136](https://www.snap.com/political-ads/asset/e9c32b51a4f07b940c0fc21207b7ce8265aaa8dc1ce68b4df28bb3d3b10bc1f4?mediaType=mp4)|48,540||18+|france|
 |ORIXA MEDIA|126.00 EUR|[137](https://www.snap.com/political-ads/asset/a8fac7c80ea2fa1ba672471fbf6c0f24ad8419bf406adfb50ad08a15498d4f39?mediaType=mp4)|47,060||18+|france|
 |ORIXA MEDIA|176.00 EUR|[138](https://www.snap.com/political-ads/asset/dcd9eb94688f39a785bc95e0495293c328c2c48a36a5b2f516a9e97959f11935?mediaType=mp4)|45,220||18+|france|
-|ORIXA MEDIA|106.00 EUR|[139](https://www.snap.com/political-ads/asset/87614e15f744d464042f75a0f51b1f717074d58ea5875c13d18e69cff3cffae3?mediaType=mp4)|44,304||18+|france|
-|ORIXA MEDIA|86.00 EUR|[140](https://www.snap.com/political-ads/asset/44f140265fe788e3ee8dd1d773cda1e5644231d74483e3e2241f4c01b2a42b6d?mediaType=mp4)|41,975||18+|france|
+|ORIXA MEDIA|107.00 EUR|[139](https://www.snap.com/political-ads/asset/87614e15f744d464042f75a0f51b1f717074d58ea5875c13d18e69cff3cffae3?mediaType=mp4)|45,164||18+|france|
+|ORIXA MEDIA|88.00 EUR|[140](https://www.snap.com/political-ads/asset/44f140265fe788e3ee8dd1d773cda1e5644231d74483e3e2241f4c01b2a42b6d?mediaType=mp4)|42,960||18+|france|
 |ORIXA MEDIA|131.00 EUR|[141](https://www.snap.com/political-ads/asset/6de82676e0b58ba85c4ee384a938b74b0196f3821e58f79be6b6f2a784e88598?mediaType=mp4)|38,704||18+|france|
 |ORIXA MEDIA|81.00 EUR|[142](https://www.snap.com/political-ads/asset/4b5066988e0e4659e38ad2ecebffa8c565d016b6d1e84b2e57263b5d6a7fe111?mediaType=mp4)|35,924||18+|france|
 |ORIXA MEDIA|117.00 EUR|[143](https://www.snap.com/political-ads/asset/b3270473b7550f3061ecb7b8bc2ac076b9df1f2170492a0fecb699a87de5bd8b?mediaType=mp4)|33,452||18+|france|
@@ -157,8 +157,8 @@
 |ORIXA MEDIA|148.00 EUR|[147](https://www.snap.com/political-ads/asset/a8fac7c80ea2fa1ba672471fbf6c0f24ad8419bf406adfb50ad08a15498d4f39?mediaType=mp4)|29,887||18+|france|
 |ORIXA MEDIA|134.00 EUR|[148](https://www.snap.com/political-ads/asset/dcd9eb94688f39a785bc95e0495293c328c2c48a36a5b2f516a9e97959f11935?mediaType=mp4)|29,291||18+|france|
 |ORIXA MEDIA|141.00 EUR|[149](https://www.snap.com/political-ads/asset/3c4a7015a48396e6ee4b4b42c28993f2782edf580ac5ed38c2990e70515252a0?mediaType=mp4)|27,802||18+|france|
-|ORIXA MEDIA|63.00 EUR|[150](https://www.snap.com/political-ads/asset/d06b0737fbf37728054cd67e4144c3d6c200bddf6c7a3414df7fcdb78b91679a?mediaType=mp4)|26,420||18+|france|
-|ORIXA MEDIA|72.00 EUR|[151](https://www.snap.com/political-ads/asset/cf3de56e341e565164c6a59503068bbd616c4fa837baa0827eb5f8f82ab1515e?mediaType=mp4)|25,574||18+|france|
+|ORIXA MEDIA|73.00 EUR|[150](https://www.snap.com/political-ads/asset/cf3de56e341e565164c6a59503068bbd616c4fa837baa0827eb5f8f82ab1515e?mediaType=mp4)|26,468||18+|france|
+|ORIXA MEDIA|63.00 EUR|[151](https://www.snap.com/political-ads/asset/d06b0737fbf37728054cd67e4144c3d6c200bddf6c7a3414df7fcdb78b91679a?mediaType=mp4)|26,420||18+|france|
 |ORIXA MEDIA|57.00 EUR|[152](https://www.snap.com/political-ads/asset/d1810fecf12f0f18ab74a4b6495462430b58f394aa5277797990a9ad607e6387?mediaType=mp4)|25,181||18+|france|
 |ORIXA MEDIA|86.00 EUR|[153](https://www.snap.com/political-ads/asset/9458778f9046b995fd9565de6de11d35f27c9e2e79fc75b7e64acdb97edd0887?mediaType=mp4)|24,873||18+|france|
 |ORIXA MEDIA|49.00 EUR|[154](https://www.snap.com/political-ads/asset/250e686b7ad7504f73af0ebd758919e23b72e015a22abbd362e8c25729004c85?mediaType=mp4)|22,409||18+|france|
