@@ -1,10 +1,10 @@
 ## 2026 - The Pregnancy Center Of Rockford 
-**Spent**: 414.00
+**Spent**: 425.00
 
-**Impressions**: 35,883
+**Impressions**: 36,855
 
 **Billing Addresses**: 4509 Kings Lake Ct,Chattanooga,37416,US
 
 |Organization|Spent|Urls|Impressions|Genders|Age Brackets|Country Codes|
 |:---|---:|:---|---:|:---|:---|:---|
-|Stories Marketing|414.00 USD|[0](https://www.snap.com/political-ads/asset/4684b04c121bfb1ba690ddbe84410d72f922fbc9164ae81c0eb1e7b7ed952eae?mediaType=mp4)|35,883|FEMALE|17-38|united states|
+|Stories Marketing|425.00 USD|[0](https://www.snap.com/political-ads/asset/4684b04c121bfb1ba690ddbe84410d72f922fbc9164ae81c0eb1e7b7ed952eae?mediaType=mp4)|36,855|FEMALE|17-38|united states|
