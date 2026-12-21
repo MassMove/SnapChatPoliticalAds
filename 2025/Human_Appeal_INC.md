@@ -1,7 +1,7 @@
 ## 2025 - Human Appeal INC 
 **Spent**: 40,640.00
 
-**Impressions**: 1,192,991
+**Impressions**: 1,192,992
 
 **Billing Addresses**: 26050 Acero Suite 415 ,Mission Viejo ,92691,US
 
@@ -192,7 +192,7 @@
 |Human Appeal USA|32.00 USD|[182](https://www.snap.com/political-ads/asset/4d990d7d12c4b6e1c02a5f3a074ea5cbdc1d401e0074d3abd5cc6bea55950612?mediaType=mp4)|1,107||24+|united states|
 |Human Appeal USA|27.00 USD|[183](https://www.snap.com/political-ads/asset/96f7410b3b87442e2398dc8a3e85fa6dd3d3b70024147173de42971cee9dc996?mediaType=mp4)|1,092||24+|united states|
 |Human Appeal USA|20.00 USD|[184](https://www.snap.com/political-ads/asset/0cc637c29a3595ecedf092312721377ee147d011a782d544127f6f6be9eaf753?mediaType=mp4)|1,092||24+|united states|
-|Human Appeal USA|39.00 USD|[185](https://www.snap.com/political-ads/asset/c796119bf8eff3f38c861c01bb6bb093d77b3323cadee1ccf770071e4e024674?mediaType=mp4)|1,083||24+|united states|
+|Human Appeal USA|39.00 USD|[185](https://www.snap.com/political-ads/asset/c796119bf8eff3f38c861c01bb6bb093d77b3323cadee1ccf770071e4e024674?mediaType=mp4)|1,084||24+|united states|
 |Human Appeal USA|32.00 USD|[186](https://www.snap.com/political-ads/asset/435af291e056c4d9564ad7eaee3b772714449d28ea96073088407a9f0f106f61?mediaType=mp4)|1,082||24+|united states|
 |Human Appeal USA|53.00 USD|[187](https://www.snap.com/political-ads/asset/6f5ef029e19e02030bc00b431599e3b30fd20d05c59e43176bba2436d12a5a2e?mediaType=mp4)|1,080||24+|united states|
 |Human Appeal USA|52.00 USD|[188](https://www.snap.com/political-ads/asset/762a562a9df7b2e2cbfe7d2d89e0d571db7ee7e032a48732ddedcd3c4fd60cd5?mediaType=mp4)|1,080||24+|united states|
