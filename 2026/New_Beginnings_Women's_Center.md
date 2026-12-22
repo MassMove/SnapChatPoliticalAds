@@ -1,11 +1,11 @@
 ## 2026 - New Beginnings Women's Center 
-**Spent**: 57.00
+**Spent**: 62.00
 
-**Impressions**: 7,408
+**Impressions**: 8,352
 
 **Billing Addresses**: 8033 Deer Haven Rd,Wardsville,65101,US
 
 |Organization|Spent|Urls|Impressions|Genders|Age Brackets|Country Codes|
 |:---|---:|:---|---:|:---|:---|:---|
-|Cornerstone Marketing Strategies  LLC|30.00 USD|[0](https://www.snap.com/political-ads/asset/22277bd2481011d4906b3af04408cedc2d85cecb5a292e73e33b7a4a4d7810a7?mediaType=mp4)|4,219|FEMALE|16-34|united states|
-|Cornerstone Marketing Strategies  LLC|27.00 USD|[1](https://www.snap.com/political-ads/asset/94020566eb008ea72d5b6583ce3adaecf1fd669de24d058ccae659d88c4a7d51?mediaType=mp4)|3,189|FEMALE|16-34|united states|
+|Cornerstone Marketing Strategies  LLC|33.00 USD|[0](https://www.snap.com/political-ads/asset/22277bd2481011d4906b3af04408cedc2d85cecb5a292e73e33b7a4a4d7810a7?mediaType=mp4)|4,742|FEMALE|16-34|united states|
+|Cornerstone Marketing Strategies  LLC|29.00 USD|[1](https://www.snap.com/political-ads/asset/94020566eb008ea72d5b6583ce3adaecf1fd669de24d058ccae659d88c4a7d51?mediaType=mp4)|3,610|FEMALE|16-34|united states|
