@@ -2,11 +2,11 @@
 |Advertiser|Spent|Impressions|Genders|Age Brackets|Country Codes|
 |:---|---:|---:|:---|:---|:---|
 |[ElectionsCanada/ÉlectionsCanada](ElectionsCanada_ÉlectionsCanada.md) - Cossette Media Inc|496,359.00 CAD|181,467,072||16+, 16-17, 18+, 18-24, 18-34|canada|
-|[Human Appeal France](Human_Appeal_France.md) - ORIXA MEDIA|381,392.00 EUR|153,398,800||18+|france|
+|[Human Appeal France](Human_Appeal_France.md) - ORIXA MEDIA|381,455.00 EUR|153,436,129||18+|france|
 |[FDTN to Combat Antisemitism](FDTN_to_Combat_Antisemitism.md) - standup2jewhate|649,983.00 USD|117,469,815||18-34|united states|
 |[Fremskrittspartiet](Fremskrittspartiet.md) - Los & Co|178,944.00 EUR|104,700,513||18+, 18-30|norway|
 |[Electoral Commission](Electoral_Commission.md) - Agenda Media|179,892.00 GBP|91,876,511||18-24, 25+|united kingdom|
-|[Human Appeal](Human_Appeal.md) - Human Appeal|386,502.00 GBP|77,667,920||18+, 20+|united kingdom|
+|[Human Appeal](Human_Appeal.md) - Human Appeal|386,581.00 GBP|77,680,737||18+, 20+|united kingdom|
 |[SOS-barnebyer](SOS-barnebyer.md) - 2XL Online|874,827.00 NOK|73,984,551||18+, 25+|norway|
 |[Høyre](Høyre.md) - Amidays|2,439,061.00 NOK|67,916,331||18+, 18-25, 18-30, 18-45, 18-50, 25-35, 26-35, 35+|norway|
 |[Trumpet of Patriots](Trumpet_of_Patriots.md) - Trumpet of Patriots: Trumpet of Patriots|902,385.00 AUD|48,670,348||16-40, 18+, 20+|australia|
@@ -22,7 +22,7 @@
 |[Qatar Charity](Qatar_Charity.md) - Your Speaker|67,554.00 USD|18,414,840||18+|kuwait, qatar|
 |[Islamic Relief USA](Islamic_Relief_USA.md) - Islamic Relief USA|272,653.00 USD|13,507,719||18-50, 20+, 21+, 21-50, 22+, 22-50, 23+, 23-50, 24+, 25+|united states|
 |[Venstre](Venstre.md) - Venstre: Venstre|355,193.00 NOK|13,278,122|MALE|15-19, 16-25, 17-30, 18+, 18-25, 18-32, 18-45, 30+|norway|
-|[Bufdir / Ung.no](Bufdir___Ung.no.md) - Ung.no|407,341.00 NOK|12,921,073||17-, 18-20, 18-25, 20-|norway|
+|[Bufdir / Ung.no](Bufdir___Ung.no.md) - Ung.no|408,263.00 NOK|13,069,586||17-, 18-20, 18-25, 20-|norway|
 |[Stadt Wien](Stadt_Wien.md) - Stadt Wien|24,592.00 EUR|12,781,416||16+, 18+|austria|
 |[Elections Ontario](Elections_Ontario.md) - Starcom Canada|119,519.00 CAD|12,690,593||18+|canada|
 |[LO](LO.md) - Data Sciences|878,434.00 NOK|12,508,921||18+|norway|
@@ -30,7 +30,7 @@
 |[Sex & Samfund](Sex_&_Samfund.md) - Sex & Samfund|2,547.00 EUR|10,997,804|FEMALE|15-25, 20+, 20-50, 20-54, 21-34|denmark|
 |[Project Unloaded, Inc.](Project_Unloaded,_Inc..md) - Project Unloaded|47,798.00 USD|9,605,490|MALE|17-|united states|
 |[The Free Press](The_Free_Press.md) - The Free Press|59,966.00 USD|9,021,524||18+|united states|
-|[Your Impact Foundation](Your_Impact_Foundation.md) - yourimpactfdn|15,083.00 GBP|8,948,715||18+, 20+|united kingdom, united states|
+|[Your Impact Foundation](Your_Impact_Foundation.md) - yourimpactfdn|15,088.00 GBP|8,949,991||18+, 20+|united kingdom, united states|
 |[Oslo Venstre](Oslo_Venstre.md) - Oslo Venstre: Grunde Almeland|89,999.00 NOK|8,755,093|MALE|18-45, 20+, 22-45, 25+, 30-50|norway|
 |[Human Appeal Belgium](Human_Appeal_Belgium.md) - ORIXA MEDIA|15,679.00 EUR|8,573,175||18+|belgium|
 |[Lettlest Media AS](Lettlest_Media_AS.md) - Brainify AS|5,237.00 NOK|8,553,678||16-25|norway|
@@ -100,7 +100,7 @@
 |[Scottish Labour Party](Scottish_Labour_Party.md) - Scottish Labour Party|2,298.00 GBP|1,466,909||18-24||
 |[NRDC Action Fund](NRDC_Action_Fund.md) - Natural Resources Defense Council: NRDC Action Fund|13,873.00 USD|1,435,214||18-34|united states|
 |[American Civil Liberties Union](American_Civil_Liberties_Union.md) - Bully Pulpit Interactive|27,367.00 USD|1,430,846||18-35|united states|
-|[Avant Garde Media](Avant_Garde_Media.md) - MI Digital Solution|33,472.00 USD|1,423,793|FEMALE|18+, 18-45, 21+, 21-45|united states|
+|[Avant Garde Media](Avant_Garde_Media.md) - MI Digital Solution|33,504.00 USD|1,426,363|FEMALE|18+, 18-45, 21+, 21-45|united states|
 |[Anchor of Hope](Anchor_of_Hope.md) - Anchor of Hope|2,611.00 USD|1,416,401|FEMALE|18+|united states|
 |[Planned Parenthood](Planned_Parenthood.md) - M&R Strategic Services  Inc.|19,806.00 USD|1,415,001|FEMALE|18+, 18-35|united states|
 |[WALKINSHAW FOR CONGRESS](WALKINSHAW_FOR_CONGRESS.md) - BCom Solutions: Walkinshaw for Congress|4,000.00 USD|1,345,125||18+|united states|

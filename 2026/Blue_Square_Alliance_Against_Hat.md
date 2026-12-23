@@ -1,13 +1,13 @@
 ## 2026 - Blue Square Alliance Against Hat 
-**Spent**: 1,516,902.00
+**Spent**: 1,518,923.00
 
-**Impressions**: 506,600,884
+**Impressions**: 506,988,358
 
 **Billing Addresses**: 1 Patriot Pl,Foxborough,02035,US
 
 |Organization|Spent|Urls|Impressions|Genders|Age Brackets|Country Codes|
 |:---|---:|:---|---:|:---|:---|:---|
-|standup2jewhate|146,716.00 USD||30,726,619||18-34|united states|
+|standup2jewhate|148,469.00 USD||31,065,382||18-34|united states|
 |standup2jewhate|46,450.00 USD|[1](https://www.snap.com/political-ads/asset/d3b5d4ebafacb8802690f05cb8a8b138629d763d9a633a89ecdfd59ec187b612?mediaType=mp4)|23,341,633||18-34|united states|
 |standup2jewhate|49,685.00 USD|[2](https://www.snap.com/political-ads/asset/3837304c29e4299501b1e7c829ff428d3394297f09c96408b742d9ee8aa939f9?mediaType=mp4)|21,515,612||18-34|united states|
 |standup2jewhate|100,000.00 USD||19,369,333||18-34|united states|
@@ -77,7 +77,7 @@
 |standup2jewhate|3,776.00 USD|[67](https://www.snap.com/political-ads/asset/d7f6c36c64fbb6d172a4c7881201dce27fd5296fea3bff1e4cf3f36f579281a7?mediaType=mp4)|1,482,900||18-34|united states|
 |standup2jewhate|5,405.00 USD|[68](https://www.snap.com/political-ads/asset/d3b5d4ebafacb8802690f05cb8a8b138629d763d9a633a89ecdfd59ec187b612?mediaType=mp4)|1,479,344||18-34|united states|
 |standup2jewhate|6,332.00 USD|[69](https://www.snap.com/political-ads/asset/d527e3b7b475d17014f8e7211f0c6cbad5d16b7bcb9ae578f09b2826c39fd9f0?mediaType=mp4)|1,445,053||18-34|united states|
-|standup2jewhate|6,708.00 USD|[70](https://www.snap.com/political-ads/asset/6d858ef22f5743592e351791923cf4176dbabac06acd17b2ed207d20742b9d00?mediaType=mp4)|1,375,239||18-34|united states|
+|standup2jewhate|6,708.00 USD|[70](https://www.snap.com/political-ads/asset/6d858ef22f5743592e351791923cf4176dbabac06acd17b2ed207d20742b9d00?mediaType=mp4)|1,375,240||18-34|united states|
 |standup2jewhate|2,516.00 USD|[71](https://www.snap.com/political-ads/asset/62bb5c20b3b15062ae47cc26ecb29a5196313bd55096ae1a5673d9a4d1254c66?mediaType=mp4)|1,282,976||18-34|united states|
 |standup2jewhate|4,595.00 USD|[72](https://www.snap.com/political-ads/asset/729ab11be0e0cfbfcc8a99fd30f1a6a3499458ed83c9e76fb4bc14478c1a69e2?mediaType=mp4)|1,166,833||18-34|united states|
 |standup2jewhate|4,699.00 USD|[73](https://www.snap.com/political-ads/asset/6236fb8da152142646de069bd7c13926122cea0d87f36b295df79306dc2bcde9?mediaType=mp4)|1,151,996||18-34|united states|
@@ -92,17 +92,17 @@
 |standup2jewhate|3,346.00 USD|[82](https://www.snap.com/political-ads/asset/62bb5c20b3b15062ae47cc26ecb29a5196313bd55096ae1a5673d9a4d1254c66?mediaType=mp4)|855,748||18-34|united states|
 |standup2jewhate|3,222.00 USD|[83](https://www.snap.com/political-ads/asset/7eb46d72905851590fd110f432ea27eb81bb5d4618942357263a648dfc19e9d0?mediaType=mp4)|835,830||18-34|united states|
 |standup2jewhate|2,068.00 USD|[84](https://www.snap.com/political-ads/asset/f2952770bee923753318667bfca5276930280b0b88efed70c56ad5c6af2f4c20?mediaType=mp4)|811,746||18-34|united states|
-|standup2jewhate|3,891.00 USD|[85](https://www.snap.com/political-ads/asset/6d858ef22f5743592e351791923cf4176dbabac06acd17b2ed207d20742b9d00?mediaType=mp4)|807,193||18-34|united states|
-|standup2jewhate|2,952.00 USD|[86](https://www.snap.com/political-ads/asset/1160cd9da89cf65ffc365f9006afea91fbf434c8920c4d6184c29ba8000a2b30?mediaType=mp4)|784,278||18-34|united states|
-|standup2jewhate|2,755.00 USD|[87](https://www.snap.com/political-ads/asset/7eb46d72905851590fd110f432ea27eb81bb5d4618942357263a648dfc19e9d0?mediaType=mp4)|781,113||18-34|united states|
-|standup2jewhate|2,873.00 USD|[88](https://www.snap.com/political-ads/asset/898a3b02c1fb56cb4a986e8520d65ea6d58aaf4191e61d7a18b32360f973f3f7?mediaType=mp4)|773,872||18-34|united states|
-|standup2jewhate|3,709.00 USD|[89](https://www.snap.com/political-ads/asset/93524dcec8757fb94e09619b0da0e80f01043ecb37b8051f8320e4ef54406d29?mediaType=mp4)|767,408||18-34|united states|
+|standup2jewhate|3,891.00 USD|[85](https://www.snap.com/political-ads/asset/6d858ef22f5743592e351791923cf4176dbabac06acd17b2ed207d20742b9d00?mediaType=mp4)|807,194||18-34|united states|
+|standup2jewhate|3,803.00 USD|[86](https://www.snap.com/political-ads/asset/93524dcec8757fb94e09619b0da0e80f01043ecb37b8051f8320e4ef54406d29?mediaType=mp4)|784,619||18-34|united states|
+|standup2jewhate|2,952.00 USD|[87](https://www.snap.com/political-ads/asset/1160cd9da89cf65ffc365f9006afea91fbf434c8920c4d6184c29ba8000a2b30?mediaType=mp4)|784,278||18-34|united states|
+|standup2jewhate|2,755.00 USD|[88](https://www.snap.com/political-ads/asset/7eb46d72905851590fd110f432ea27eb81bb5d4618942357263a648dfc19e9d0?mediaType=mp4)|781,113||18-34|united states|
+|standup2jewhate|2,873.00 USD|[89](https://www.snap.com/political-ads/asset/898a3b02c1fb56cb4a986e8520d65ea6d58aaf4191e61d7a18b32360f973f3f7?mediaType=mp4)|773,872||18-34|united states|
 |standup2jewhate|2,955.00 USD|[90](https://www.snap.com/political-ads/asset/62bb5c20b3b15062ae47cc26ecb29a5196313bd55096ae1a5673d9a4d1254c66?mediaType=mp4)|739,316||18-34|united states|
 |standup2jewhate|2,375.00 USD|[91](https://www.snap.com/political-ads/asset/1160cd9da89cf65ffc365f9006afea91fbf434c8920c4d6184c29ba8000a2b30?mediaType=mp4)|682,484||18-34|united states|
 |standup2jewhate|2,361.00 USD|[92](https://www.snap.com/political-ads/asset/bb3065e619224bb259ee6f08a1715c5e088fb28eed06922dc3f8d21982ed1f9f?mediaType=mp4)|675,393||18-34|united states|
 |standup2jewhate|2,266.00 USD|[93](https://www.snap.com/political-ads/asset/c82003c2a865bf36f6ccd91f32c2cfff6312515ec03d15828caf3a4d8bc54eb5?mediaType=mp4)|640,771||18-34|united states|
 |standup2jewhate|2,812.00 USD|[94](https://www.snap.com/political-ads/asset/bb3065e619224bb259ee6f08a1715c5e088fb28eed06922dc3f8d21982ed1f9f?mediaType=mp4)|632,727||18-34|united states|
-|standup2jewhate|3,043.00 USD|[95](https://www.snap.com/political-ads/asset/1aed3a1600585616f6059fe4f339d19f7ef9aa0356b36ec78d245e39ad2eff65?mediaType=mp4)|622,447||18-34|united states|
+|standup2jewhate|3,043.00 USD|[95](https://www.snap.com/political-ads/asset/1aed3a1600585616f6059fe4f339d19f7ef9aa0356b36ec78d245e39ad2eff65?mediaType=mp4)|622,448||18-34|united states|
 |standup2jewhate|3,100.00 USD|[96](https://www.snap.com/political-ads/asset/bb0c1ecf8e18276d18320639c83e4eaee096acaa90440171b1cf80089ea514fe?mediaType=mp4)|616,368||18-34|united states|
 |standup2jewhate|2,073.00 USD|[97](https://www.snap.com/political-ads/asset/977edd602f17b55220c4b6bb892f5065ff6c096ef3a9a726215de34837e7bd38?mediaType=mp4)|589,494||18-34|united states|
 |standup2jewhate|2,170.00 USD|[98](https://www.snap.com/political-ads/asset/bb0c1ecf8e18276d18320639c83e4eaee096acaa90440171b1cf80089ea514fe?mediaType=mp4)|588,735||18-34|united states|
@@ -117,7 +117,7 @@
 |standup2jewhate|1,714.00 USD|[107](https://www.snap.com/political-ads/asset/d73c573b4841054563e4275fa8600416f6dddb7cc8b8b3f9e45f9d8b86382e7c?mediaType=mp4)|488,275||18-34|united states|
 |standup2jewhate|1,564.00 USD|[108](https://www.snap.com/political-ads/asset/8d27840dd31a6d86f220928ec619248c4563995c1c183b6271a77adb596b3e77?mediaType=mp4)|477,771||18-34|united states|
 |standup2jewhate|925.00 USD|[109](https://www.snap.com/political-ads/asset/da98c4309ab7b289970f21c9998e7de095b6d090acaf5dc31c3622367c33d70d?mediaType=mp4)|466,313||18-34|united states|
-|standup2jewhate|2,263.00 USD|[110](https://www.snap.com/political-ads/asset/6bd079dfc1f5b517ddc97cd2e1a476a8cb419f6504c035b2b8c88e526ffed17d?mediaType=mp4)|465,648||18-34|united states|
+|standup2jewhate|2,263.00 USD|[110](https://www.snap.com/political-ads/asset/6bd079dfc1f5b517ddc97cd2e1a476a8cb419f6504c035b2b8c88e526ffed17d?mediaType=mp4)|465,659||18-34|united states|
 |standup2jewhate|1,612.00 USD|[111](https://www.snap.com/political-ads/asset/c82003c2a865bf36f6ccd91f32c2cfff6312515ec03d15828caf3a4d8bc54eb5?mediaType=mp4)|437,349||18-34|united states|
 |standup2jewhate|1,715.00 USD|[112](https://www.snap.com/political-ads/asset/d3b5d4ebafacb8802690f05cb8a8b138629d763d9a633a89ecdfd59ec187b612?mediaType=mp4)|429,698||18-34|united states|
 |standup2jewhate|1,611.00 USD|[113](https://www.snap.com/political-ads/asset/6236fb8da152142646de069bd7c13926122cea0d87f36b295df79306dc2bcde9?mediaType=mp4)|400,060||18-34|united states|
@@ -129,7 +129,7 @@
 |standup2jewhate|1,079.00 USD|[119](https://www.snap.com/political-ads/asset/bb3065e619224bb259ee6f08a1715c5e088fb28eed06922dc3f8d21982ed1f9f?mediaType=mp4)|337,242||18-34|united states|
 |standup2jewhate|1,209.00 USD|[120](https://www.snap.com/political-ads/asset/7eb46d72905851590fd110f432ea27eb81bb5d4618942357263a648dfc19e9d0?mediaType=mp4)|318,622||18-34|united states|
 |standup2jewhate|1,630.00 USD|[121](https://www.snap.com/political-ads/asset/d73c573b4841054563e4275fa8600416f6dddb7cc8b8b3f9e45f9d8b86382e7c?mediaType=mp4)|315,634||18-34|united states|
-|standup2jewhate|1,490.00 USD|[122](https://www.snap.com/political-ads/asset/6bd079dfc1f5b517ddc97cd2e1a476a8cb419f6504c035b2b8c88e526ffed17d?mediaType=mp4)|308,132||18-34|united states|
+|standup2jewhate|1,529.00 USD|[122](https://www.snap.com/political-ads/asset/6bd079dfc1f5b517ddc97cd2e1a476a8cb419f6504c035b2b8c88e526ffed17d?mediaType=mp4)|315,353||18-34|united states|
 |standup2jewhate|1,495.00 USD|[123](https://www.snap.com/political-ads/asset/7eb46d72905851590fd110f432ea27eb81bb5d4618942357263a648dfc19e9d0?mediaType=mp4)|294,251||18-34|united states|
 |standup2jewhate|1,144.00 USD|[124](https://www.snap.com/political-ads/asset/6236fb8da152142646de069bd7c13926122cea0d87f36b295df79306dc2bcde9?mediaType=mp4)|288,031||18-34|united states|
 |standup2jewhate|1,423.00 USD|[125](https://www.snap.com/political-ads/asset/9a64523c24d22b30101c834dd3a8161c9043a867b588ae43e9b3c5ceb6864546?mediaType=mp4)|284,891||18-34|united states|
@@ -139,29 +139,29 @@
 |standup2jewhate|918.00 USD|[129](https://www.snap.com/political-ads/asset/8d27840dd31a6d86f220928ec619248c4563995c1c183b6271a77adb596b3e77?mediaType=mp4)|274,237||18-34|united states|
 |standup2jewhate|1,376.00 USD|[130](https://www.snap.com/political-ads/asset/bb0c1ecf8e18276d18320639c83e4eaee096acaa90440171b1cf80089ea514fe?mediaType=mp4)|273,817||18-34|united states|
 |standup2jewhate|1,104.00 USD|[131](https://www.snap.com/political-ads/asset/53121b18271b49c751a07d0054f18c28150d5ad13639052c0be714467d33cacc?mediaType=mp4)|269,062||18-34|united states|
-|standup2jewhate|1,309.00 USD|[132](https://www.snap.com/political-ads/asset/40bc48abec68bef61bd0145fa1b6e1612c8fbf0b360484fc6449fab6f7161cdd?mediaType=mp4)|267,585||18-34|united states|
+|standup2jewhate|1,309.00 USD|[132](https://www.snap.com/political-ads/asset/40bc48abec68bef61bd0145fa1b6e1612c8fbf0b360484fc6449fab6f7161cdd?mediaType=mp4)|267,587||18-34|united states|
 |standup2jewhate|645.00 USD|[133](https://www.snap.com/political-ads/asset/8d27840dd31a6d86f220928ec619248c4563995c1c183b6271a77adb596b3e77?mediaType=mp4)|264,497||18-34|united states|
 |standup2jewhate|988.00 USD|[134](https://www.snap.com/political-ads/asset/f2952770bee923753318667bfca5276930280b0b88efed70c56ad5c6af2f4c20?mediaType=mp4)|260,726||18-34|united states|
-|standup2jewhate|523.00 USD|[135](https://www.snap.com/political-ads/asset/6b43810ceaa861728ef214ff627c0424e983295f6963adfb3d5d188f64d7af1a?mediaType=mp4)|256,657||18-34|united states|
-|standup2jewhate|1,225.00 USD|[136](https://www.snap.com/political-ads/asset/6d858ef22f5743592e351791923cf4176dbabac06acd17b2ed207d20742b9d00?mediaType=mp4)|254,927||18-34|united states|
-|standup2jewhate|1,212.00 USD|[137](https://www.snap.com/political-ads/asset/1aed3a1600585616f6059fe4f339d19f7ef9aa0356b36ec78d245e39ad2eff65?mediaType=mp4)|251,628||18-34|united states|
+|standup2jewhate|1,248.00 USD|[135](https://www.snap.com/political-ads/asset/1aed3a1600585616f6059fe4f339d19f7ef9aa0356b36ec78d245e39ad2eff65?mediaType=mp4)|258,141||18-34|united states|
+|standup2jewhate|523.00 USD|[136](https://www.snap.com/political-ads/asset/6b43810ceaa861728ef214ff627c0424e983295f6963adfb3d5d188f64d7af1a?mediaType=mp4)|256,657||18-34|united states|
+|standup2jewhate|1,225.00 USD|[137](https://www.snap.com/political-ads/asset/6d858ef22f5743592e351791923cf4176dbabac06acd17b2ed207d20742b9d00?mediaType=mp4)|254,927||18-34|united states|
 |standup2jewhate|964.00 USD|[138](https://www.snap.com/political-ads/asset/d7f6c36c64fbb6d172a4c7881201dce27fd5296fea3bff1e4cf3f36f579281a7?mediaType=mp4)|244,785||18-34|united states|
 |standup2jewhate|857.00 USD|[139](https://www.snap.com/political-ads/asset/bb0c1ecf8e18276d18320639c83e4eaee096acaa90440171b1cf80089ea514fe?mediaType=mp4)|241,643||18-34|united states|
-|standup2jewhate|466.00 USD|[140](https://www.snap.com/political-ads/asset/d3b5d4ebafacb8802690f05cb8a8b138629d763d9a633a89ecdfd59ec187b612?mediaType=mp4)|228,585||18-34|united states|
-|standup2jewhate|1,097.00 USD|[141](https://www.snap.com/political-ads/asset/40bc48abec68bef61bd0145fa1b6e1612c8fbf0b360484fc6449fab6f7161cdd?mediaType=mp4)|225,782||18-34|united states|
+|standup2jewhate|1,123.00 USD|[140](https://www.snap.com/political-ads/asset/40bc48abec68bef61bd0145fa1b6e1612c8fbf0b360484fc6449fab6f7161cdd?mediaType=mp4)|230,426||18-34|united states|
+|standup2jewhate|466.00 USD|[141](https://www.snap.com/political-ads/asset/d3b5d4ebafacb8802690f05cb8a8b138629d763d9a633a89ecdfd59ec187b612?mediaType=mp4)|228,585||18-34|united states|
 |standup2jewhate|443.00 USD|[142](https://www.snap.com/political-ads/asset/729ab11be0e0cfbfcc8a99fd30f1a6a3499458ed83c9e76fb4bc14478c1a69e2?mediaType=mp4)|220,769||18-34|united states|
 |standup2jewhate|437.00 USD|[143](https://www.snap.com/political-ads/asset/8d27840dd31a6d86f220928ec619248c4563995c1c183b6271a77adb596b3e77?mediaType=mp4)|218,436||18-34|united states|
 |standup2jewhate|764.00 USD|[144](https://www.snap.com/political-ads/asset/ab710a8285ccf4a18658a7f3c7a5e3e88ee8e0c46900ed04649465fecc0bc64c?mediaType=mp4)|216,243||18-34|united states|
 |standup2jewhate|397.00 USD|[145](https://www.snap.com/political-ads/asset/f4ea752dae7c73ab72c61d76aa23565aacd95d0bad9cb3fe67074818abba4c6f?mediaType=mp4)|215,430||18-34|united states|
 |standup2jewhate|820.00 USD|[146](https://www.snap.com/political-ads/asset/898a3b02c1fb56cb4a986e8520d65ea6d58aaf4191e61d7a18b32360f973f3f7?mediaType=mp4)|207,598||18-34|united states|
 |standup2jewhate|812.00 USD|[147](https://www.snap.com/political-ads/asset/d73c573b4841054563e4275fa8600416f6dddb7cc8b8b3f9e45f9d8b86382e7c?mediaType=mp4)|206,230||18-34|united states|
-|standup2jewhate|911.00 USD|[148](https://www.snap.com/political-ads/asset/40bc48abec68bef61bd0145fa1b6e1612c8fbf0b360484fc6449fab6f7161cdd?mediaType=mp4)|188,202||18-34|united states|
-|standup2jewhate|914.00 USD|[149](https://www.snap.com/political-ads/asset/93524dcec8757fb94e09619b0da0e80f01043ecb37b8051f8320e4ef54406d29?mediaType=mp4)|188,113||18-34|united states|
+|standup2jewhate|930.00 USD|[148](https://www.snap.com/political-ads/asset/40bc48abec68bef61bd0145fa1b6e1612c8fbf0b360484fc6449fab6f7161cdd?mediaType=mp4)|191,555||18-34|united states|
+|standup2jewhate|925.00 USD|[149](https://www.snap.com/political-ads/asset/93524dcec8757fb94e09619b0da0e80f01043ecb37b8051f8320e4ef54406d29?mediaType=mp4)|190,042||18-34|united states|
 |standup2jewhate|490.00 USD|[150](https://www.snap.com/political-ads/asset/977edd602f17b55220c4b6bb892f5065ff6c096ef3a9a726215de34837e7bd38?mediaType=mp4)|187,041||18-34|united states|
 |standup2jewhate|858.00 USD|[151](https://www.snap.com/political-ads/asset/7eb46d72905851590fd110f432ea27eb81bb5d4618942357263a648dfc19e9d0?mediaType=mp4)|171,963||18-34|united states|
 |standup2jewhate|654.00 USD|[152](https://www.snap.com/political-ads/asset/53121b18271b49c751a07d0054f18c28150d5ad13639052c0be714467d33cacc?mediaType=mp4)|165,369||18-34|united states|
 |standup2jewhate|791.00 USD|[153](https://www.snap.com/political-ads/asset/7eb46d72905851590fd110f432ea27eb81bb5d4618942357263a648dfc19e9d0?mediaType=mp4)|152,853||18-34|united states|
-|standup2jewhate|692.00 USD|[154](https://www.snap.com/political-ads/asset/40bc48abec68bef61bd0145fa1b6e1612c8fbf0b360484fc6449fab6f7161cdd?mediaType=mp4)|143,042||18-34|united states|
+|standup2jewhate|716.00 USD|[154](https://www.snap.com/political-ads/asset/40bc48abec68bef61bd0145fa1b6e1612c8fbf0b360484fc6449fab6f7161cdd?mediaType=mp4)|147,413||18-34|united states|
 |standup2jewhate|483.00 USD|[155](https://www.snap.com/political-ads/asset/53121b18271b49c751a07d0054f18c28150d5ad13639052c0be714467d33cacc?mediaType=mp4)|119,290||18-34|united states|
 |standup2jewhate|429.00 USD|[156](https://www.snap.com/political-ads/asset/d7f6c36c64fbb6d172a4c7881201dce27fd5296fea3bff1e4cf3f36f579281a7?mediaType=mp4)|115,647||18-34|united states|
 |standup2jewhate|213.00 USD|[157](https://www.snap.com/political-ads/asset/d527e3b7b475d17014f8e7211f0c6cbad5d16b7bcb9ae578f09b2826c39fd9f0?mediaType=mp4)|111,951||18-34|united states|
@@ -169,18 +169,18 @@
 |standup2jewhate|524.00 USD|[159](https://www.snap.com/political-ads/asset/bb0c1ecf8e18276d18320639c83e4eaee096acaa90440171b1cf80089ea514fe?mediaType=mp4)|108,170||18-34|united states|
 |standup2jewhate|447.00 USD|[160](https://www.snap.com/political-ads/asset/53121b18271b49c751a07d0054f18c28150d5ad13639052c0be714467d33cacc?mediaType=mp4)|107,749||18-34|united states|
 |standup2jewhate|217.00 USD|[161](https://www.snap.com/political-ads/asset/da98c4309ab7b289970f21c9998e7de095b6d090acaf5dc31c3622367c33d70d?mediaType=mp4)|107,128||18-34|united states|
-|standup2jewhate|518.00 USD|[162](https://www.snap.com/political-ads/asset/6d858ef22f5743592e351791923cf4176dbabac06acd17b2ed207d20742b9d00?mediaType=mp4)|106,914||18-34|united states|
+|standup2jewhate|519.00 USD|[162](https://www.snap.com/political-ads/asset/6d858ef22f5743592e351791923cf4176dbabac06acd17b2ed207d20742b9d00?mediaType=mp4)|107,051||18-34|united states|
 |standup2jewhate|217.00 USD|[163](https://www.snap.com/political-ads/asset/d7f6c36c64fbb6d172a4c7881201dce27fd5296fea3bff1e4cf3f36f579281a7?mediaType=mp4)|104,000||18-34|united states|
 |standup2jewhate|341.00 USD|[164](https://www.snap.com/political-ads/asset/da98c4309ab7b289970f21c9998e7de095b6d090acaf5dc31c3622367c33d70d?mediaType=mp4)|100,830||18-34|united states|
 |standup2jewhate|470.00 USD|[165](https://www.snap.com/political-ads/asset/40bc48abec68bef61bd0145fa1b6e1612c8fbf0b360484fc6449fab6f7161cdd?mediaType=mp4)|98,249||18-34|united states|
 |standup2jewhate|501.00 USD|[166](https://www.snap.com/political-ads/asset/898a3b02c1fb56cb4a986e8520d65ea6d58aaf4191e61d7a18b32360f973f3f7?mediaType=mp4)|96,392||18-34|united states|
 |standup2jewhate|368.00 USD|[167](https://www.snap.com/political-ads/asset/977edd602f17b55220c4b6bb892f5065ff6c096ef3a9a726215de34837e7bd38?mediaType=mp4)|93,788||18-34|united states|
 |standup2jewhate|194.00 USD|[168](https://www.snap.com/political-ads/asset/d7f6c36c64fbb6d172a4c7881201dce27fd5296fea3bff1e4cf3f36f579281a7?mediaType=mp4)|93,653||18-34|united states|
-|standup2jewhate|433.00 USD|[169](https://www.snap.com/political-ads/asset/6d858ef22f5743592e351791923cf4176dbabac06acd17b2ed207d20742b9d00?mediaType=mp4)|90,114||18-34|united states|
+|standup2jewhate|439.00 USD|[169](https://www.snap.com/political-ads/asset/6d858ef22f5743592e351791923cf4176dbabac06acd17b2ed207d20742b9d00?mediaType=mp4)|91,102||18-34|united states|
 |standup2jewhate|458.00 USD|[170](https://www.snap.com/political-ads/asset/d73c573b4841054563e4275fa8600416f6dddb7cc8b8b3f9e45f9d8b86382e7c?mediaType=mp4)|87,890||18-34|united states|
 |standup2jewhate|326.00 USD|[171](https://www.snap.com/political-ads/asset/62bb5c20b3b15062ae47cc26ecb29a5196313bd55096ae1a5673d9a4d1254c66?mediaType=mp4)|82,800||18-34|united states|
-|standup2jewhate|307.00 USD|[172](https://www.snap.com/political-ads/asset/898a3b02c1fb56cb4a986e8520d65ea6d58aaf4191e61d7a18b32360f973f3f7?mediaType=mp4)|80,843||18-34|united states|
-|standup2jewhate|385.00 USD|[173](https://www.snap.com/political-ads/asset/1aed3a1600585616f6059fe4f339d19f7ef9aa0356b36ec78d245e39ad2eff65?mediaType=mp4)|80,436||18-34|united states|
+|standup2jewhate|392.00 USD|[172](https://www.snap.com/political-ads/asset/1aed3a1600585616f6059fe4f339d19f7ef9aa0356b36ec78d245e39ad2eff65?mediaType=mp4)|81,596||18-34|united states|
+|standup2jewhate|307.00 USD|[173](https://www.snap.com/political-ads/asset/898a3b02c1fb56cb4a986e8520d65ea6d58aaf4191e61d7a18b32360f973f3f7?mediaType=mp4)|80,843||18-34|united states|
 |standup2jewhate|258.00 USD|[174](https://www.snap.com/political-ads/asset/0310bb19de5c21532308437f3591536673f7dce163b213ea57757732dc9dd80b?mediaType=mp4)|80,368||18-34|united states|
 |standup2jewhate|156.00 USD|[175](https://www.snap.com/political-ads/asset/d7f6c36c64fbb6d172a4c7881201dce27fd5296fea3bff1e4cf3f36f579281a7?mediaType=mp4)|79,980||18-34|united states|
 |standup2jewhate|275.00 USD|[176](https://www.snap.com/political-ads/asset/bb3065e619224bb259ee6f08a1715c5e088fb28eed06922dc3f8d21982ed1f9f?mediaType=mp4)|78,510||18-34|united states|
@@ -191,7 +191,7 @@
 |standup2jewhate|258.00 USD|[181](https://www.snap.com/political-ads/asset/9a64523c24d22b30101c834dd3a8161c9043a867b588ae43e9b3c5ceb6864546?mediaType=mp4)|66,041||18-34|united states|
 |standup2jewhate|237.00 USD|[182](https://www.snap.com/political-ads/asset/53121b18271b49c751a07d0054f18c28150d5ad13639052c0be714467d33cacc?mediaType=mp4)|63,987||18-34|united states|
 |standup2jewhate|289.00 USD|[183](https://www.snap.com/political-ads/asset/d73c573b4841054563e4275fa8600416f6dddb7cc8b8b3f9e45f9d8b86382e7c?mediaType=mp4)|59,655||18-34|united states|
-|standup2jewhate|278.00 USD|[184](https://www.snap.com/political-ads/asset/6d858ef22f5743592e351791923cf4176dbabac06acd17b2ed207d20742b9d00?mediaType=mp4)|57,696||18-34|united states|
+|standup2jewhate|280.00 USD|[184](https://www.snap.com/political-ads/asset/6d858ef22f5743592e351791923cf4176dbabac06acd17b2ed207d20742b9d00?mediaType=mp4)|58,147||18-34|united states|
 |standup2jewhate|181.00 USD|[185](https://www.snap.com/political-ads/asset/8d27840dd31a6d86f220928ec619248c4563995c1c183b6271a77adb596b3e77?mediaType=mp4)|57,672||18-34|united states|
 |standup2jewhate|205.00 USD|[186](https://www.snap.com/political-ads/asset/6236fb8da152142646de069bd7c13926122cea0d87f36b295df79306dc2bcde9?mediaType=mp4)|57,447||18-34|united states|
 |standup2jewhate|194.00 USD|[187](https://www.snap.com/political-ads/asset/f4ea752dae7c73ab72c61d76aa23565aacd95d0bad9cb3fe67074818abba4c6f?mediaType=mp4)|56,551||18-34|united states|
@@ -201,14 +201,14 @@
 |standup2jewhate|142.00 USD|[191](https://www.snap.com/political-ads/asset/0310bb19de5c21532308437f3591536673f7dce163b213ea57757732dc9dd80b?mediaType=mp4)|51,667||18-34|united states|
 |standup2jewhate|97.00 USD|[192](https://www.snap.com/political-ads/asset/d3b5d4ebafacb8802690f05cb8a8b138629d763d9a633a89ecdfd59ec187b612?mediaType=mp4)|51,201||18-34|united states|
 |standup2jewhate|191.00 USD|[193](https://www.snap.com/political-ads/asset/c82003c2a865bf36f6ccd91f32c2cfff6312515ec03d15828caf3a4d8bc54eb5?mediaType=mp4)|51,123||18-34|united states|
-|standup2jewhate|237.00 USD|[194](https://www.snap.com/political-ads/asset/1aed3a1600585616f6059fe4f339d19f7ef9aa0356b36ec78d245e39ad2eff65?mediaType=mp4)|48,378||18-34|united states|
+|standup2jewhate|239.00 USD|[194](https://www.snap.com/political-ads/asset/1aed3a1600585616f6059fe4f339d19f7ef9aa0356b36ec78d245e39ad2eff65?mediaType=mp4)|48,863||18-34|united states|
 |standup2jewhate|148.00 USD|[195](https://www.snap.com/political-ads/asset/8d27840dd31a6d86f220928ec619248c4563995c1c183b6271a77adb596b3e77?mediaType=mp4)|47,745||18-34|united states|
 |standup2jewhate|149.00 USD|[196](https://www.snap.com/political-ads/asset/bb0c1ecf8e18276d18320639c83e4eaee096acaa90440171b1cf80089ea514fe?mediaType=mp4)|40,752||18-34|united states|
-|standup2jewhate|193.00 USD|[197](https://www.snap.com/political-ads/asset/6bd079dfc1f5b517ddc97cd2e1a476a8cb419f6504c035b2b8c88e526ffed17d?mediaType=mp4)|39,385||18-34|united states|
+|standup2jewhate|194.00 USD|[197](https://www.snap.com/political-ads/asset/6bd079dfc1f5b517ddc97cd2e1a476a8cb419f6504c035b2b8c88e526ffed17d?mediaType=mp4)|39,549||18-34|united states|
 |standup2jewhate|120.00 USD|[198](https://www.snap.com/political-ads/asset/d3b5d4ebafacb8802690f05cb8a8b138629d763d9a633a89ecdfd59ec187b612?mediaType=mp4)|38,290||18-34|united states|
 |standup2jewhate|120.00 USD|[199](https://www.snap.com/political-ads/asset/0310bb19de5c21532308437f3591536673f7dce163b213ea57757732dc9dd80b?mediaType=mp4)|37,545||18-34|united states|
 |standup2jewhate|128.00 USD|[200](https://www.snap.com/political-ads/asset/7eb46d72905851590fd110f432ea27eb81bb5d4618942357263a648dfc19e9d0?mediaType=mp4)|36,330||18-34|united states|
-|standup2jewhate|175.00 USD|[201](https://www.snap.com/political-ads/asset/6bd079dfc1f5b517ddc97cd2e1a476a8cb419f6504c035b2b8c88e526ffed17d?mediaType=mp4)|35,775||18-34|united states|
+|standup2jewhate|175.00 USD|[201](https://www.snap.com/political-ads/asset/6bd079dfc1f5b517ddc97cd2e1a476a8cb419f6504c035b2b8c88e526ffed17d?mediaType=mp4)|35,843||18-34|united states|
 |standup2jewhate|134.00 USD|[202](https://www.snap.com/political-ads/asset/7eb46d72905851590fd110f432ea27eb81bb5d4618942357263a648dfc19e9d0?mediaType=mp4)|35,200||18-34|united states|
 |standup2jewhate|121.00 USD|[203](https://www.snap.com/political-ads/asset/ab710a8285ccf4a18658a7f3c7a5e3e88ee8e0c46900ed04649465fecc0bc64c?mediaType=mp4)|31,583||18-34|united states|
 |standup2jewhate|118.00 USD|[204](https://www.snap.com/political-ads/asset/0310bb19de5c21532308437f3591536673f7dce163b213ea57757732dc9dd80b?mediaType=mp4)|30,883||18-34|united states|

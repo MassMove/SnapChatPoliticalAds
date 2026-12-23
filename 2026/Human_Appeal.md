@@ -1,7 +1,7 @@
 ## 2026 - Human Appeal 
-**Spent**: 212,316.00
+**Spent**: 212,348.00
 
-**Impressions**: 30,088,696
+**Impressions**: 30,094,984
 
 **Billing Addresses**: Pennine House Carrs Road,Cheadle,SK8 2BL,GB
 
@@ -12,7 +12,7 @@
 |Human Appeal|26,149.00 GBP|[2](https://www.snap.com/political-ads/asset/ecb5982f4d7055600f32c1f6af948bb93bafe3692d69483afe6d2535dc6812d0?mediaType=mp4)|3,336,408||18+|united kingdom|
 |Human Appeal|3,987.00 GBP|[3](https://www.snap.com/political-ads/asset/afa8576e1e6ce9486302392ef456301bd6328e45bd575861c76d824d875216b5?mediaType=mp4)|1,670,776||18+||
 |Human Appeal|5,002.00 GBP|[4](https://www.snap.com/political-ads/asset/c6d90a1de84a8689ac09d80879b4e052bc268f107ac29523e89fbad137c2ad8f?mediaType=jpeg)|1,343,810||18+|united kingdom|
-|Human Appeal|6,895.00 GBP|[5](https://www.snap.com/political-ads/asset/0a538fb2b5cdcb9490b9a54cb072ccf3dda89c00e63527dcdd0eb0b979c4af46?mediaType=mp4)|1,300,202||18+|united kingdom|
+|Human Appeal|6,908.00 GBP|[5](https://www.snap.com/political-ads/asset/0a538fb2b5cdcb9490b9a54cb072ccf3dda89c00e63527dcdd0eb0b979c4af46?mediaType=mp4)|1,302,265||18+|united kingdom|
 |Human Appeal|7,442.00 GBP|[6](https://www.snap.com/political-ads/asset/8e6fce9dfe337402d9bebdf7354000e1f41e17f5b6b04938ea7fa9cef4d308b4?mediaType=mp4)|915,901||18+|united kingdom|
 |Human Appeal|7,275.00 GBP|[7](https://www.snap.com/political-ads/asset/ecb5982f4d7055600f32c1f6af948bb93bafe3692d69483afe6d2535dc6812d0?mediaType=mp4)|744,294||18+|united kingdom|
 |Human Appeal|4,759.00 GBP|[8](https://www.snap.com/political-ads/asset/47f6ec7f4ab74c115fe81dbad9ffbbf5ef91996223cbfdafdadf4377fbae3797?mediaType=mp4)|610,491||18+|united kingdom|
@@ -227,34 +227,34 @@
 |Human Appeal|13.00 GBP|[217](https://www.snap.com/political-ads/asset/9693a4b853da50b3b389aa2a4b33e15608fa87f0a2a07455e572b1fdbed2a982?mediaType=mp4)|1,723||18+|united kingdom|
 |Human Appeal|20.00 GBP|[218](https://www.snap.com/political-ads/asset/fc1e79fae32788849baaeb0f2579c00d36728b6f277e393e1ac9e69f94d8c8fd?mediaType=mp4)|1,712||18+|united kingdom|
 |Human Appeal|9.00 GBP|[219](https://www.snap.com/political-ads/asset/47a7f8a9a85f4cc609d58df5c54bf05c9646e41fad14d53c3c644ed8ef01358f?mediaType=jpeg)|1,581||18+|united kingdom|
-|Human Appeal|10.00 GBP|[220](https://www.snap.com/political-ads/asset/cdcc7ff00f65f302bc9d47fd217f34c5c7a5b053528f5ca28f97981664f72653?mediaType=mp4)|1,331||18+|united kingdom|
-|Human Appeal|10.00 GBP|[221](https://www.snap.com/political-ads/asset/641f8a2a52ac2a0dc434056a166a439ac80676fa1b7809f9ca3def914f5c7653?mediaType=mp4)|1,308||18+|united kingdom|
-|Human Appeal|11.00 GBP|[222](https://www.snap.com/political-ads/asset/c6c9088496e7a00178e71ecb8b448c3a63372886ecc8e41d135d03582f7374df?mediaType=mp4)|1,300||18+|united kingdom|
-|Human Appeal|8.00 GBP|[223](https://www.snap.com/political-ads/asset/cab05c5739284111895a5869e62d6a649ec433faadc96135a8a5c4f03d913d5b?mediaType=jpeg)|1,250||18+|united kingdom|
-|Human Appeal|10.00 GBP|[224](https://www.snap.com/political-ads/asset/2c93983e2cfd4bee6aff605f01b0711e0b93985115683cce3ac3460e2e64a2aa?mediaType=jpeg)|1,175||18+|united kingdom|
-|Human Appeal|9.00 GBP|[225](https://www.snap.com/political-ads/asset/b7c69fd62b115090d3552f3f08251ef086a5fd9fd0df457bdc90ffdd3af4ba11?mediaType=mp4)|1,134||18+|united kingdom|
-|Human Appeal|8.00 GBP|[226](https://www.snap.com/political-ads/asset/bcd34ddd0ea830d4fd694a362915ad5a0163b6048c26b2de2cb1b159b58bac74?mediaType=mp4)|908||18+|united kingdom|
-|Human Appeal|7.00 GBP|[227](https://www.snap.com/political-ads/asset/2950837cf3c68e666867dd978bdf0e8f9967e611aa7871605633a83e79596d05?mediaType=jpeg)|905||18+|united kingdom|
-|Human Appeal|5.00 GBP|[228](https://www.snap.com/political-ads/asset/44c3f94d4e2eef38a991fa049b826ef1a6c49bd68f120bfa2352b5b499692e49?mediaType=jpeg)|849||18+|united kingdom|
-|Human Appeal|3.00 GBP|[229](https://www.snap.com/political-ads/asset/b7c69fd62b115090d3552f3f08251ef086a5fd9fd0df457bdc90ffdd3af4ba11?mediaType=mp4)|637||18+|united kingdom|
-|Human Appeal|3.00 GBP|[230](https://www.snap.com/political-ads/asset/b7c69fd62b115090d3552f3f08251ef086a5fd9fd0df457bdc90ffdd3af4ba11?mediaType=mp4)|558||18+|united kingdom|
-|Human Appeal|1.00 GBP|[231](https://www.snap.com/political-ads/asset/8e2e58781ef42c927bffc2b8ab796626eba9b9fc79adc01f2d2a5fa19ad498e6?mediaType=jpeg)|388||18+|united kingdom|
-|Human Appeal|2.00 GBP|[232](https://www.snap.com/political-ads/asset/84a959556ac8686cf8fcf9ad03a85f3dc4ea4611624e2a73b81b4122a4c1bc70?mediaType=jpeg)|369||18+|united kingdom|
-|Human Appeal|1.00 GBP|[233](https://www.snap.com/political-ads/asset/a4eeec7b563e05ab41fdbcd934320004f42234d14e2683eb186dd9f4c332ebd7?mediaType=jpeg)|332||18+|united kingdom|
-|Human Appeal|1.00 GBP|[234](https://www.snap.com/political-ads/asset/8e2e58781ef42c927bffc2b8ab796626eba9b9fc79adc01f2d2a5fa19ad498e6?mediaType=jpeg)|323||18+|united kingdom|
-|Human Appeal|1.00 GBP|[235](https://www.snap.com/political-ads/asset/84c0699557a50ad55a49c04ca9003c8832e896692b3240adb8cb702749c735ae?mediaType=jpeg)|291||18+|united kingdom|
-|Human Appeal|1.00 GBP|[236](https://www.snap.com/political-ads/asset/84a959556ac8686cf8fcf9ad03a85f3dc4ea4611624e2a73b81b4122a4c1bc70?mediaType=jpeg)|200||18+|united kingdom|
-|Human Appeal|0.00 GBP|[237](https://www.snap.com/political-ads/asset/228c701bb63389f80c76371f3bbf193dcccb97dc75bcd2d9b0468bc30adbec30?mediaType=jpeg)|152||18+|united kingdom|
-|Human Appeal|0.00 GBP|[238](https://www.snap.com/political-ads/asset/5c8a4eae9d426daa83addb4da51c9c08f5888cde91f0b74b91c511ed221245cf?mediaType=jpeg)|136||18+|united kingdom|
-|Human Appeal|0.00 GBP|[239](https://www.snap.com/political-ads/asset/d2647bb821e1a856732234d9fb7403da818fef6c957a5e854a8db1d1b6a87846?mediaType=jpeg)|104||18+|united kingdom|
-|Human Appeal|0.00 GBP|[240](https://www.snap.com/political-ads/asset/228c701bb63389f80c76371f3bbf193dcccb97dc75bcd2d9b0468bc30adbec30?mediaType=jpeg)|63||18+|united kingdom|
-|Human Appeal|0.00 GBP|[241](https://www.snap.com/political-ads/asset/98bff3047ee56362242ecf5c042bd091ef666ff7902ac58d0cc3ba332f838740?mediaType=jpeg)|48||18+|united kingdom|
-|Human Appeal|0.00 GBP|[242](https://www.snap.com/political-ads/asset/98bff3047ee56362242ecf5c042bd091ef666ff7902ac58d0cc3ba332f838740?mediaType=jpeg)|43||18+|united kingdom|
-|Human Appeal|0.00 GBP|[243](https://www.snap.com/political-ads/asset/d2647bb821e1a856732234d9fb7403da818fef6c957a5e854a8db1d1b6a87846?mediaType=jpeg)|34||18+|united kingdom|
-|Human Appeal|0.00 GBP|[244](https://www.snap.com/political-ads/asset/d2647bb821e1a856732234d9fb7403da818fef6c957a5e854a8db1d1b6a87846?mediaType=jpeg)|14||18+|united kingdom|
-|Human Appeal|0.00 GBP|[245](https://www.snap.com/political-ads/asset/13413e21bb66e0cbc871ead50029309cf238133f3dc738c143e3b45e9212eb78?mediaType=jpeg)|10||18+|united kingdom|
-|Human Appeal|0.00 GBP|[246](https://www.snap.com/political-ads/asset/228c701bb63389f80c76371f3bbf193dcccb97dc75bcd2d9b0468bc30adbec30?mediaType=jpeg)|10||18+|united kingdom|
-|Human Appeal|0.00 GBP|[247](https://www.snap.com/political-ads/asset/a4eeec7b563e05ab41fdbcd934320004f42234d14e2683eb186dd9f4c332ebd7?mediaType=jpeg)|7||18+|united kingdom|
-|Human Appeal|0.00 GBP|[248](https://www.snap.com/political-ads/asset/84a959556ac8686cf8fcf9ad03a85f3dc4ea4611624e2a73b81b4122a4c1bc70?mediaType=jpeg)|5||18+|united kingdom|
-|Human Appeal|0.00 GBP|[249](https://www.snap.com/political-ads/asset/8e2e58781ef42c927bffc2b8ab796626eba9b9fc79adc01f2d2a5fa19ad498e6?mediaType=jpeg)|3||18+|united kingdom|
-|Human Appeal|0.00 GBP|[250](https://www.snap.com/political-ads/asset/98bff3047ee56362242ecf5c042bd091ef666ff7902ac58d0cc3ba332f838740?mediaType=jpeg)|2||18+|united kingdom|
+|Human Appeal|5.00 GBP|[220](https://www.snap.com/political-ads/asset/8e2e58781ef42c927bffc2b8ab796626eba9b9fc79adc01f2d2a5fa19ad498e6?mediaType=jpeg)|1,376||18+|united kingdom|
+|Human Appeal|10.00 GBP|[221](https://www.snap.com/political-ads/asset/cdcc7ff00f65f302bc9d47fd217f34c5c7a5b053528f5ca28f97981664f72653?mediaType=mp4)|1,331||18+|united kingdom|
+|Human Appeal|10.00 GBP|[222](https://www.snap.com/political-ads/asset/641f8a2a52ac2a0dc434056a166a439ac80676fa1b7809f9ca3def914f5c7653?mediaType=mp4)|1,308||18+|united kingdom|
+|Human Appeal|11.00 GBP|[223](https://www.snap.com/political-ads/asset/c6c9088496e7a00178e71ecb8b448c3a63372886ecc8e41d135d03582f7374df?mediaType=mp4)|1,300||18+|united kingdom|
+|Human Appeal|8.00 GBP|[224](https://www.snap.com/political-ads/asset/cab05c5739284111895a5869e62d6a649ec433faadc96135a8a5c4f03d913d5b?mediaType=jpeg)|1,250||18+|united kingdom|
+|Human Appeal|6.00 GBP|[225](https://www.snap.com/political-ads/asset/a4eeec7b563e05ab41fdbcd934320004f42234d14e2683eb186dd9f4c332ebd7?mediaType=jpeg)|1,205||18+|united kingdom|
+|Human Appeal|10.00 GBP|[226](https://www.snap.com/political-ads/asset/2c93983e2cfd4bee6aff605f01b0711e0b93985115683cce3ac3460e2e64a2aa?mediaType=jpeg)|1,175||18+|united kingdom|
+|Human Appeal|9.00 GBP|[227](https://www.snap.com/political-ads/asset/b7c69fd62b115090d3552f3f08251ef086a5fd9fd0df457bdc90ffdd3af4ba11?mediaType=mp4)|1,134||18+|united kingdom|
+|Human Appeal|4.00 GBP|[228](https://www.snap.com/political-ads/asset/84a959556ac8686cf8fcf9ad03a85f3dc4ea4611624e2a73b81b4122a4c1bc70?mediaType=jpeg)|963||18+|united kingdom|
+|Human Appeal|4.00 GBP|[229](https://www.snap.com/political-ads/asset/8e2e58781ef42c927bffc2b8ab796626eba9b9fc79adc01f2d2a5fa19ad498e6?mediaType=jpeg)|925||18+|united kingdom|
+|Human Appeal|8.00 GBP|[230](https://www.snap.com/political-ads/asset/bcd34ddd0ea830d4fd694a362915ad5a0163b6048c26b2de2cb1b159b58bac74?mediaType=mp4)|908||18+|united kingdom|
+|Human Appeal|7.00 GBP|[231](https://www.snap.com/political-ads/asset/2950837cf3c68e666867dd978bdf0e8f9967e611aa7871605633a83e79596d05?mediaType=jpeg)|905||18+|united kingdom|
+|Human Appeal|5.00 GBP|[232](https://www.snap.com/political-ads/asset/44c3f94d4e2eef38a991fa049b826ef1a6c49bd68f120bfa2352b5b499692e49?mediaType=jpeg)|849||18+|united kingdom|
+|Human Appeal|3.00 GBP|[233](https://www.snap.com/political-ads/asset/b7c69fd62b115090d3552f3f08251ef086a5fd9fd0df457bdc90ffdd3af4ba11?mediaType=mp4)|637||18+|united kingdom|
+|Human Appeal|3.00 GBP|[234](https://www.snap.com/political-ads/asset/b7c69fd62b115090d3552f3f08251ef086a5fd9fd0df457bdc90ffdd3af4ba11?mediaType=mp4)|558||18+|united kingdom|
+|Human Appeal|3.00 GBP|[235](https://www.snap.com/political-ads/asset/84a959556ac8686cf8fcf9ad03a85f3dc4ea4611624e2a73b81b4122a4c1bc70?mediaType=jpeg)|552||18+|united kingdom|
+|Human Appeal|1.00 GBP|[236](https://www.snap.com/political-ads/asset/228c701bb63389f80c76371f3bbf193dcccb97dc75bcd2d9b0468bc30adbec30?mediaType=jpeg)|310||18+|united kingdom|
+|Human Appeal|1.00 GBP|[237](https://www.snap.com/political-ads/asset/5c8a4eae9d426daa83addb4da51c9c08f5888cde91f0b74b91c511ed221245cf?mediaType=jpeg)|293||18+|united kingdom|
+|Human Appeal|1.00 GBP|[238](https://www.snap.com/political-ads/asset/84c0699557a50ad55a49c04ca9003c8832e896692b3240adb8cb702749c735ae?mediaType=jpeg)|291||18+|united kingdom|
+|Human Appeal|1.00 GBP|[239](https://www.snap.com/political-ads/asset/d2647bb821e1a856732234d9fb7403da818fef6c957a5e854a8db1d1b6a87846?mediaType=jpeg)|252||18+|united kingdom|
+|Human Appeal|0.00 GBP|[240](https://www.snap.com/political-ads/asset/d2647bb821e1a856732234d9fb7403da818fef6c957a5e854a8db1d1b6a87846?mediaType=jpeg)|107||18+|united kingdom|
+|Human Appeal|0.00 GBP|[241](https://www.snap.com/political-ads/asset/228c701bb63389f80c76371f3bbf193dcccb97dc75bcd2d9b0468bc30adbec30?mediaType=jpeg)|101||18+|united kingdom|
+|Human Appeal|0.00 GBP|[242](https://www.snap.com/political-ads/asset/98bff3047ee56362242ecf5c042bd091ef666ff7902ac58d0cc3ba332f838740?mediaType=jpeg)|95||18+|united kingdom|
+|Human Appeal|0.00 GBP|[243](https://www.snap.com/political-ads/asset/228c701bb63389f80c76371f3bbf193dcccb97dc75bcd2d9b0468bc30adbec30?mediaType=jpeg)|90||18+|united kingdom|
+|Human Appeal|0.00 GBP|[244](https://www.snap.com/political-ads/asset/98bff3047ee56362242ecf5c042bd091ef666ff7902ac58d0cc3ba332f838740?mediaType=jpeg)|65||18+|united kingdom|
+|Human Appeal|0.00 GBP|[245](https://www.snap.com/political-ads/asset/d2647bb821e1a856732234d9fb7403da818fef6c957a5e854a8db1d1b6a87846?mediaType=jpeg)|49||18+|united kingdom|
+|Human Appeal|0.00 GBP|[246](https://www.snap.com/political-ads/asset/a4eeec7b563e05ab41fdbcd934320004f42234d14e2683eb186dd9f4c332ebd7?mediaType=jpeg)|24||18+|united kingdom|
+|Human Appeal|0.00 GBP|[247](https://www.snap.com/political-ads/asset/8e2e58781ef42c927bffc2b8ab796626eba9b9fc79adc01f2d2a5fa19ad498e6?mediaType=jpeg)|22||18+|united kingdom|
+|Human Appeal|0.00 GBP|[248](https://www.snap.com/political-ads/asset/13413e21bb66e0cbc871ead50029309cf238133f3dc738c143e3b45e9212eb78?mediaType=jpeg)|18||18+|united kingdom|
+|Human Appeal|0.00 GBP|[249](https://www.snap.com/political-ads/asset/84a959556ac8686cf8fcf9ad03a85f3dc4ea4611624e2a73b81b4122a4c1bc70?mediaType=jpeg)|14||18+|united kingdom|
+|Human Appeal|0.00 GBP|[250](https://www.snap.com/political-ads/asset/98bff3047ee56362242ecf5c042bd091ef666ff7902ac58d0cc3ba332f838740?mediaType=jpeg)|7||18+|united kingdom|

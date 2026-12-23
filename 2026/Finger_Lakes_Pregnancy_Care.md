@@ -1,10 +1,10 @@
 ## 2026 - Finger Lakes Pregnancy Care 
-**Spent**: 374.00
+**Spent**: 384.00
 
-**Impressions**: 18,443
+**Impressions**: 19,034
 
 **Billing Addresses**: 210 W Green Street,Cortland,14850,US
 
 |Organization|Spent|Urls|Impressions|Genders|Age Brackets|Country Codes|
 |:---|---:|:---|---:|:---|:---|:---|
-|Stories Marketing|374.00 USD|[0](https://www.snap.com/political-ads/asset/b7f05415f1a60d2fd8dfa37d8cebc4e79353f8e68d714d3e63698c389b57dbb4?mediaType=mp4)|18,443|FEMALE|18-38|united states|
+|Stories Marketing|384.00 USD|[0](https://www.snap.com/political-ads/asset/b7f05415f1a60d2fd8dfa37d8cebc4e79353f8e68d714d3e63698c389b57dbb4?mediaType=mp4)|19,034|FEMALE|18-38|united states|
