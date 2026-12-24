@@ -1,10 +1,10 @@
 ## 2026 - Choices Pregnancy & Health 
-**Spent**: 385.00
+**Spent**: 395.00
 
-**Impressions**: 39,946
+**Impressions**: 41,011
 
 **Billing Addresses**: 4509 Kings Lake Court,Chattanooga,37416,US
 
 |Organization|Spent|Urls|Impressions|Genders|Age Brackets|Country Codes|
 |:---|---:|:---|---:|:---|:---|:---|
-|Stories Marketing|385.00 USD|[0](https://www.snap.com/political-ads/asset/2ed54d2d3edca877daa52d0f8ced539b70ffa1bd42abfee8def923697db480ce?mediaType=mp4)|39,946|FEMALE|18-38|united states|
+|Stories Marketing|395.00 USD|[0](https://www.snap.com/political-ads/asset/2ed54d2d3edca877daa52d0f8ced539b70ffa1bd42abfee8def923697db480ce?mediaType=mp4)|41,011|FEMALE|18-38|united states|

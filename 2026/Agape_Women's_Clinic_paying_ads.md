@@ -1,10 +1,10 @@
 ## 2026 - Agape Women's Clinic paying ads 
-**Spent**: 3,000.00
+**Spent**: 3,016.00
 
-**Impressions**: 244,565
+**Impressions**: 245,929
 
 **Billing Addresses**: US
 
 |Organization|Spent|Urls|Impressions|Genders|Age Brackets|Country Codes|
 |:---|---:|:---|---:|:---|:---|:---|
-|Agape Women's Clinic|3,000.00 USD|[0](https://www.snap.com/political-ads/asset/e7332e098f962825b7bf147614ae40c3e0f6cce4b9b264cd80c6c8294a99b253?mediaType=mp4)|244,565|FEMALE|39-|united states|
+|Agape Women's Clinic|3,016.00 USD|[0](https://www.snap.com/political-ads/asset/e7332e098f962825b7bf147614ae40c3e0f6cce4b9b264cd80c6c8294a99b253?mediaType=mp4)|245,929|FEMALE|39-|united states|
