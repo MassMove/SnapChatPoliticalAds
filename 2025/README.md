@@ -2,7 +2,7 @@
 |Advertiser|Spent|Impressions|Genders|Age Brackets|Country Codes|
 |:---|---:|---:|:---|:---|:---|
 |[ElectionsCanada/ÉlectionsCanada](ElectionsCanada_ÉlectionsCanada.md) - Cossette Media Inc|496,359.00 CAD|181,467,072||16+, 16-17, 18+, 18-24, 18-34|canada|
-|[Human Appeal France](Human_Appeal_France.md) - ORIXA MEDIA|381,553.00 EUR|153,492,986||18+|france|
+|[Human Appeal France](Human_Appeal_France.md) - ORIXA MEDIA|381,573.00 EUR|153,506,432||18+|france|
 |[FDTN to Combat Antisemitism](FDTN_to_Combat_Antisemitism.md) - standup2jewhate|649,983.00 USD|117,469,815||18-34|united states|
 |[Fremskrittspartiet](Fremskrittspartiet.md) - Los & Co|178,944.00 EUR|104,700,513||18+, 18-30|norway|
 |[Electoral Commission](Electoral_Commission.md) - Agenda Media|179,892.00 GBP|91,876,511||18-24, 25+|united kingdom|
@@ -22,7 +22,7 @@
 |[Qatar Charity](Qatar_Charity.md) - Your Speaker|67,554.00 USD|18,414,840||18+|kuwait, qatar|
 |[Islamic Relief USA](Islamic_Relief_USA.md) - Islamic Relief USA|272,653.00 USD|13,507,719||18-50, 20+, 21+, 21-50, 22+, 22-50, 23+, 23-50, 24+, 25+|united states|
 |[Venstre](Venstre.md) - Venstre: Venstre|355,193.00 NOK|13,278,122|MALE|15-19, 16-25, 17-30, 18+, 18-25, 18-32, 18-45, 30+|norway|
-|[Bufdir / Ung.no](Bufdir___Ung.no.md) - Ung.no|408,477.00 NOK|13,101,265||17-, 18-20, 18-25, 20-|norway|
+|[Bufdir / Ung.no](Bufdir___Ung.no.md) - Ung.no|408,624.00 NOK|13,124,502||17-, 18-20, 18-25, 20-|norway|
 |[Stadt Wien](Stadt_Wien.md) - Stadt Wien|24,592.00 EUR|12,781,416||16+, 18+|austria|
 |[Elections Ontario](Elections_Ontario.md) - Starcom Canada|119,519.00 CAD|12,690,593||18+|canada|
 |[LO](LO.md) - Data Sciences|878,434.00 NOK|12,508,921||18+|norway|
@@ -30,7 +30,7 @@
 |[Sex & Samfund](Sex_&_Samfund.md) - Sex & Samfund|2,547.00 EUR|10,997,804|FEMALE|15-25, 20+, 20-50, 20-54, 21-34|denmark|
 |[Project Unloaded, Inc.](Project_Unloaded,_Inc..md) - Project Unloaded|47,798.00 USD|9,605,490|MALE|17-|united states|
 |[The Free Press](The_Free_Press.md) - The Free Press|59,966.00 USD|9,021,524||18+|united states|
-|[Your Impact Foundation](Your_Impact_Foundation.md) - yourimpactfdn|15,100.00 GBP|8,953,327||18+, 20+|united kingdom, united states|
+|[Your Impact Foundation](Your_Impact_Foundation.md) - yourimpactfdn|15,111.00 GBP|8,957,752||18+, 20+|united kingdom, united states|
 |[Oslo Venstre](Oslo_Venstre.md) - Oslo Venstre: Grunde Almeland|89,999.00 NOK|8,755,093|MALE|18-45, 20+, 22-45, 25+, 30-50|norway|
 |[Human Appeal Belgium](Human_Appeal_Belgium.md) - ORIXA MEDIA|15,679.00 EUR|8,573,175||18+|belgium|
 |[Lettlest Media AS](Lettlest_Media_AS.md) - Brainify AS|5,237.00 NOK|8,553,678||16-25|norway|
@@ -98,8 +98,8 @@
 |[Landsorganisasjonen i Norge](Landsorganisasjonen_i_Norge.md) - Spooon Agency Norway|53,376.00 NOK|1,522,479||18+, 18-25|norway|
 |[REPRODUCTIVE FREEDOM FOR ALL](REPRODUCTIVE_FREEDOM_FOR_ALL.md) - Panowatch  LLC: General Awareness|25,489.00 USD|1,506,576|FEMALE|18-45|united states|
 |[Scottish Labour Party](Scottish_Labour_Party.md) - Scottish Labour Party|2,298.00 GBP|1,466,909||18-24||
+|[Avant Garde Media](Avant_Garde_Media.md) - MI Digital Solution|33,601.00 USD|1,435,531|FEMALE|18+, 18-45, 21+, 21-45|united states|
 |[NRDC Action Fund](NRDC_Action_Fund.md) - Natural Resources Defense Council: NRDC Action Fund|13,873.00 USD|1,435,214||18-34|united states|
-|[Avant Garde Media](Avant_Garde_Media.md) - MI Digital Solution|33,568.00 USD|1,432,057|FEMALE|18+, 18-45, 21+, 21-45|united states|
 |[American Civil Liberties Union](American_Civil_Liberties_Union.md) - Bully Pulpit Interactive|27,367.00 USD|1,430,846||18-35|united states|
 |[Anchor of Hope](Anchor_of_Hope.md) - Anchor of Hope|2,611.00 USD|1,416,401|FEMALE|18+|united states|
 |[Planned Parenthood](Planned_Parenthood.md) - M&R Strategic Services  Inc.|19,806.00 USD|1,415,001|FEMALE|18+, 18-35|united states|
@@ -113,7 +113,7 @@
 |[baladalkhair](baladalkhair.md) - baladelkhair|13,287.00 USD|1,222,918||23+, 25+, 27+, 30+|kuwait|
 |[Die Grünen](Die_Grünen.md) - Httpool Online Marketing GmbH|4,799.00 EUR|1,197,833||18+|austria|
 |[Vasemmistoliitto](Vasemmistoliitto.md) - Oy Dagmar Ab: Vasemmistoliitto|2,999.00 EUR|1,193,759||18-30|finland|
-|[Human Appeal INC](Human_Appeal_INC.md) - Human Appeal USA|40,640.00 USD|1,192,995||24+|united states|
+|[Human Appeal INC](Human_Appeal_INC.md) - Human Appeal USA|40,640.00 USD|1,192,996||24+|united states|
 |[Earthjustice](Earthjustice.md) - Precision [TEST]: Earthjustice|17,371.00 USD|1,165,517||18-34|united states|
 |[Ascend Women's Center](Ascend_Women's_Center.md) - Choose Life Marketing|2,076.00 USD|1,160,983|FEMALE|30-|united states|
 |[Welsh Government](Welsh_Government.md) - Golley Slater Ltd.|289.00 GBP|1,132,243||17-|united kingdom|

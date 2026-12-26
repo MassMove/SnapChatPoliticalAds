@@ -1,7 +1,7 @@
 ## 2026 - Pregnancy Center of Northern KY 
 **Spent**: 3,405.00
 
-**Impressions**: 305,906
+**Impressions**: 305,907
 
 **Billing Addresses**: 8033 Deer Haven Rd,Wardsville,65101,US
 
@@ -29,7 +29,7 @@
 |Cornerstone Marketing Strategies  LLC|61.00 USD|[19](https://www.snap.com/political-ads/asset/a373a5cbc83dc52660569dafcb82440ca554504aaa5d69f71e90079c94f2302a?mediaType=mp4)|4,513|FEMALE|16-34|united states|
 |Cornerstone Marketing Strategies  LLC|61.00 USD|[20](https://www.snap.com/political-ads/asset/a373a5cbc83dc52660569dafcb82440ca554504aaa5d69f71e90079c94f2302a?mediaType=mp4)|4,492|FEMALE|16-34|united states|
 |Cornerstone Marketing Strategies  LLC|48.00 USD|[21](https://www.snap.com/political-ads/asset/a373a5cbc83dc52660569dafcb82440ca554504aaa5d69f71e90079c94f2302a?mediaType=mp4)|4,364|FEMALE|16-34|united states|
-|Cornerstone Marketing Strategies  LLC|28.00 USD|[22](https://www.snap.com/political-ads/asset/bf0043a41789db4d8f6c283e46e17b35e044c13b39743983851d891702a1de89?mediaType=mp4)|4,232|FEMALE|16-34|united states|
+|Cornerstone Marketing Strategies  LLC|28.00 USD|[22](https://www.snap.com/political-ads/asset/bf0043a41789db4d8f6c283e46e17b35e044c13b39743983851d891702a1de89?mediaType=mp4)|4,233|FEMALE|16-34|united states|
 |Cornerstone Marketing Strategies  LLC|53.00 USD|[23](https://www.snap.com/political-ads/asset/a373a5cbc83dc52660569dafcb82440ca554504aaa5d69f71e90079c94f2302a?mediaType=mp4)|4,231|FEMALE|16-34|united states|
 |Cornerstone Marketing Strategies  LLC|46.00 USD|[24](https://www.snap.com/political-ads/asset/a373a5cbc83dc52660569dafcb82440ca554504aaa5d69f71e90079c94f2302a?mediaType=mp4)|4,037|FEMALE|16-34|united states|
 |Cornerstone Marketing Strategies  LLC|83.00 USD|[25](https://www.snap.com/political-ads/asset/5962203acd1950672f4c303f0ce8cf4278593637ef3048883fe35a16edaf4965?mediaType=mp4)|3,820|FEMALE|16-34|united states|

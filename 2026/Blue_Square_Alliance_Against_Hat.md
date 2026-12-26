@@ -1,13 +1,13 @@
 ## 2026 - Blue Square Alliance Against Hat 
 **Spent**: 1,520,454.00
 
-**Impressions**: 507,282,332
+**Impressions**: 507,283,254
 
 **Billing Addresses**: 1 Patriot Pl,Foxborough,02035,US
 
 |Organization|Spent|Urls|Impressions|Genders|Age Brackets|Country Codes|
 |:---|---:|:---|---:|:---|:---|:---|
-|standup2jewhate|150,000.00 USD||31,359,356||18-34|united states|
+|standup2jewhate|150,000.00 USD||31,360,278||18-34|united states|
 |standup2jewhate|46,450.00 USD|[1](https://www.snap.com/political-ads/asset/d3b5d4ebafacb8802690f05cb8a8b138629d763d9a633a89ecdfd59ec187b612?mediaType=mp4)|23,341,633||18-34|united states|
 |standup2jewhate|49,685.00 USD|[2](https://www.snap.com/political-ads/asset/3837304c29e4299501b1e7c829ff428d3394297f09c96408b742d9ee8aa939f9?mediaType=mp4)|21,515,612||18-34|united states|
 |standup2jewhate|100,000.00 USD||19,369,333||18-34|united states|

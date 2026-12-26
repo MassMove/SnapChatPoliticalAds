@@ -1,7 +1,7 @@
 ## 2026 - Muslim Aid 
-**Spent**: 6,284.00
+**Spent**: 6,285.00
 
-**Impressions**: 1,409,339
+**Impressions**: 1,409,860
 
 **Billing Addresses**: 84 Kingsley Road,Hounslow,TW3 1QA,GB
 
@@ -14,7 +14,7 @@
 |Your Online Conversation|231.00 GBP|[4](https://www.snap.com/political-ads/asset/4b7d06c4ac746891b520d7d0f3c3ea7f9f85074cf7451fabff1dfa1251b27633?mediaType=mp4)|60,020||21+|united kingdom|
 |Your Online Conversation|219.00 GBP|[5](https://www.snap.com/political-ads/asset/c14a5e7d88c66f94788a8d90c3223b6d0d5cfa527b33527a26d7f655c36f804f?mediaType=mp4)|55,812||21+|united kingdom|
 |Your Online Conversation|288.00 GBP|[6](https://www.snap.com/political-ads/asset/98534f494f0747c0cab0cee58bd397861f07a1c0e780a028cf2cfd9351b1a168?mediaType=mp4)|54,217||21+|united kingdom|
-|Your Online Conversation|272.00 GBP|[7](https://www.snap.com/political-ads/asset/51c58c89f617386daa53c9adf6aab46131ca7d945123c4eae2e00d3f49e8b193?mediaType=mp4)|53,560||21+|united kingdom|
+|Your Online Conversation|273.00 GBP|[7](https://www.snap.com/political-ads/asset/51c58c89f617386daa53c9adf6aab46131ca7d945123c4eae2e00d3f49e8b193?mediaType=mp4)|53,834||21+|united kingdom|
 |Your Online Conversation|165.00 GBP|[8](https://www.snap.com/political-ads/asset/7a10c610a476a5527b3158b68b31ec1f522e78fcc137ca72ec6b961ec1e06f15?mediaType=mp4)|45,459||21+|united kingdom|
 |Your Online Conversation|182.00 GBP|[9](https://www.snap.com/political-ads/asset/98534f494f0747c0cab0cee58bd397861f07a1c0e780a028cf2cfd9351b1a168?mediaType=mp4)|36,342||21+|united kingdom|
 |Your Online Conversation|160.00 GBP|[10](https://www.snap.com/political-ads/asset/2f4317f14eb925547431faaa2d21627279b35ea6f46eaec5025c3b9be5d086f9?mediaType=mp4)|36,060||21+|united kingdom|
@@ -65,8 +65,8 @@
 |Your Online Conversation|24.00 GBP|[55](https://www.snap.com/political-ads/asset/46566886bdf91611b0316f123a7e9fde2f31a10806064a6303fcb02cda2d6110?mediaType=mp4)|3,722||21+|united kingdom|
 |Your Online Conversation|14.00 GBP|[56](https://www.snap.com/political-ads/asset/33740dd17ff7a53026ef494ffd9f1345059125e52808895d8c9ea8e79a9afd7f?mediaType=mp4)|3,501||21+|united kingdom|
 |Your Online Conversation|14.00 GBP|[57](https://www.snap.com/political-ads/asset/7fa5d52ceb37dc9a1c829b3116b30edbad952ca3510ce3352e91be6bfaa5cf46?mediaType=mp4)|3,414||25+|united kingdom|
-|Your Online Conversation|13.00 GBP|[58](https://www.snap.com/political-ads/asset/5ce1ade286d5b1e934c5c51a1e35e01af8c7eec59094e76c4a5fa22f3b00ed5e?mediaType=mp4)|3,118||21+|united kingdom|
-|Your Online Conversation|26.00 GBP|[59](https://www.snap.com/political-ads/asset/e1928c9831e18abfcfbe098b437f529464a1ee5e29d1791088c57b812954d6b3?mediaType=mp4)|3,044||21+|united kingdom|
+|Your Online Conversation|26.00 GBP|[58](https://www.snap.com/political-ads/asset/e1928c9831e18abfcfbe098b437f529464a1ee5e29d1791088c57b812954d6b3?mediaType=mp4)|3,146||21+|united kingdom|
+|Your Online Conversation|13.00 GBP|[59](https://www.snap.com/political-ads/asset/5ce1ade286d5b1e934c5c51a1e35e01af8c7eec59094e76c4a5fa22f3b00ed5e?mediaType=mp4)|3,118||21+|united kingdom|
 |Your Online Conversation|16.00 GBP|[60](https://www.snap.com/political-ads/asset/3d9d8aba789c72500fe2439706c079a4f85d16b818b8a62de1365333396a9aea?mediaType=mp4)|2,937||21+|united kingdom|
 |Your Online Conversation|13.00 GBP|[61](https://www.snap.com/political-ads/asset/0031d2c160a92b2d68e291571060a352f4b435f2f6696ddc8943d1f1feba8d0f?mediaType=mp4)|2,871||21+|united kingdom|
 |Your Online Conversation|8.00 GBP|[62](https://www.snap.com/political-ads/asset/ad29bba9f51325ad0ee5761e0837cf7da0890482a23765e09374a90dbf7f539f?mediaType=mp4)|2,724||25+|united kingdom|
@@ -77,18 +77,18 @@
 |Your Online Conversation|8.00 GBP|[67](https://www.snap.com/political-ads/asset/eda427c34ce3b614a6d604d00b45228c9bc19ba1128cceb75d948b4607f39733?mediaType=mp4)|1,701||25+|united kingdom|
 |Your Online Conversation|7.00 GBP|[68](https://www.snap.com/political-ads/asset/92202f1ca2ba5dee5a2dec0a1349579e3502512e0742a4364e14440a7f495e18?mediaType=mp4)|1,664||25+|united kingdom|
 |Your Online Conversation|5.00 GBP|[69](https://www.snap.com/political-ads/asset/abec8b5d76b84e770adf3ef884446901db58ce2c557502196127c589844bb7a0?mediaType=mp4)|1,465||25+|united kingdom|
-|Your Online Conversation|4.00 GBP|[70](https://www.snap.com/political-ads/asset/9aabfa9b6e7ef1f854250ec17f7f5ea87251cf6c0e947cf9e492e7cac813db93?mediaType=mp4)|1,348||21+|united kingdom|
+|Your Online Conversation|4.00 GBP|[70](https://www.snap.com/political-ads/asset/9aabfa9b6e7ef1f854250ec17f7f5ea87251cf6c0e947cf9e492e7cac813db93?mediaType=mp4)|1,381||21+|united kingdom|
 |Your Online Conversation|3.00 GBP|[71](https://www.snap.com/political-ads/asset/8a01d92662c74104705e53f091525be2cd0824b2d3527e9458651351802bf409?mediaType=mp4)|1,267||25+|united kingdom|
 |Your Online Conversation|6.00 GBP|[72](https://www.snap.com/political-ads/asset/de9495559fdf3ddd30715f1a65b3cce66ab07470f911a57e851ad40fc2266378?mediaType=mp4)|1,190||25+|united kingdom|
 |Your Online Conversation|2.00 GBP|[73](https://www.snap.com/political-ads/asset/52b601652a4d2822b5ec429ec5e4bd1c3046231bafc0bbf42ade6f2a619c92c3?mediaType=mp4)|1,104||25+|united kingdom|
-|Your Online Conversation|8.00 GBP|[74](https://www.snap.com/political-ads/asset/04834056a90bdd9d803e554a395c285ba6683fe63c2d1e8c3724b182884fb04d?mediaType=mp4)|863||21+|united kingdom|
+|Your Online Conversation|8.00 GBP|[74](https://www.snap.com/political-ads/asset/04834056a90bdd9d803e554a395c285ba6683fe63c2d1e8c3724b182884fb04d?mediaType=mp4)|893||21+|united kingdom|
 |Your Online Conversation|1.00 GBP|[75](https://www.snap.com/political-ads/asset/304289170bb34db911b6956c03ee19269bb6d940f989787cddab8ed96aafdac8?mediaType=mp4)|753||21+|united kingdom|
 |Your Online Conversation|2.00 GBP|[76](https://www.snap.com/political-ads/asset/cde4bd1868fac089fb5ab1fa9b96586b53087b5b1996dc8a1e205c029b1ed9c2?mediaType=mp4)|734||25+|united kingdom|
 |Your Online Conversation|2.00 GBP|[77](https://www.snap.com/political-ads/asset/8a01d92662c74104705e53f091525be2cd0824b2d3527e9458651351802bf409?mediaType=mp4)|647||25+|united kingdom|
-|Your Online Conversation|3.00 GBP|[78](https://www.snap.com/political-ads/asset/1e6f54b5627a6bf64b41f57cd97c25b052c8abcaab7c4d2b0f500e4bc99e9891?mediaType=mp4)|559||21+|united kingdom|
+|Your Online Conversation|3.00 GBP|[78](https://www.snap.com/political-ads/asset/1e6f54b5627a6bf64b41f57cd97c25b052c8abcaab7c4d2b0f500e4bc99e9891?mediaType=mp4)|592||21+|united kingdom|
 |Your Online Conversation|2.00 GBP|[79](https://www.snap.com/political-ads/asset/1c39bb0f97b8d336035cc0cb855f5781e779368ffc8ff88319d3edcaaf0f29df?mediaType=mp4)|535||25+|united kingdom|
 |Your Online Conversation|1.00 GBP|[80](https://www.snap.com/political-ads/asset/52b601652a4d2822b5ec429ec5e4bd1c3046231bafc0bbf42ade6f2a619c92c3?mediaType=mp4)|533||25+|united kingdom|
-|Your Online Conversation|4.00 GBP|[81](https://www.snap.com/political-ads/asset/dd25a8942be32a4c931693aa06f9563ff3e8da735a84ae41e547357862571221?mediaType=mp4)|490||21+|united kingdom|
+|Your Online Conversation|4.00 GBP|[81](https://www.snap.com/political-ads/asset/dd25a8942be32a4c931693aa06f9563ff3e8da735a84ae41e547357862571221?mediaType=mp4)|509||21+|united kingdom|
 |Your Online Conversation|2.00 GBP|[82](https://www.snap.com/political-ads/asset/1c39bb0f97b8d336035cc0cb855f5781e779368ffc8ff88319d3edcaaf0f29df?mediaType=mp4)|455||25+|united kingdom|
 |Your Online Conversation|1.00 GBP|[83](https://www.snap.com/political-ads/asset/aad314f64566a5f378062f00632179081d7a953484b5e4b2e5120c4f65af7512?mediaType=mp4)|404||25+|united kingdom|
 |Your Online Conversation|2.00 GBP|[84](https://www.snap.com/political-ads/asset/e92986af3003597f47dbeb70ddabbf4e07053c9d5ab4f1a519f2b55aafcbc54f?mediaType=mp4)|403||25+|united kingdom|
@@ -96,8 +96,8 @@
 |Your Online Conversation|1.00 GBP|[86](https://www.snap.com/political-ads/asset/4fdadac883b2cc109478aae9e039b12a242b4ba1d602c66c630065ce1715d7c0?mediaType=mp4)|392||25+|united kingdom|
 |Your Online Conversation|1.00 GBP|[87](https://www.snap.com/political-ads/asset/d01dac74351ffbea59c7c475504341c0b812e611e4c5831ff47d553169e2f5fb?mediaType=mp4)|365||25+|united kingdom|
 |Your Online Conversation|1.00 GBP|[88](https://www.snap.com/political-ads/asset/38fc524962c2b6be0f28b2628f62214f45bbdc9e7f46143666cfa0144b348444?mediaType=mp4)|363||25+|united kingdom|
-|Your Online Conversation|1.00 GBP|[89](https://www.snap.com/political-ads/asset/38fc524962c2b6be0f28b2628f62214f45bbdc9e7f46143666cfa0144b348444?mediaType=mp4)|342||25+|united kingdom|
-|Your Online Conversation|3.00 GBP|[90](https://www.snap.com/political-ads/asset/e362a2b53efb9b173e12a2b68fd69e56dc2492372c98bd1e03bcc55fca142309?mediaType=mp4)|315||21+|united kingdom|
+|Your Online Conversation|3.00 GBP|[89](https://www.snap.com/political-ads/asset/e362a2b53efb9b173e12a2b68fd69e56dc2492372c98bd1e03bcc55fca142309?mediaType=mp4)|345||21+|united kingdom|
+|Your Online Conversation|1.00 GBP|[90](https://www.snap.com/political-ads/asset/38fc524962c2b6be0f28b2628f62214f45bbdc9e7f46143666cfa0144b348444?mediaType=mp4)|342||25+|united kingdom|
 |Your Online Conversation|1.00 GBP|[91](https://www.snap.com/political-ads/asset/89812240858a7e9a01b5d1be8f51dd20ec8f2ff03a716e9c8c12cffa36c2eae1?mediaType=mp4)|296||25+|united kingdom|
 |Your Online Conversation|1.00 GBP|[92](https://www.snap.com/political-ads/asset/9ac27db19c634ca02e8f98ac6c58597225c8c6d57134e0c5ee77e29032c2eff3?mediaType=mp4)|258||25+|united kingdom|
 |Your Online Conversation|0.00 GBP|[93](https://www.snap.com/political-ads/asset/d01dac74351ffbea59c7c475504341c0b812e611e4c5831ff47d553169e2f5fb?mediaType=mp4)|256||25+|united kingdom|
