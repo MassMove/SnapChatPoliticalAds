@@ -1,10 +1,10 @@
 ## 2026 - Anchor Of Hope 
-**Spent**: 342.00
+**Spent**: 350.00
 
-**Impressions**: 14,811
+**Impressions**: 15,268
 
 **Billing Addresses**: 4509 Kings Lake Ct,Chattanooga,37416,US
 
 |Organization|Spent|Urls|Impressions|Genders|Age Brackets|Country Codes|
 |:---|---:|:---|---:|:---|:---|:---|
-|Stories Marketing|342.00 USD|[0](https://www.snap.com/political-ads/asset/18f6b5f05f24eb87d9c6982b1a5bae6236fc74ca39dbb949da1f22fd1fbeab18?mediaType=mp4)|14,811|FEMALE|17-35|united states|
+|Stories Marketing|350.00 USD|[0](https://www.snap.com/political-ads/asset/18f6b5f05f24eb87d9c6982b1a5bae6236fc74ca39dbb949da1f22fd1fbeab18?mediaType=mp4)|15,268|FEMALE|17-35|united states|
