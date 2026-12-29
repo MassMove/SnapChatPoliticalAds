@@ -2,7 +2,7 @@
 |Advertiser|Spent|Impressions|Genders|Age Brackets|Country Codes|
 |:---|---:|---:|:---|:---|:---|
 |[ElectionsCanada/ÉlectionsCanada](ElectionsCanada_ÉlectionsCanada.md) - Cossette Media Inc|496,359.00 CAD|181,467,072||16+, 16-17, 18+, 18-24, 18-34|canada|
-|[Human Appeal France](Human_Appeal_France.md) - ORIXA MEDIA|381,649.00 EUR|153,551,346||18+|france|
+|[Human Appeal France](Human_Appeal_France.md) - ORIXA MEDIA|381,682.00 EUR|153,572,031||18+|france|
 |[FDTN to Combat Antisemitism](FDTN_to_Combat_Antisemitism.md) - standup2jewhate|649,983.00 USD|117,469,815||18-34|united states|
 |[Fremskrittspartiet](Fremskrittspartiet.md) - Los & Co|178,944.00 EUR|104,700,513||18+, 18-30|norway|
 |[Electoral Commission](Electoral_Commission.md) - Agenda Media|179,892.00 GBP|91,876,511||18-24, 25+|united kingdom|
@@ -22,7 +22,7 @@
 |[Qatar Charity](Qatar_Charity.md) - Your Speaker|67,554.00 USD|18,414,840||18+|kuwait, qatar|
 |[Islamic Relief USA](Islamic_Relief_USA.md) - Islamic Relief USA|272,653.00 USD|13,507,719||18-50, 20+, 21+, 21-50, 22+, 22-50, 23+, 23-50, 24+, 25+|united states|
 |[Venstre](Venstre.md) - Venstre: Venstre|355,193.00 NOK|13,278,122|MALE|15-19, 16-25, 17-30, 18+, 18-25, 18-32, 18-45, 30+|norway|
-|[Bufdir / Ung.no](Bufdir___Ung.no.md) - Ung.no|408,971.00 NOK|13,177,479||17-, 18-20, 18-25, 20-|norway|
+|[Bufdir / Ung.no](Bufdir___Ung.no.md) - Ung.no|409,119.00 NOK|13,199,623||17-, 18-20, 18-25, 20-|norway|
 |[Stadt Wien](Stadt_Wien.md) - Stadt Wien|24,592.00 EUR|12,781,416||16+, 18+|austria|
 |[Elections Ontario](Elections_Ontario.md) - Starcom Canada|119,519.00 CAD|12,690,593||18+|canada|
 |[LO](LO.md) - Data Sciences|878,434.00 NOK|12,508,921||18+|norway|
@@ -98,7 +98,7 @@
 |[Landsorganisasjonen i Norge](Landsorganisasjonen_i_Norge.md) - Spooon Agency Norway|53,376.00 NOK|1,522,479||18+, 18-25|norway|
 |[REPRODUCTIVE FREEDOM FOR ALL](REPRODUCTIVE_FREEDOM_FOR_ALL.md) - Panowatch  LLC: General Awareness|25,489.00 USD|1,506,576|FEMALE|18-45|united states|
 |[Scottish Labour Party](Scottish_Labour_Party.md) - Scottish Labour Party|2,298.00 GBP|1,466,909||18-24||
-|[Avant Garde Media](Avant_Garde_Media.md) - MI Digital Solution|33,664.00 USD|1,441,847|FEMALE|18+, 18-45, 21+, 21-45|united states|
+|[Avant Garde Media](Avant_Garde_Media.md) - MI Digital Solution|33,696.00 USD|1,445,099|FEMALE|18+, 18-45, 21+, 21-45|united states|
 |[NRDC Action Fund](NRDC_Action_Fund.md) - Natural Resources Defense Council: NRDC Action Fund|13,873.00 USD|1,435,214||18-34|united states|
 |[American Civil Liberties Union](American_Civil_Liberties_Union.md) - Bully Pulpit Interactive|27,367.00 USD|1,430,846||18-35|united states|
 |[Anchor of Hope](Anchor_of_Hope.md) - Anchor of Hope|2,611.00 USD|1,416,401|FEMALE|18+|united states|

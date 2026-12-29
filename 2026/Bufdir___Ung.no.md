@@ -1,10 +1,10 @@
 ## 2026 - Bufdir / Ung.no 
-**Spent**: 15,250.00
+**Spent**: 15,594.00
 
-**Impressions**: 1,883,609
+**Impressions**: 1,932,269
 
 **Billing Addresses**: Fredrik Selmers vei 3,OSLO,0663,NO
 
 |Organization|Spent|Urls|Impressions|Genders|Age Brackets|Country Codes|
 |:---|---:|:---|---:|:---|:---|:---|
-|Ung.no|15,250.00 NOK|[0](https://www.snap.com/political-ads/asset/3b4aaba79b5bfdc65bcff62acf114caadb228f1a345cce54a33aab4c0887b025?mediaType=png)|1,883,609||20-|norway|
+|Ung.no|15,594.00 NOK|[0](https://www.snap.com/political-ads/asset/3b4aaba79b5bfdc65bcff62acf114caadb228f1a345cce54a33aab4c0887b025?mediaType=png)|1,932,269||20-|norway|
