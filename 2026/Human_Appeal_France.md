@@ -1,7 +1,7 @@
 ## 2026 - Human Appeal France 
-**Spent**: 18,059.00
+**Spent**: 18,099.00
 
-**Impressions**: 7,475,884
+**Impressions**: 7,507,255
 
 **Billing Addresses**: 72 rue d'hauteville,PARIS,75010,FR
 
@@ -14,11 +14,11 @@
 |ORIXA MEDIA: 8|1,531.00 EUR|[4](https://www.snap.com/political-ads/asset/75bdaa807fcc79c60ba0f454c5bf9c402e9a1d4eff82ae440bdd3393b79c6a4c?mediaType=mp4)|546,977||18+|france|
 |ORIXA MEDIA: 8|774.00 EUR|[5](https://www.snap.com/political-ads/asset/031a3a2bfceb4d10df8343a22548440471f935779757b4115636b1c8ce1d9431?mediaType=mp4)|454,740||18+|france|
 |ORIXA MEDIA: 8|887.00 EUR|[6](https://www.snap.com/political-ads/asset/bf1a45331f100ef72737918033106c7340206366592b400439c5dfa3e5bcc769?mediaType=mp4)|347,682||18+|france|
-|ORIXA MEDIA: 8|808.00 EUR|[7](https://www.snap.com/political-ads/asset/031a3a2bfceb4d10df8343a22548440471f935779757b4115636b1c8ce1d9431?mediaType=mp4)|330,866||18+|france|
-|ORIXA MEDIA: 8|454.00 EUR|[8](https://www.snap.com/political-ads/asset/75bdaa807fcc79c60ba0f454c5bf9c402e9a1d4eff82ae440bdd3393b79c6a4c?mediaType=mp4)|321,349||18+|france|
-|ORIXA MEDIA|740.00 EUR|[9](https://www.snap.com/political-ads/asset/d739bb96c760aa1ad722b834b50943ee847276c21f825aeda3507549e7d8f30a?mediaType=mp4)|316,530||18+|france|
+|ORIXA MEDIA|776.00 EUR|[7](https://www.snap.com/political-ads/asset/d739bb96c760aa1ad722b834b50943ee847276c21f825aeda3507549e7d8f30a?mediaType=mp4)|345,036||18+|france|
+|ORIXA MEDIA: 8|808.00 EUR|[8](https://www.snap.com/political-ads/asset/031a3a2bfceb4d10df8343a22548440471f935779757b4115636b1c8ce1d9431?mediaType=mp4)|330,866||18+|france|
+|ORIXA MEDIA: 8|454.00 EUR|[9](https://www.snap.com/political-ads/asset/75bdaa807fcc79c60ba0f454c5bf9c402e9a1d4eff82ae440bdd3393b79c6a4c?mediaType=mp4)|321,349||18+|france|
 |ORIXA MEDIA: 8|705.00 EUR|[10](https://www.snap.com/political-ads/asset/1fc6a15f55f984beb5303215b382c66ebdd5454b485db5ffd86879180b507d80?mediaType=mp4)|302,167||18+|france|
-|ORIXA MEDIA|499.00 EUR|[11](https://www.snap.com/political-ads/asset/c6ccc682f6e90a49a4b8fd7114fb2676985910ef9a456015d9a04a472117b8e7?mediaType=mp4)|248,362||18+|france|
+|ORIXA MEDIA|503.00 EUR|[11](https://www.snap.com/political-ads/asset/c6ccc682f6e90a49a4b8fd7114fb2676985910ef9a456015d9a04a472117b8e7?mediaType=mp4)|251,227||18+|france|
 |ORIXA MEDIA: 8|359.00 EUR|[12](https://www.snap.com/political-ads/asset/bf1a45331f100ef72737918033106c7340206366592b400439c5dfa3e5bcc769?mediaType=mp4)|215,793||18+|france|
 |ORIXA MEDIA: 8|477.00 EUR|[13](https://www.snap.com/political-ads/asset/75bdaa807fcc79c60ba0f454c5bf9c402e9a1d4eff82ae440bdd3393b79c6a4c?mediaType=mp4)|208,946||18+|france|
 |ORIXA MEDIA: 8|373.00 EUR|[14](https://www.snap.com/political-ads/asset/1fc6a15f55f984beb5303215b382c66ebdd5454b485db5ffd86879180b507d80?mediaType=mp4)|182,561||18+|france|
